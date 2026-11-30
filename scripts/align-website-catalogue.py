@@ -80,6 +80,10 @@ def build(target):
         park = dict(p['parkDetails'])
         if p.get('photoCredit'):
             park['guidePhoto'] = dict(src=p['image'], alt=p['imageAlt'], credit=p['photoCredit'])
+        elif representative := PARK_PHOTOS.get(p['id']):
+            park['guidePhoto'] = dict(src=representative['image'],
+                alt='Representative outdoor view of '+representative['areaName']+': '+representative['subject'],
+                credit=dict(representative, scope='area'))
         archive['parks'].append(park)
     (target/'parks-catalogue.v1.json').write_text(json.dumps(archive,ensure_ascii=False,indent=2)+'\n')
     (target/'paris-places.json').write_text(json.dumps(data['paris'],ensure_ascii=False,indent=2)+'\n')

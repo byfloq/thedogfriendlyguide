@@ -32,7 +32,7 @@
   function parkPhoto(photo) {
     if (!photo) return '';
     const {src, alt, credit} = photo;
-    const label = {'park': 'Park view', 'nearby': 'Nearby view'}[credit.scope];
+    const label = {'park': 'Park view', 'nearby': 'Nearby view', 'area': 'Area view'}[credit.scope];
     return `<figure class="park-guide-photo">
       <img src="${escape(src)}" alt="${escape(alt)}" loading="lazy" decoding="async">
       <figcaption>${label ? `<span>${label}</span>` : ''}

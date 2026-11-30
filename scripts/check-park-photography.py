@@ -33,8 +33,18 @@ def check_berlin(target, parks, hotel):
 
 def check(target):
  data=json.loads((target/'mobile-catalogue.v1.json').read_text());photos=json.loads((target/'park-area-photos.v1.json').read_text())['photos'];parks=[p for p in data['places'] if p['category']=='Walk']
+ directory = {p['id']:p for p in json.loads((target/'parks-catalogue.v1.json').read_text())['parks']}
+ assert len(directory)==len(parks) and set(directory)=={p['id'] for p in parks}
  for p in parks:
-  if 'placeholder' not in p['image']:continue
+  view=directory[p['id']]['guidePhoto']
+  assert view['credit']['scope'] in ('dog-area','park','nearby','area'),p['id']
+  assert all(view['credit'].get(k) for k in ('artist','subject','license','licenseUrl','page','changes')),p['id']
+  asset=target/urlparse(view['src']).path.lstrip('/')
+  assert asset.is_file() and asset.read_bytes()[:2]==b'\xff\xd8',p['id']
+  if 'placeholder' not in p['image']:
+   assert view['src']==p['image'] and view['credit']==p['photoCredit'],p['id']
+   continue
+  assert view['credit']['scope']=='area',p['id']
   c=photos[p['id']];assert c['areaId'].startswith(p['city']+':'),p['id']
   assert all(c.get(k) for k in ['artist','subject','license','licenseUrl','page','changes']),p['id']
   assert c['image'].startswith('https://thedogfriendlyguide.com/assets/park-areas251/'),p['id']

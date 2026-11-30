@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "paris-apoticari-20261130",
+  "revision": "park-covers-20261130",
   "generatedAt": "2026-11-30T14:09:35+00:00",
   "cities": [
     {
@@ -838,7 +838,7 @@
       "area": "Eixample",
       "category": "Drink",
       "shortDescription": "Coffee & daytime food · Eixample",
-      "editorial": "A specialty-coffee stop on Passeig de Sant Joan, pairing carefully made coffee with pastries. A simple pause along one of the city’s best walking streets. Dogs are welcome inside. Photography: Time Out Barcelona.",
+      "editorial": "A specialty-coffee stop on Passeig de Sant Joan, pairing carefully made coffee with pastries. A simple pause along one of the city’s best walking streets. Specialty coffee directories list it as dog-friendly. Ask the café about indoor access. Photography: Time Out Barcelona.",
       "image": "https://thedogfriendlyguide.com/assets/places/barcelona-balzac-1-226.webp",
       "images": [
         "https://thedogfriendlyguide.com/assets/places/barcelona-balzac-1-226.webp"
@@ -3613,9 +3613,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Bispebjerg. Støvnæs Allé 17, 2400 København, Denmark 2400 Bispebjerg Denmark.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-80508517558106de.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-80508517558106de.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.71363942376497%2C12.521939389407635",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-7be8ce5d58b894cd",
@@ -3651,6 +3651,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.71363942376497%2C12.521939389407635"
+      },
+      "imageAlt": "View of Bispebjerg Cemetery",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Bispebjerg Cemetery",
+        "artist": "Toxophilus",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kirseb%C3%A6r_all%C3%A9_p%C3%A5_Bispebjerg_Kirkeg%C3%A5rd.JPG",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -3709,9 +3719,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Bispebjerg. Lersøparken, Bispebjerg Bakke 12, 2400 København, Denmark 2400 Bispebjerg Denmark.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-8411aacfe1452b1e.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-8411aacfe1452b1e.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.711184834143495%2C12.54298634827137",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-8411aacfe1452b1e",
@@ -3747,6 +3757,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.711184834143495%2C12.54298634827137"
+      },
+      "imageAlt": "View of Lersøparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Lersøparken",
+        "artist": "Ramblersen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lers%C3%B8parken_02.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -4237,9 +4257,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Indre By. Olfert Fischers Gade 32, 1314 København, Denmark 1314 Indre By Denmark. Reference rating 5/5 (1 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-523bdaff2562c8e4.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-523bdaff2562c8e4.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.687276312484656%2C12.586880028247833",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-523bdaff2562c8e4",
@@ -4275,6 +4295,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.687276312484656%2C12.586880028247833"
+      },
+      "imageAlt": "View of Sankt Pauls Plads",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Sankt Pauls Plads",
+        "artist": "Leif Jørgensen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sankt_Pauls_Plads_2.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -4381,9 +4411,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Indre By. Suensonsgade (Øster Voldgade), 1350 København, Denmark 1350 Indre By Denmark.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-a22cf5c60d5e2a12.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-a22cf5c60d5e2a12.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69019845505402%2C12.581775784492491",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-a22cf5c60d5e2a12",
@@ -4419,6 +4449,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69019845505402%2C12.581775784492491"
+      },
+      "imageAlt": "View of Østre Anlæg",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Østre Anlæg",
+        "artist": "Leif Jørgensen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Snow_in_%C3%98stre_Anl%C3%A6g_06.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -4477,9 +4517,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in København N. Jesper Brochmands Gade 2 2200 København N Denmark. Reference rating 4.8/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-ae61a06e95bd90f5.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-ae61a06e95bd90f5.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.68859549859939%2C12.547432109713553",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-2ce9d88d34d09975",
@@ -4515,6 +4555,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.68859549859939%2C12.547432109713553"
+      },
+      "imageAlt": "View of Hans Tavsens Park",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Hans Tavsens Park",
+        "artist": "Ramblersen2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:HHans_Tavsens_Plads_01.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -4573,9 +4623,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in København NV. Ørnevej 80, 2400 København, Denmark 2400 København NV Denmark.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-cf5b39878eb8b390.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-cf5b39878eb8b390.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.70311814614091%2C12.525225095450878",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-cf5b39878eb8b390",
@@ -4611,6 +4661,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.70311814614091%2C12.525225095450878"
+      },
+      "imageAlt": "View of Nordvestparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Nordvestparken",
+        "artist": "heb@Wikimedia Commons (mail)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Nordvestparken_02.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -4909,9 +4969,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in København SV. Tudsemindevej 39, 2450 København, Denmark 2450 København SV Denmark. Reference rating 5/5 (2 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-5cac887997d0cd5b.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-5cac887997d0cd5b.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.638564184814555%2C12.524595111608505",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-4a436720a671e4b9",
@@ -4947,6 +5007,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.638564184814555%2C12.524595111608505"
+      },
+      "imageAlt": "View of Valbyparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Valbyparken",
+        "artist": "Sten",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Valbyparken-perennial-garden.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -4957,9 +5027,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in København Ø. Vognmandsmarken 85, 2100 København, Denmark 2100 København Ø Denmark. Reference rating 3/5 (3 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-71f0ab4c5bb3a88b.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-71f0ab4c5bb3a88b.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.71377962773198%2C12.565707005560398",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-809fb2f8f0f0b176",
@@ -4995,6 +5065,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.71377962773198%2C12.565707005560398"
+      },
+      "imageAlt": "View of Kildevældsparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Kildevældsparken",
+        "artist": "Leif Jørgensen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kildev%C3%A6ldsparken_02.JPG",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -5149,9 +5229,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Nørrebro. Hillerødgade 13, 2200 Nørrebro, Denmark 2200 Nørrebro Denmark. Reference rating 4/5 (24 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-b0e110e1ac863d1a.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-b0e110e1ac863d1a.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69704713001984%2C12.542076241225004",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-09d95baa6d623f94",
@@ -5187,6 +5267,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69704713001984%2C12.542076241225004"
+      },
+      "imageAlt": "View of Nørrebroparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Nørrebroparken",
+        "artist": "Beethoven9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rrebroruten43N%C3%B8rrebroparken.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -5389,9 +5479,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Vanløse. Rødovrevej 236F, 2610 Rødovre, Denmark 2610 Vanløse Denmark. Reference rating 5/5 (6 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-5b111309f57f7da1.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-5b111309f57f7da1.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.68917001637752%2C12.468275427818298",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-5b111309f57f7da1",
@@ -5427,6 +5517,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.68917001637752%2C12.468275427818298"
+      },
+      "imageAlt": "View of Damhusengen",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Damhusengen",
+        "artist": "HenrikKbh",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Damhusengen03.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -5725,9 +5825,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Vesterbro. Dannebrogsgade 52, 1720 København, Denmark 1720 Vesterbro Denmark. Reference rating 3/5 (1 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-582212cd63161b6f.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-582212cd63161b6f.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.66772634410097%2C12.552608102560043",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-582212cd63161b6f",
@@ -5763,6 +5863,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.66772634410097%2C12.552608102560043"
+      },
+      "imageAlt": "View of Litauens Plads",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Litauens Plads",
+        "artist": "Leif Jørgensen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Litauens_Plads.JPG",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -5773,9 +5883,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Vesterbro. Dannebrogsgade 27, 1660 København, Denmark 1660 Vesterbro Denmark. Reference rating 3/5 (5 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-4662695633a668a1.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-dk-4662695633a668a1.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.67010066519235%2C12.55291622132063",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-4662695633a668a1",
@@ -5811,6 +5921,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.67010066519235%2C12.55291622132063"
+      },
+      "imageAlt": "View of Otto Krabbes Plads",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Otto Krabbes Plads",
+        "artist": "Leif Jørgensen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Otto_Krabbes_Plads.JPG",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -5917,9 +6037,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Østerbro. Fælledparkens Small Dog Yard, Serridslevvej 2B, 2100 København, Denmark 2100 Østerbro Denmark. Reference rating 4/5 (18 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-cb9b6e923ce9fc3d.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-cb9b6e923ce9fc3d.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.7052692487522%2C12.57359990850091",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-04a2bc4fdf12bd23",
@@ -5955,6 +6075,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.7052692487522%2C12.57359990850091"
+      },
+      "imageAlt": "View of Fælledparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Fælledparken",
+        "artist": "Elgaard",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:F%C3%A6lledparken_ved_pavillion_2022.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -5965,9 +6095,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Østerbro. Fælledparkens store hundegård, Filosofgangen, 2100 København, Denmark 2100 Østerbro Denmark. Reference rating 5/5 (26 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-cb9b6e923ce9fc3d.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/copenhagen-cb9b6e923ce9fc3d.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69860229292685%2C12.573548275977373",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-dk-605497e40f1a86da",
@@ -6003,6 +6133,16 @@
         "detailsStatus": "imported",
         "guideCity": "copenhagen",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=55.69860229292685%2C12.573548275977373"
+      },
+      "imageAlt": "View of Fælledparken",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Fælledparken",
+        "artist": "Elgaard",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:F%C3%A6lledparken_ved_pavillion_2022.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -6109,9 +6249,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Altona. HUNDEAUSLAUFZONE Goßlers Park, Goßlers Park 1, 22587 Hamburg, Germany 22587 Altona Germany. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-3488352901c484e8.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-3488352901c484e8.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5664588%2C9.8075649",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-de-310c4e372fdbd036",
@@ -6147,6 +6287,16 @@
         "detailsStatus": "imported",
         "guideCity": "hamburg",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5664588%2C9.8075649"
+      },
+      "imageAlt": "View of Goßlers Park",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Goßlers Park",
+        "artist": "Pauli-Pirat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Go%C3%9Flers_Park_Hamburg-Blankenese_(5).jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -7615,9 +7765,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Danmark. 9F5FHRVV+38 Danmark Germany. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-043d20053081dbe0.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-043d20053081dbe0.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5927498%2C9.843353400000002",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-de-d2360c6c5039f61b",
@@ -7653,6 +7803,16 @@
         "detailsStatus": "imported",
         "guideCity": "hamburg",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5927498%2C9.843353400000002"
+      },
+      "imageAlt": "View of Bornpark",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Bornpark",
+        "artist": "Pauli-Pirat",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bornpark_(2)_in_HH-Osdorf.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -7711,9 +7871,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Hamburg-Mitte. Hundeauslaufzone, Am Elbpavillon, 20459 Hamburg, Germany 20459 Hamburg-Mitte Germany. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-6e915b5df4f16dc9.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/hamburg-6e915b5df4f16dc9.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.54916%2C9.9727299",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-de-abc45fb443e6b5b2",
@@ -7749,6 +7909,16 @@
         "detailsStatus": "imported",
         "guideCity": "hamburg",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.54916%2C9.9727299"
+      },
+      "imageAlt": "View of Alter Elbpark",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Alter Elbpark",
+        "artist": "Sebastian Wallroth",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Alter_Elbpark_2.jpg",
+        "changes": "Resized and JPEG compressed; displayed cropped to fit the card."
       }
     },
     {
@@ -7999,9 +8169,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Hamburg-Mitte. Thörls Park, Sievekingdamm 7, 20535 Hamburg, Germany 20535 Hamburg-Mitte Germany. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-de-078295aaed1dc06a.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-de-078295aaed1dc06a.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5562213%2C10.044508",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-de-078295aaed1dc06a",
@@ -8037,6 +8207,16 @@
         "detailsStatus": "imported",
         "guideCity": "hamburg",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.5562213%2C10.044508"
+      },
+      "imageAlt": "View of Thörls Park",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Thörls Park",
+        "artist": "UweRohwedder",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Th%C3%B6rlspark_Hamburg.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -8345,9 +8525,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · unfenced",
       "editorial": "Dog area in Wandsbek. Dog walking area Höltigbaum, Eichberg 59, 22145 Hamburg, Germany 22145 Wandsbek Germany. Reference rating 5/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-de-f5db08e48652da53.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-de-f5db08e48652da53.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.6163945%2C10.1800386",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-de-f5db08e48652da53",
@@ -8383,6 +8563,16 @@
         "detailsStatus": "imported",
         "guideCity": "hamburg",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53.6163945%2C10.1800386"
+      },
+      "imageAlt": "View of Höltigbaum",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Höltigbaum",
+        "artist": "V-Toll",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:H%C3%B6ltigbaum_-_panoramio.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -8441,9 +8631,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Greater London. 72 Lindfield St, London E14 6GT, UK E14 6GT Greater London United Kingdom. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-0631b9c08240c58d.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-0631b9c08240c58d.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.5139649%2C-0.0211154",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-gb-0631b9c08240c58d",
@@ -8479,6 +8669,16 @@
         "detailsStatus": "imported",
         "guideCity": "london",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.5139649%2C-0.0211154"
+      },
+      "imageAlt": "View of Bartlett Park",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Bartlett Park",
+        "artist": "The wub",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bartlett_Park_looking_towards_Canary_Wharf_-_2022-04-03.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -8969,9 +9169,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Greater London. 17 Heavitree Cl, London SE18 7QR, UK SE18 7QR Greater London United Kingdom. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-093c6a12905155f5.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-093c6a12905155f5.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.4823471%2C0.0808663",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-gb-093c6a12905155f5",
@@ -9007,6 +9207,16 @@
         "detailsStatus": "imported",
         "guideCity": "london",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.4823471%2C0.0808663"
+      },
+      "imageAlt": "View of Plumstead Common",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Plumstead Common",
+        "artist": "Kleon3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:London-Plumstead,_Plumstead_Common_01.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -9065,9 +9275,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Greater London. GX68+4G London, UK Greater London United Kingdom. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-3916b87d8ff2bfbe.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-3916b87d8ff2bfbe.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.51032439999999%2C-0.0336926",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-gb-3916b87d8ff2bfbe",
@@ -9103,6 +9313,16 @@
         "detailsStatus": "imported",
         "guideCity": "london",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.51032439999999%2C-0.0336926"
+      },
+      "imageAlt": "View of Ropemakers Fields",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Ropemakers Fields",
+        "artist": "Christine Matthews",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ropemakers_Field,_Limehouse,_London_-_geograph.org.uk_-_3621821.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -9113,9 +9333,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fenced",
       "editorial": "Dog area in Greater London. Jamaica Street (Stop W), Stepney Green, London E1 3DH, UK E1 3DH Greater London United Kingdom. Reference rating 3/5 (12 reviews).",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-b631a0c5b17df01b.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-gb-b631a0c5b17df01b.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.51700599999999%2C-0.048391",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-gb-b631a0c5b17df01b",
@@ -9151,6 +9371,16 @@
         "detailsStatus": "imported",
         "guideCity": "london",
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=51.51700599999999%2C-0.048391"
+      },
+      "imageAlt": "View of Stepney Green Park",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Stepney Green Park",
+        "artist": "Ewan Munro from London, UK",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stepney_Green_Park,_London_Borough_of_Tower_Hamlets,_E1_(3304762104).jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -10019,9 +10249,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Sant Pere, Santa Caterina i la Ribera. Passeig de Picasso, 21I Sant Pere, Santa Caterina i la Ribera Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/ciutat-vella.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/ciutat-vella.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.3869477173668%2C2.1896866059448863",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99299100909",
@@ -10060,6 +10290,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de la Ciutadella",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Ciutadella",
+        "artist": "Isiwal",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Parc_Ciutadella_cascada.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -10529,9 +10769,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Sant Andreu. C Rovira i Virgili, 12*14 Sant Andreu Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-andreu.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-andreu.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.42825550315926%2C2.1888328374504806",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99316125243",
@@ -10570,6 +10810,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de la Pegaso",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Pegaso",
+        "artist": "Oh-Barcelona.com from Barcelona, Spain",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Pegaso_Park_(6961967251).jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -11295,9 +11545,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Provençals del Poblenou. Carrer del Marroc, 56X Provençals del Poblenou Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/poblenou.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/poblenou.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.40884253254506%2C2.2013990120582356",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400344569",
@@ -11336,6 +11586,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc del Centre del Poblenou",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc del Centre del Poblenou",
+        "artist": "Christine  Zenino",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Centre_del_Poblenou;_Barcelona.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -11601,9 +11861,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Sants. Carrer de Muntadas, 1*37 Sants Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400344581.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400344581.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.3774903270831%2C2.1407478150420705",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400344581",
@@ -11642,6 +11902,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de l'Espanya Industrial",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de l'Espanya Industrial",
+        "artist": "Martinge636",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_de_l%27Espanya_Industrial_(Barcelona).jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -12418,9 +12688,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in el Putxet i el Farró. C Manacor, 9 el Putxet i el Farró Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.40746494480061%2C2.1430347551315796",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400701795",
@@ -12459,6 +12729,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Jardins del Turó del Putxet",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins del Turó del Putxet",
+        "artist": "Canaan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Putget.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -12928,9 +13208,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in la Nova Esquerra de l'Eixample. Carrer de la Diputació, 9 la Nova Esquerra de l'Eixample Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/eixample.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/eixample.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.377184417772284%2C2.1493008139474954",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99299135854",
@@ -12969,6 +13249,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de Joan Miró",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de Joan Miró",
+        "artist": "Tim Sheerman-Chase",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Palms_in_Parc_de_Joan_Miro.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -13030,9 +13320,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in el Fort Pienc. C Nàpols, 70 el Fort Pienc Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99299172134.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99299172134.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.39306435350428%2C2.1824419302775526",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99299172134",
@@ -13071,6 +13361,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de l'Estació del Nord",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de l'Estació del Nord",
+        "artist": "Enfo",
+        "license": "CC BY-SA 3.0 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+        "page": "https://commons.wikimedia.org/wiki/File:363_Parc_de_l%27Estaci%C3%B3_del_Nord,_Espiral_arbrada,_de_Beverly_Pepper.JPG",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -13183,9 +13483,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in la Marina de Port. Carrer de la Mare de Déu de Port, 152 la Marina de Port Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99308125713.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99308125713.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.35827961679325%2C2.1436300455746307",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99308125713",
@@ -13224,6 +13524,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Jardins del Port Romà",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins del Port Romà",
+        "artist": "Wikiwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_del_Port_Rom%C3%A0.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -13336,9 +13646,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in el Putxet i el Farró. C Manacor, 9 el Putxet i el Farró Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.40746494480061%2C2.1430347551315796",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99308172425",
@@ -13377,6 +13687,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Jardins del Turó del Putxet",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins del Turó del Putxet",
+        "artist": "Canaan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Putget.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -13591,9 +13911,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in el Clot. Carrer dels Escultors Claperós, 55 - 63 el Clot Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99316132204.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99316132204.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.408471051578076%2C2.1900178731946633",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99316132204",
@@ -13632,6 +13952,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc del Clot",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc del Clot",
+        "artist": "Victoriano Javier Tornel García from Barcelona, España",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Clot,_Barcelona.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -13693,9 +14023,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in la Barceloneta. Passeig de Salvat Papasseit, 3 la Barceloneta Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/barceloneta.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/barceloneta.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.38298882011482%2C2.191229060977543",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400291712",
@@ -13734,6 +14064,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de la Barceloneta",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Barceloneta",
+        "artist": "Amontero",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Barceloneta_1.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -14203,9 +14543,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in la Guineueta. Pl Major de Nou Barris, 1 la Guineueta Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/nou-barris.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/nou-barris.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.43684455009621%2C2.1712295784537496",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400344562",
@@ -14244,6 +14584,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc Central de Nou Barris",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc Central de Nou Barris",
+        "artist": "Oh-Barcelona.com from Barcelona, Spain",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_Central_de_Nou_Barris_(7371195970).jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -14663,9 +15013,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Sant Martí de Provençals. C Fondal de Sant Martí, 33 Sant Martí de Provençals Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-marti.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-marti.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.420920215541294%2C2.1968555302218933",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400653182",
@@ -14704,6 +15054,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de Sant Martí",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de Sant Martí",
+        "artist": "Enric",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:751_Parc_de_Sant_Mart%C3%AD_(Barcelona).jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -14765,9 +15125,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in Sants. Carrer de Muntadas, 1 Sants Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400701871.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400701871.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.37717022556672%2C2.139822981053847",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400701871",
@@ -14806,6 +15166,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de l'Espanya Industrial",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de l'Espanya Industrial",
+        "artist": "Martinge636",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_de_l%27Espanya_Industrial_(Barcelona).jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -14918,9 +15288,9 @@
       "category": "Walk",
       "shortDescription": "Dog area · fencing not confirmed",
       "editorial": "Dog area in el Clot. Plaça de les Glòries Catalanes, 0 el Clot Spain. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400759054.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400759054.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.40249836693968%2C2.186628304773063",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400759054",
@@ -14959,6 +15329,16 @@
         "sourceName": "Ajuntament de Barcelona",
         "checkedAt": "2026-11-16",
         "offLeash": true
+      },
+      "imageAlt": "View of Parc de les Glòries",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de les Glòries",
+        "artist": "Canaan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_de_les_Gl%C3%B2ries_(8).jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -15021,9 +15401,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Eixample. Zona d'us compartit amb gossos al Parc Joan Miró Eixample Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia Des de l'obertura fins al tancament del parc Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/eixample.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/eixample.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.37883813849231%2C2.147333545418885",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400721580",
@@ -15063,6 +15443,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia Des de l'obertura fins al tancament del parc Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de Joan Miró",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de Joan Miró",
+        "artist": "Tim Sheerman-Chase",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Palms_in_Parc_de_Joan_Miro.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -15593,9 +15983,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Ciutat Vella. Espai per a gossos deslligats al Parc de la Barceloneta Ciutat Vella Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.30 h a 09.00 h, de 13.00 h a 15.00 h i de 19.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/barceloneta.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/barceloneta.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.38214740298749%2C2.1915588674448667",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722479",
@@ -15635,6 +16025,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.30 h a 09.00 h, de 13.00 h a 15.00 h i de 19.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de la Barceloneta",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Barceloneta",
+        "artist": "Amontero",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Barceloneta_1.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -15645,9 +16045,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Ciutat Vella. Espai per a gossos deslligats al Parc de la Ciutadella Ciutat Vella Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia Des de l'obertura fins a les 12.00 hDe les 14.00 a les 16.00 hDes de les 20.00 h fins a l'hora de tancament Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/ciutat-vella.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/ciutat-vella.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.38957901721495%2C2.185070522988497",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722480",
@@ -15687,6 +16087,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia Des de l'obertura fins a les 12.00 hDe les 14.00 a les 16.00 hDes de les 20.00 h fins a l'hora de tancament Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de la Ciutadella",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Ciutadella",
+        "artist": "Isiwal",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Parc_Ciutadella_cascada.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -16633,9 +17043,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sants-Montjuïc. Espai per a gossos deslligats als Jardins de Celestina Vigneaux Sants-Montjuïc Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h, de 14.00 h a 16.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722527.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722527.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.37154517208952%2C2.1420498850877716",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722527",
@@ -16675,6 +17085,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h, de 14.00 h a 16.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins de Celestina Vigneaux",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins de Celestina Vigneaux",
+        "artist": "Wikiwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_de_Celestina_Vigneaux.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -16685,9 +17105,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sants-Montjuïc. Espai per a gossos deslligats als Jardins de la Rambla de Sants (Nord). Davant àrea Transformador (parterre banda sud entre can vies i nau) Sants-Montjuïc Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 08.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722528.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722528.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.37339974954378%2C2.1338819864396523",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722528",
@@ -16727,6 +17147,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 08.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins de la Rambla de Sants",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins de la Rambla de Sants",
+        "artist": "Jorge Franganillo from Barcelona, Spain",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_de_la_Rambla_de_Sants_(31105214104).jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -17153,9 +17583,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Les Corts. Espai per a gossos deslligats als Jardins de la Font dels Ocellets Les Corts Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722576.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722576.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.38896542857175%2C2.122241766873347",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722576",
@@ -17195,6 +17625,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins de la Font dels Ocellets",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins de la Font dels Ocellets",
+        "artist": "pere prlpz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_de_la_Font_dels_Ocellets_-_20190724_110543.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -17205,9 +17645,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Les Corts. Espai per a gossos deslligats als Jardins de William Shakespeare Les Corts Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h i de 20.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722577.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722577.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.390490573997994%2C2.1178328612207977",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722577",
@@ -17247,6 +17687,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h i de 20.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins de William Shakespeare",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins de William Shakespeare",
+        "artist": "Pere prlpz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_de_William_Shakespeare.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -17309,9 +17759,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sarrià-Sant Gervasi. Espai per a gossos deslligats als Jardins de Joan Vinyoli Sarrià-Sant Gervasi Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h, de 14.00 h a 16.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722589.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722589.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.39250038109637%2C2.1291370729659778",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722589",
@@ -17351,6 +17801,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h, de 14.00 h a 16.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins de Joan Vinyoli",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins de Joan Vinyoli",
+        "artist": "pere prlpz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_de_Joan_Vinyoli_-_20200828_164430.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -17621,9 +18081,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sarrià-Sant Gervasi. Espai per a gossos deslligats als Jardins del Turó del Putxet Sarrià-Sant Gervasi Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 08.00 h a 10.00 h, de 14.00 h a 16.00 h i de 19.00 h a 21.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-gervasi.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.4093039464739%2C2.1417907079321803",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722596",
@@ -17663,6 +18123,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 08.00 h a 10.00 h, de 14.00 h a 16.00 h i de 19.00 h a 21.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins del Turó del Putxet",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins del Turó del Putxet",
+        "artist": "Canaan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Putget.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -17725,9 +18195,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Gràcia. Espai per a gossos deslligats al Parc de la Creueta del Coll Gràcia Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 06.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/gracia.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/gracia.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.4187191588092%2C2.14823406315452",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722606",
@@ -17767,6 +18237,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 06.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de la Creueta del Coll",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Creueta del Coll",
+        "artist": "Jordiferrer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2017_Parc_de_la_Creueta_del_Coll_001.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -18089,9 +18569,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Horta-Guinardó. Espai per a gossos deslligats al Parc del Guinardó (zona forestal) Horta-Guinardó Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/horta-guinardo.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/horta-guinardo.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.42044835458519%2C2.167072497516751",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722791",
@@ -18131,6 +18611,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc del Guinardó",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc del Guinardó",
+        "artist": "Pere López Brosa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Guinard%C3%B3_-_20241012_163559.jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -18401,9 +18891,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Horta-Guinardó. Espai per a gossos deslligats al Parc de la Unitat Horta-Guinardó Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 06.00 h a 08.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722803.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722803.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.436510115082996%2C2.157381309157283",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722803",
@@ -18443,6 +18933,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 06.00 h a 08.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de la Unitat",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Unitat",
+        "artist": "Wikiwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_Unitat.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -18661,9 +19161,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Nou Barris. Espai per a gossos deslligats al Parc Central de Nou Barris Nou Barris Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h, de 13.00 h a 15.00 h i de 18.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/nou-barris.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/nou-barris.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.4380287071631%2C2.163977988052477",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722813",
@@ -18703,6 +19203,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h, de 13.00 h a 15.00 h i de 18.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc Central de Nou Barris",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc Central de Nou Barris",
+        "artist": "Oh-Barcelona.com from Barcelona, Spain",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_Central_de_Nou_Barris_(7371195970).jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -19389,9 +19899,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sant Andreu. Espai per a gossos deslligats al Parc d'Antoni Santiburcio Sant Andreu Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722865.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722865.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.443098089298346%2C2.1896748312406182",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722865",
@@ -19431,6 +19941,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc Antoni Santiburcio",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc Antoni Santiburcio",
+        "artist": "Wikiwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_Antoni_Santiburcio_3.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -19493,9 +20013,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sant Andreu. Espai per a gossos deslligats als Jardins d'Elisa García Sáez Sant Andreu Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 07.00 h a 09.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722876.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722876.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.43589009021517%2C2.191958562214501",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722876",
@@ -19535,6 +20055,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 07.00 h a 09.00 h i de 20.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Jardins d'Elisa García Sáez",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Jardins d'Elisa García Sáez",
+        "artist": "Wikiwiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jardins_Elisa_Garcia_Saez_3.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
@@ -19597,9 +20127,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sant Andreu. Espai per a gossos deslligats al Parc de la Pegaso Sant Andreu Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 08.00 h a 10.00 h, de 13.00 h a 15.00 h i de 20.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/park-areas251/sant-andreu.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/park-areas251/sant-andreu.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.42753083938331%2C2.1885511350393343",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722879",
@@ -19639,6 +20169,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 08.00 h a 10.00 h, de 13.00 h a 15.00 h i de 20.00 h a 22.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc de la Pegaso",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc de la Pegaso",
+        "artist": "Oh-Barcelona.com from Barcelona, Spain",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Pegaso_Park_(6961967251).jpg",
+        "changes": "Wikimedia thumbnail; cropped to fit the card at display time."
       }
     },
     {
@@ -19805,9 +20345,9 @@
       "category": "Walk",
       "shortDescription": "Off-leash at set times",
       "editorial": "Dog area in Sant Martí. Espai per a gossos deslligats al Parc del Clot Sant Martí Spain. Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times. Cada dia de 08.00 h a 11.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai. Source: Ajuntament de Barcelona.",
-      "image": "https://thedogfriendlyguide.com/assets/places/park-placeholder.png",
+      "image": "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722887.jpg",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/park-placeholder.png"
+        "https://thedogfriendlyguide.com/assets/places/park-photographs/park-bcn-99400722887.jpg"
       ],
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=41.40793400239538%2C2.1903144942636246",
       "websiteUrl": "https://thedogfriendlyguide.com/parks.html?park=park-bcn-99400722887",
@@ -19847,6 +20387,16 @@
         "checkedAt": "2026-11-16",
         "offLeashHours": "Cada dia de 08.00 h a 11.00 h i de 21.00 h a 23.00 h Observaciones Només es permetrà que els gossos vagin deslligats en les franges horàries assenyalades i en l’espai que apareix puntejat en el mapa. Els gossos, deslligats o lligats, no poden accedir a les àrees de joc infantil si n’hi ha. Recordeu que heu de prioritzar sempre les necessitats de les persones amb gossos d’assistència i la bona convivència amb la resta d’usuaris i usuàries de l’espai.",
         "policyNote": "Shared public space: dogs may be off-leash only during the permitted hours. Keep a lead on at other times."
+      },
+      "imageAlt": "View of Parc del Clot",
+      "photoCredit": {
+        "scope": "park",
+        "subject": "Parc del Clot",
+        "artist": "Victoriano Javier Tornel García from Barcelona, España",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parc_del_Clot,_Barcelona.jpg",
+        "changes": "Optimized for the guide. Display may crop the image to fit."
       }
     },
     {
