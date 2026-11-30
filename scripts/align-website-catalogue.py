@@ -14,7 +14,7 @@ CATEGORIES = {'Drink':'cafe', 'Eat':'restaurant', 'Stay':'hotel', 'Shop':'shop',
 def esc(value): return html.escape(str(value or ''), quote=True)
 def slug(value): return re.sub(r'[^a-z0-9]+', '-', str(value).lower()).strip('-')
 def normalized(data):
-    places = data['places'] + [dict(p, id='paris-'+p['key'], city='paris', image=urljoin(BASE,p['images'][0]), images=[urljoin(BASE,i) for i in p['images']], editorial=p['description'], shortDescription=p['meta'], websiteUrl=p.get('instagram'), openingHours=data['paris'].get('openingHours',{}).get(p['key'])) for p in data['paris']['places']]
+    places = data['places'] + [dict(p, id='paris-'+p['key'], city='paris', image=urljoin(BASE,p['images'][0]), images=[urljoin(BASE,i) for i in p['images']], editorial=p['description'], shortDescription=p['meta'], websiteUrl=p.get('websiteUrl') or p.get('instagram'), openingHours=data['paris'].get('openingHours',{}).get(p['key'])) for p in data['paris']['places']]
     # The requested Paris lead remains first, ahead of newly added park entries.
     return sorted(places, key=lambda p: 0 if p['id']=='paris-barkers-brothers' else 1)
 def photo_credit(credit, label=''):

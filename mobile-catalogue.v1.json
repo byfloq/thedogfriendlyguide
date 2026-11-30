@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "barcelona-nudes-el-born-20261128",
-  "generatedAt": "2026-11-28T18:31:12.095532+00:00",
+  "revision": "paris-three-dog-friendly-hotels-20261130",
+  "generatedAt": "2026-11-30T13:07:56.277693+00:00",
   "cities": [
     {
       "id": "barcelona",
@@ -21031,8 +21031,8 @@
     "city": "Paris",
     "country": "France",
     "sourcePage": "https://thedogfriendlyguide.com/paris-guide.html",
-    "lastUpdated": "2026-10-02",
-    "placeCount": 29,
+    "lastUpdated": "2026-11-30",
+    "placeCount": 32,
     "openingHours": {
       "simple-coffee": "Mon, Wed-Fri 08:00-17:30 · Sat-Sun 09:00-17:30 · Tue closed",
       "merlo-cafe": "Mon-Fri 09:15-16:45 · Sat-Sun 10:15-17:30",
@@ -21643,6 +21643,81 @@
           "assets/places/hoy-paris-instagram-2.jpg",
           "assets/places/hoy-paris-instagram-3.jpg"
         ]
+      },
+      {
+        "key": "hotel-alfred-sommier",
+        "name": "Hôtel Alfred Sommier",
+        "arrondissement": 8,
+        "category": "hotel",
+        "area": "madeleine",
+        "meta": "Historic townhouse hotel · Madeleine",
+        "description": "A former private mansion with a courtyard garden near the Madeleine, at 20 Rue de l’Arcade. Dogs are welcome in the hotel, and its bar and restaurants also accept pets.",
+        "instagram": "https://www.instagram.com/hotelalfredsommier/",
+        "websiteUrl": "https://www.alfredsommier.com/en/the-bar.html",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20Alfred%20Sommier%2020%20Rue%20de%20l%27Arcade%2C%2075008%20Paris",
+        "coordinates": [
+          2.323866,
+          48.872052
+        ],
+        "images": [
+          "https://www.alfredsommier.com/site-social-share.jpg"
+        ],
+        "imageAlt": "Stone passage leading to the courtyard of Hôtel Alfred Sommier",
+        "photoCredit": {
+          "subject": "Stone passage leading to the courtyard of Hôtel Alfred Sommier",
+          "artist": "Hôtel Alfred Sommier",
+          "page": "https://www.alfredsommier.com/en/hotel.html"
+        }
+      },
+      {
+        "key": "hotel-la-bourdonnais",
+        "name": "Hôtel La Bourdonnais",
+        "arrondissement": 7,
+        "category": "hotel",
+        "area": "champ-de-mars",
+        "meta": "Boutique hotel · Champ de Mars",
+        "description": "A travel-inspired boutique hotel at 111–113 Avenue de la Bourdonnais, near the Champ de Mars. Dogs stay for €15 per night up to 5 kg and €30 over 5 kg. Keep them on a lead or in a carrier in shared spaces. Dining areas are off limits to pets.",
+        "instagram": "https://www.instagram.com/labourdonnaisparis/",
+        "websiteUrl": "https://www.hotellabourdonnais.com/en/faq",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20La%20Bourdonnais%20111-113%20Avenue%20de%20la%20Bourdonnais%2C%2075007%20Paris",
+        "coordinates": [
+          2.3046207393498728,
+          48.85514159628842
+        ],
+        "images": [
+          "https://d240da3qx28nxn.cloudfront.net/cache/img/la-bourdonnais-junior-suite-197291-360-460-portrait.jpg?q=1769781438"
+        ],
+        "imageAlt": "A junior suite with a timber headboard at Hôtel La Bourdonnais",
+        "photoCredit": {
+          "subject": "A junior suite with a timber headboard at Hôtel La Bourdonnais",
+          "artist": "Hôtel La Bourdonnais",
+          "page": "https://www.hotellabourdonnais.com/en/"
+        }
+      },
+      {
+        "key": "le-narcisse-blanc",
+        "name": "Le Narcisse Blanc Hôtel & Spa",
+        "arrondissement": 7,
+        "category": "hotel",
+        "area": "invalides",
+        "meta": "Boutique hotel & spa · Invalides",
+        "description": "A boutique hotel and spa near Les Invalides, at 19 Boulevard de la Tour-Maubourg. The hotel’s direct-booking terms allow pets by arrangement. Confirm your dog’s stay, any fee and permitted areas with the hotel before booking.",
+        "instagram": "https://www.instagram.com/lenarcisseblanc/",
+        "websiteUrl": "https://www.lenarcisseblanc.com/en/cgv",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Narcisse%20Blanc%20H%C3%B4tel%20%26%20Spa%2019%20Boulevard%20de%20la%20Tour-Maubourg%2C%2075007%20Paris",
+        "coordinates": [
+          2.31042,
+          48.860549
+        ],
+        "images": [
+          "https://cdn.prod.website-files.com/67c81529e7a5b1931e00deed/67c81529e7a5b1931e00e145_lenarcisseblanc-hotel-paris-home-slider3-mob.jpg"
+        ],
+        "imageAlt": "A light-toned guestroom at Le Narcisse Blanc Hôtel & Spa",
+        "photoCredit": {
+          "subject": "A light-toned guestroom at Le Narcisse Blanc Hôtel & Spa",
+          "artist": "Le Narcisse Blanc Hôtel & Spa",
+          "page": "https://www.lenarcisseblanc.com/en"
+        }
       }
     ]
   },
