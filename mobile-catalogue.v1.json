@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "park-covers-20261130",
+  "revision": "barcelona-sin-amor-no-20261130",
   "generatedAt": "2026-11-30T14:09:35+00:00",
   "cities": [
     {
@@ -592,6 +592,46 @@
       },
       "openingHours": "Mon–Fri 08:00–17:00; Sat–Sun 09:00–17:00",
       "openingHoursSourceUrl": "https://www.otsu.es/"
+    },
+    {
+      "id": "barcelona-sin-amor-no",
+      "name": "Sin Amor No",
+      "city": "barcelona",
+      "area": "Poblenou",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & Greek-inspired baking · Poblenou",
+      "editorial": "A morning bar and microbakery at Carrer de Pujades 127. Stop for a flat white, a sesame koulouri or a cinnamon roll scented with mastiha. Public listings report that dogs are welcome. Ask the café about indoor access. Photography: EDVISUAL / Poblenou Urban District and Sin Amor No / Time Out.",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-interior.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-interior.webp",
+        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-bakery.webp"
+      ],
+      "imageAlt": "A sunlit table at Sin Amor No in Poblenou",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sin%20Amor%20No%2C%20Carrer%20de%20Pujades%20127%2C%2008005%20Barcelona",
+      "websiteUrl": "https://www.instagram.com/sin.amor.no/",
+      "coordinates": {
+        "latitude": 41.399513,
+        "longitude": 2.1975975
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "openingHours": "Mon–Fri 08:00–15:30; Sat–Sun 09:30–14:00",
+      "openingHoursSourceUrl": "https://brujula.cafe/en/barcelona/sin-amor-no",
+      "openingHoursCheckedAt": "2026-11-30",
+      "editorialSourceUrl": "https://poblenouurbandistrict.com/es/membres/sin-amor-no/",
+      "dogAccessSourceUrl": "https://koffihub.com/coffeeshops/sin-amor-no-morning-bar",
+      "photoSourceUrls": [
+        "https://media.poblenouurbandistrict.com/2024/03/25072116/mg-6463-1100x832.jpg",
+        "https://media.timeout.com/images/106186179/750/422/image.jpg"
+      ]
     },
     {
       "id": "barcelona-cafe-schallert",
