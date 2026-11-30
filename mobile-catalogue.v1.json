@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "paris-three-dog-friendly-hotels-20261130",
-  "generatedAt": "2026-11-30T13:07:56.277693+00:00",
+  "revision": "paris-apoticari-20261130",
+  "generatedAt": "2026-11-30T14:09:35+00:00",
   "cities": [
     {
       "id": "barcelona",
@@ -21032,7 +21032,7 @@
     "country": "France",
     "sourcePage": "https://thedogfriendlyguide.com/paris-guide.html",
     "lastUpdated": "2026-11-30",
-    "placeCount": 32,
+    "placeCount": 33,
     "openingHours": {
       "simple-coffee": "Mon, Wed-Fri 08:00-17:30 · Sat-Sun 09:00-17:30 · Tue closed",
       "merlo-cafe": "Mon-Fri 09:15-16:45 · Sat-Sun 10:15-17:30",
@@ -21062,7 +21062,8 @@
       "jaja-paris": "Open daily for lunch and dinner",
       "cafe-charlot-paris": "Daily 07:00-02:00",
       "hotel-suzie-blue": "Open 24 hours",
-      "hoy-paris": "Open 24 hours"
+      "hoy-paris": "Open 24 hours",
+      "apoticari": "Wed–Sat 11:00–20:00 · Sun 13:00–19:00 · Mon–Tue closed"
     },
     "places": [
       {
@@ -21717,6 +21718,33 @@
           "subject": "A light-toned guestroom at Le Narcisse Blanc Hôtel & Spa",
           "artist": "Le Narcisse Blanc Hôtel & Spa",
           "page": "https://www.lenarcisseblanc.com/en"
+        }
+      },
+      {
+        "key": "apoticari",
+        "name": "Apoticari · La Tisanerie",
+        "arrondissement": 3,
+        "category": "cafes",
+        "area": "le-marais",
+        "meta": "Herbal infusions & botanical shop · Le Marais",
+        "description": "At a copper counter in the Haut-Marais, Apoticari serves herbal infusions, seasonal botanical drinks and a short menu inspired by Auvergne. You can also browse the brand’s botanical skincare. Dog access is unconfirmed; check with the venue before visiting.",
+        "instagram": "https://www.instagram.com/apoticari_official/",
+        "websiteUrl": "https://www.apoticari.com/pages/visite#tisanerie",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Apoticari%2C%2039%20Rue%20des%20Gravilliers%2C%2075003%20Paris",
+        "coordinates": [
+          2.35561,
+          48.864105
+        ],
+        "images": [
+          "assets/places/apoticari-comptoir.webp",
+          "assets/places/apoticari-boisson.webp",
+          "assets/places/apoticari-plantes.webp"
+        ],
+        "imageAlt": "Copper counter and glassware at Apoticari’s Paris tisanerie",
+        "photoCredit": {
+          "subject": "La Tisanerie in Paris",
+          "artist": "Apoticari",
+          "page": "https://www.apoticari.com/pages/visite#tisanerie"
         }
       }
     ]
