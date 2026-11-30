@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -55,9 +56,24 @@ jobs:
           python3 scripts/check-park-photography.py _site
 
       - name: Upload website
+        id: pages_artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+      - name: Wait for the uploaded Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.pages_artifact.outputs.artifact_id }}
+        run: |
+          for attempt in {1..10}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" --jq '.name == "github-pages" and (.expired | not)' 2>/dev/null | grep -qx true; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "The uploaded GitHub Pages artifact is not visible yet." >&2
+          exit 1
 
       - name: Publish website
         id: deployment
