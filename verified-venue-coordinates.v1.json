@@ -988,5 +988,126 @@
     "sourceUrl": "https://www.openstreetmap.org/node/11892812624",
     "checkedAt": "2026-11-27",
     "evidence": "Named Symple café node at Sredzkistraße45,10435Berlin; website and hours match the official café page."
+  },
+  "barcelona-granja-hidden": {
+    "name": "Granja Hidden · Hidden Coffee Roasters",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Granja%20Hidden%20%C2%B7%20Hidden%20Coffee%20Roasters%2C%20Carrer%20de%20Girona%2059%2C%2008009%20Barcelona",
+    "latitude": 41.39430406,
+    "longitude": 2.17162851,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Girona+59%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de Girona 59, Barcelona"
+  },
+  "barcelona-indigo-cafe-brunch": {
+    "name": "Índigo Café & Brunch",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%8Dndigo%20Caf%C3%A9%20%26%20Brunch%2C%20Carrer%20d%27Enric%20Granados%203%2C%2008007%20Barcelona",
+    "latitude": 41.38745214,
+    "longitude": 2.1626429,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Enric+Granados+3%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer d'Enric Granados 3, Barcelona"
+  },
+  "barcelona-maison-choux": {
+    "name": "Maison Choux Barcelona",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Choux%20Barcelona%2C%20Passeig%20de%20Sant%20Joan%20180%2C%2008037%20Barcelona",
+    "latitude": 41.40331849,
+    "longitude": 2.16483362,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Passeig+de+Sant+Joan+180%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Passeig de Sant Joan 180, Barcelona"
+  },
+  "barcelona-mapa-bakery": {
+    "name": "MAPA Bakery",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MAPA%20Bakery%2C%20Avinguda%20Diagonal%20368%2C%2008037%20Barcelona",
+    "latitude": 41.39961378,
+    "longitude": 2.17085694,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Avinguda+Diagonal+368%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Avinguda Diagonal 368, Barcelona"
+  },
+  "barcelona-nomad-frutas-selectas": {
+    "name": "NOMAD · Frutas Selectas",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NOMAD%20%C2%B7%20Frutas%20Selectas%2C%20Carrer%20de%20Pujades%2095%2C%2008005%20Barcelona",
+    "latitude": 41.39793923,
+    "longitude": 2.19557657,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Pujades+95%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de Pujades 95, Barcelona"
+  },
+  "barcelona-nori-matcha": {
+    "name": "Nori Matcha · Sardenya",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nori%20Matcha%20%C2%B7%20Sardenya%2C%20Carrer%20de%20Sardenya%20198%2C%2008013%20Barcelona",
+    "latitude": 41.39723965,
+    "longitude": 2.18165657,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Sardenya+198%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de Sardenya 198, Barcelona"
+  },
+  "barcelona-old-coffees-house": {
+    "name": "Old Coffees House",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Coffees%20House%2C%20Rambla%20de%20Prat%2010%2C%2008012%20Barcelona",
+    "latitude": 41.40169753,
+    "longitude": 2.15221886,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Rambla+del+Prat+10%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Rambla de Prat 10, Barcelona"
+  },
+  "barcelona-ours": {
+    "name": "OURS",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=OURS%2C%20Carrer%20de%20Santal%C3%B3%2020%2C%2008021%20Barcelona",
+    "latitude": 41.39517125,
+    "longitude": 2.14654727,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Santal%C3%B3+20%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de Santaló 14-20, Barcelona"
+  },
+  "barcelona-pecora": {
+    "name": "Pècora",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=P%C3%A8cora%2C%20Carrer%20de%20Pujades%20113%2C%2008005%20Barcelona",
+    "latitude": 41.3988268,
+    "longitude": 2.19674672,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Pujades+113%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de Pujades 113, Barcelona"
+  },
+  "barcelona-rulli-pasteleria": {
+    "name": "Rulli Pastelería",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rulli%20Pasteler%C3%ADa%2C%20Carrer%20de%20la%20Diputaci%C3%B3%20188%2C%2008011%20Barcelona",
+    "latitude": 41.38534109,
+    "longitude": 2.16051336,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Diputaci%C3%B3+188%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer de la Diputació 188-196, Barcelona"
+  },
+  "barcelona-vera-cafe": {
+    "name": "Vera Café",
+    "city": "barcelona",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vera%20Caf%C3%A9%2C%20Carrer%20d%27en%20M%C3%B2nec%206%2C%2008003%20Barcelona",
+    "latitude": 41.38839639,
+    "longitude": 2.17792135,
+    "precision": "building",
+    "sourceUrl": "https://eines.icgc.cat/geocodificador/cerca?text=Carrer+d%27en+M%C3%B2nec+6%2C+Barcelona&layers=address&size=7",
+    "checkedAt": "2026-12-02",
+    "evidence": "Carrer d'en Mònec 6-8, Barcelona"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "barcelona-hidden-confirmed-20261201",
-  "generatedAt": "2026-12-01T16:54:40.465948+00:00",
+  "revision": "barcelona-cafes-20261202",
+  "generatedAt": "2026-12-02T13:00:00Z",
   "cities": [
     {
       "id": "barcelona",
@@ -639,18 +639,18 @@
     },
     {
       "id": "barcelona-sin-amor-no",
-      "name": "Sin Amor No",
+      "name": "Sin Amor, No",
       "city": "barcelona",
       "area": "Poblenou",
       "category": "Drink",
       "shortDescription": "Specialty coffee & Greek-inspired baking · Poblenou",
-      "editorial": "A morning bar and microbakery at Carrer de Pujades 127. Stop for a flat white, a sesame koulouri or a cinnamon roll scented with mastiha. The team has directly confirmed that dogs are welcome. Photography: EDVISUAL / Poblenou Urban District and Sin Amor No / Time Out.",
-      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-interior.webp",
+      "editorial": "A morning bar and microbakery at Carrer de Pujades 127. Stop for a flat white, a sesame koulouri or a cinnamon roll scented with mastiha. The team has directly confirmed that dogs are welcome.",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-20261202.webp",
       "images": [
-        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-interior.webp",
-        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-bakery.webp"
+        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-20261202.webp",
+        "https://thedogfriendlyguide.com/assets/places/barcelona-sin-amor-no-gallery-20261202.webp"
       ],
-      "imageAlt": "A sunlit table at Sin Amor No in Poblenou",
+      "imageAlt": "Savoury tarts fresh from the oven at Sin Amor, No",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sin%20Amor%20No%2C%20Carrer%20de%20Pujades%20127%2C%2008005%20Barcelona",
       "websiteUrl": "https://www.instagram.com/sin.amor.no/",
       "coordinates": {
@@ -673,11 +673,16 @@
       "editorialSourceUrl": "https://poblenouurbandistrict.com/es/membres/sin-amor-no/",
       "dogAccessSourceUrl": "https://www.instagram.com/sin.amor.no/",
       "photoSourceUrls": [
-        "https://media.poblenouurbandistrict.com/2024/03/25072116/mg-6463-1100x832.jpg",
-        "https://media.timeout.com/images/106186179/750/422/image.jpg"
+        "https://www.instagram.com/sin.amor.no/p/DV6bgdQDfrC/"
       ],
       "dogAccessCheckedAt": "2026-12-01",
-      "dogAccessVerification": "Pet-friendly status confirmed directly by the venue via Instagram; indoor/terrace conditions and amenities were not specified."
+      "dogAccessVerification": "Pet-friendly status confirmed directly by the venue via Instagram; indoor/terrace conditions and amenities were not specified.",
+      "photoCredit": {
+        "subject": "Sin Amor, No",
+        "artist": "@sin.amor.no",
+        "page": "https://www.instagram.com/sin.amor.no/p/DV6bgdQDfrC/"
+      },
+      "instagramUrl": "https://www.instagram.com/sin.amor.no/"
     },
     {
       "id": "barcelona-cafe-schallert",
@@ -1174,6 +1179,479 @@
         "water": false,
         "cocoWasThere": false
       }
+    },
+    {
+      "id": "barcelona-granja-hidden",
+      "name": "Granja Hidden · Hidden Coffee Roasters",
+      "city": "barcelona",
+      "area": "Eixample",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & bakery · Eixample",
+      "editorial": "Hidden Coffee Roasters serves specialty coffee and pastries in a former dairy shop on Carrer de Girona. The team confirmed a visit with Coco at this location.",
+      "address": "Carrer de Girona 59, 08009 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-granja-hidden-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-granja-hidden-20261202.webp"
+      ],
+      "imageAlt": "A sandwich and coffee on a dark table at Granja Hidden",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Granja%20Hidden%20%C2%B7%20Hidden%20Coffee%20Roasters%2C%20Carrer%20de%20Girona%2059%2C%2008009%20Barcelona",
+      "websiteUrl": "https://hiddencoffeeroasters.com/en/contact/",
+      "instagramUrl": "https://www.instagram.com/granjahidden/",
+      "coordinates": {
+        "latitude": 41.39430406,
+        "longitude": 2.17162851
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://hiddencoffeeroasters.com/en/contact/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/granjahidden/p/De1FxDjCO6Q/"
+      ],
+      "photoCredit": {
+        "subject": "Granja Hidden · Hidden Coffee Roasters",
+        "artist": "@granjahidden",
+        "page": "https://www.instagram.com/granjahidden/p/De1FxDjCO6Q/"
+      },
+      "dogAccessCheckedAt": "2026-12-02",
+      "dogAccessVerification": "The venue agreed to a visit with Coco. General access conditions were not specified."
+    },
+    {
+      "id": "barcelona-indigo-cafe-brunch",
+      "name": "Índigo Café & Brunch",
+      "city": "barcelona",
+      "area": "Eixample",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & brunch · Eixample",
+      "editorial": "A café on Enric Granados for specialty coffee, brunch, bagels and cakes made in-house. Ask the café about dog access before visiting.",
+      "address": "Carrer d'Enric Granados 3, 08007 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-indigo-cafe-brunch-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-indigo-cafe-brunch-20261202.webp"
+      ],
+      "imageAlt": "Hands holding toast at Índigo Café & Brunch",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%8Dndigo%20Caf%C3%A9%20%26%20Brunch%2C%20Carrer%20d%27Enric%20Granados%203%2C%2008007%20Barcelona",
+      "websiteUrl": "https://indigocafebarcelona.com/",
+      "instagramUrl": "https://www.instagram.com/indigocafebarcelona/",
+      "coordinates": {
+        "latitude": 41.38745214,
+        "longitude": 2.1626429
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://indigocafebarcelona.com/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/indigocafebarcelona/p/DgFOr1woCXu/"
+      ],
+      "photoCredit": {
+        "subject": "Índigo Café & Brunch",
+        "artist": "@indigocafebarcelona",
+        "page": "https://www.instagram.com/indigocafebarcelona/p/DgFOr1woCXu/"
+      }
+    },
+    {
+      "id": "barcelona-maison-choux",
+      "name": "Maison Choux Barcelona",
+      "city": "barcelona",
+      "area": "Gràcia",
+      "category": "Drink",
+      "shortDescription": "Choux pastries & coffee · Gràcia",
+      "editorial": "A pastry shop and café on Passeig de Sant Joan built around French choux. Barcelona Food Experience describes it as dog friendly. Ask the café about indoor access.",
+      "address": "Passeig de Sant Joan 180, 08037 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-maison-choux-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-maison-choux-20261202.webp"
+      ],
+      "imageAlt": "Choux pastries displayed on a stand beside flowers",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Choux%20Barcelona%2C%20Passeig%20de%20Sant%20Joan%20180%2C%2008037%20Barcelona",
+      "websiteUrl": "https://www.instagram.com/maisonchouxbcn/",
+      "instagramUrl": "https://www.instagram.com/maisonchouxbcn/",
+      "coordinates": {
+        "latitude": 41.40331849,
+        "longitude": 2.16483362
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.barcelonafoodexperience.com/blog/maison-choux",
+      "photoSourceUrls": [
+        "https://www.instagram.com/maisonchouxbcn/p/Da-f9SBgnr1/"
+      ],
+      "photoCredit": {
+        "subject": "Maison Choux Barcelona",
+        "artist": "@maisonchouxbcn",
+        "page": "https://www.instagram.com/maisonchouxbcn/p/Da-f9SBgnr1/"
+      },
+      "dogAccessSourceUrl": "https://www.barcelonafoodexperience.com/blog/maison-choux"
+    },
+    {
+      "id": "barcelona-mapa-bakery",
+      "name": "MAPA Bakery",
+      "city": "barcelona",
+      "area": "Eixample",
+      "category": "Drink",
+      "shortDescription": "Sourdough bakery & coffee · Eixample",
+      "editorial": "A bakery on Avinguda Diagonal for sourdough, seasonal pastries and specialty coffee. Dogs are welcome indoors.",
+      "address": "Avinguda Diagonal 368, 08037 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-mapa-bakery-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-mapa-bakery-20261202.webp"
+      ],
+      "imageAlt": "Sourdough loaves on wooden shelves at MAPA Bakery",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MAPA%20Bakery%2C%20Avinguda%20Diagonal%20368%2C%2008037%20Barcelona",
+      "websiteUrl": "https://www.mapabakery.com/",
+      "instagramUrl": "https://www.instagram.com/mapa.bread/",
+      "coordinates": {
+        "latitude": 41.39961378,
+        "longitude": 2.17085694
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.mapabakery.com/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/mapa.bread/p/DfpL6Rqjf_R/"
+      ],
+      "photoCredit": {
+        "subject": "MAPA Bakery",
+        "artist": "@mapa.bread",
+        "page": "https://www.instagram.com/mapa.bread/p/DfpL6Rqjf_R/"
+      },
+      "openingHours": "Tue–Sat 08:30–20:30 · Sun 08:30–15:00 · Mon closed",
+      "openingHoursSourceUrl": "https://www.mapabakery.com/",
+      "openingHoursCheckedAt": "2026-12-02",
+      "dogAccessCheckedAt": "2026-12-02",
+      "dogAccessVerification": "Venue confirmation shared by the guide team."
+    },
+    {
+      "id": "barcelona-nomad-frutas-selectas",
+      "name": "NOMAD · Frutas Selectas",
+      "city": "barcelona",
+      "area": "Poblenou",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & roastery · Poblenou",
+      "editorial": "NOMAD’s Poblenou coffee bar on Carrer de Pujades serves its own roasted coffees. Ask the café about dog access before visiting.",
+      "address": "Carrer de Pujades 95, 08005 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-nomad-frutas-selectas-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-nomad-frutas-selectas-20261202.webp"
+      ],
+      "imageAlt": "Barista at the NOMAD Frutas Selectas coffee counter",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NOMAD%20%C2%B7%20Frutas%20Selectas%2C%20Carrer%20de%20Pujades%2095%2C%2008005%20Barcelona",
+      "websiteUrl": "https://nomadcoffee.pro/pages/contact",
+      "instagramUrl": "https://www.instagram.com/nomadcoffee/",
+      "coordinates": {
+        "latitude": 41.39793923,
+        "longitude": 2.19557657
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://nomadcoffee.pro/pages/contact",
+      "photoSourceUrls": [
+        "https://www.instagram.com/nomadcoffee/p/Df9f6k4Do9v/"
+      ],
+      "photoCredit": {
+        "subject": "NOMAD · Frutas Selectas",
+        "artist": "@nomadcoffee",
+        "page": "https://www.instagram.com/nomadcoffee/p/Df9f6k4Do9v/",
+        "changes": "Promotional text removed."
+      }
+    },
+    {
+      "id": "barcelona-nori-matcha",
+      "name": "Nori Matcha · Sardenya",
+      "city": "barcelona",
+      "area": "Fort Pienc",
+      "category": "Drink",
+      "shortDescription": "Matcha bar · Fort Pienc",
+      "editorial": "Nori’s original matcha bar on Carrer de Sardenya serves matcha drinks in ceramics. The team agreed to a visit with Coco. Ask the café about regular dog access before visiting.",
+      "address": "Carrer de Sardenya 198, 08013 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-nori-matcha-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-nori-matcha-20261202.webp"
+      ],
+      "imageAlt": "Nori Matcha drinks in ceramic cups beside a floral arrangement",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nori%20Matcha%20%C2%B7%20Sardenya%2C%20Carrer%20de%20Sardenya%20198%2C%2008013%20Barcelona",
+      "websiteUrl": "https://norimatcha.com/policies/contact-information",
+      "instagramUrl": "https://www.instagram.com/norinorimatcha/",
+      "coordinates": {
+        "latitude": 41.39723965,
+        "longitude": 2.18165657
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://norimatcha.com/policies/contact-information",
+      "photoSourceUrls": [
+        "https://www.instagram.com/norinorimatcha/p/DWBRcogDGwB/"
+      ],
+      "photoCredit": {
+        "subject": "Nori Matcha · Sardenya",
+        "artist": "@norinorimatcha",
+        "page": "https://www.instagram.com/norinorimatcha/p/DWBRcogDGwB/"
+      },
+      "dogAccessCheckedAt": "2026-12-02",
+      "dogAccessVerification": "The venue agreed to a visit with Coco. General access conditions were not specified."
+    },
+    {
+      "id": "barcelona-old-coffees-house",
+      "name": "Old Coffees House",
+      "city": "barcelona",
+      "area": "Gràcia",
+      "category": "Drink",
+      "shortDescription": "Coffee, matcha & pastries · Gràcia",
+      "editorial": "A small coffee bar on Rambla de Prat for coffee, matcha and a sweet bite. Ask the café about dog access before visiting.",
+      "address": "Rambla de Prat 10, 08012 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-old-coffees-house-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-old-coffees-house-20261202.webp"
+      ],
+      "imageAlt": "Hands holding a ceramic coffee cup next to a cookie at Old Coffees House",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Coffees%20House%2C%20Rambla%20de%20Prat%2010%2C%2008012%20Barcelona",
+      "websiteUrl": "https://www.instagram.com/oldcoffeeshouse/",
+      "instagramUrl": "https://www.instagram.com/oldcoffeeshouse/",
+      "coordinates": {
+        "latitude": 41.40169753,
+        "longitude": 2.15221886
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.instagram.com/oldcoffeeshouse/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/oldcoffeeshouse/p/Df7nxseka1X/"
+      ],
+      "photoCredit": {
+        "subject": "Old Coffees House",
+        "artist": "@oldcoffeeshouse",
+        "page": "https://www.instagram.com/oldcoffeeshouse/p/Df7nxseka1X/"
+      }
+    },
+    {
+      "id": "barcelona-ours",
+      "name": "OURS",
+      "city": "barcelona",
+      "area": "Sant Gervasi",
+      "category": "Drink",
+      "shortDescription": "Coffee, brunch & pastries · Sant Gervasi",
+      "editorial": "A neighbourhood café on Carrer de Santaló for coffee, brunch and pastries. Dogs are welcome indoors and on the terrace.",
+      "address": "Carrer de Santaló 20, 08021 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-ours-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-ours-20261202.webp"
+      ],
+      "imageAlt": "Coffee and pastries carried outside OURS",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=OURS%2C%20Carrer%20de%20Santal%C3%B3%2020%2C%2008021%20Barcelona",
+      "websiteUrl": "https://www.instagram.com/ours.bcn/",
+      "instagramUrl": "https://www.instagram.com/ours.bcn/",
+      "coordinates": {
+        "latitude": 41.39517125,
+        "longitude": 2.14654727
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.instagram.com/ours.bcn/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/ours.bcn/p/Df4TxVxjvod/"
+      ],
+      "photoCredit": {
+        "subject": "OURS",
+        "artist": "@ours.bcn",
+        "page": "https://www.instagram.com/ours.bcn/p/Df4TxVxjvod/"
+      },
+      "openingHours": "Mon–Fri 08:00–16:00 · Sat–Sun 09:00–16:00",
+      "openingHoursSourceUrl": "https://www.instagram.com/ours.bcn/",
+      "openingHoursCheckedAt": "2026-12-02",
+      "dogAccessCheckedAt": "2026-12-02",
+      "dogAccessVerification": "Venue confirmation shared by the guide team."
+    },
+    {
+      "id": "barcelona-pecora",
+      "name": "Pècora",
+      "city": "barcelona",
+      "area": "Poblenou",
+      "category": "Drink",
+      "shortDescription": "Coffee & pastries · Poblenou",
+      "editorial": "A sunny neighbourhood café on Carrer de Pujades for coffee and pastries. Dogs are welcome indoors.",
+      "address": "Carrer de Pujades 113, 08005 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-pecora-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-pecora-20261202.webp"
+      ],
+      "imageAlt": "Sunlit booth and wooden table at Pècora",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=P%C3%A8cora%2C%20Carrer%20de%20Pujades%20113%2C%2008005%20Barcelona",
+      "websiteUrl": "https://www.instagram.com/pecora.cafe/",
+      "instagramUrl": "https://www.instagram.com/pecora.cafe/",
+      "coordinates": {
+        "latitude": 41.3988268,
+        "longitude": 2.19674672
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.instagram.com/pecora.cafe/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/pecora.cafe/p/DgFqc6ojBwz/"
+      ],
+      "photoCredit": {
+        "subject": "Pècora",
+        "artist": "@pecora.cafe",
+        "page": "https://www.instagram.com/pecora.cafe/p/DgFqc6ojBwz/",
+        "changes": "Promotional text removed."
+      },
+      "dogAccessCheckedAt": "2026-12-02",
+      "dogAccessVerification": "Venue confirmation shared by the guide team."
+    },
+    {
+      "id": "barcelona-rulli-pasteleria",
+      "name": "Rulli Pastelería",
+      "city": "barcelona",
+      "area": "Eixample",
+      "category": "Shop",
+      "shortDescription": "Artisan pastry shop · Eixample",
+      "editorial": "An artisan pastry shop on Carrer de la Diputació for tarts and cakes to take home. Ask the shop about dog access before visiting.",
+      "address": "Carrer de la Diputació 188, 08011 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-rulli-pasteleria-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-rulli-pasteleria-20261202.webp"
+      ],
+      "imageAlt": "Fig tart from Rulli Pastelería",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rulli%20Pasteler%C3%ADa%2C%20Carrer%20de%20la%20Diputaci%C3%B3%20188%2C%2008011%20Barcelona",
+      "websiteUrl": "https://www.pasteleriarulli.es/",
+      "instagramUrl": "https://www.instagram.com/rulli.bcn/",
+      "coordinates": {
+        "latitude": 41.38534109,
+        "longitude": 2.16051336
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://www.pasteleriarulli.es/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/rulli.bcn/p/DdmElOeAAr2/"
+      ],
+      "photoCredit": {
+        "subject": "Rulli Pastelería",
+        "artist": "@rulli.bcn",
+        "page": "https://www.instagram.com/rulli.bcn/p/DdmElOeAAr2/"
+      }
+    },
+    {
+      "id": "barcelona-vera-cafe",
+      "name": "Vera Café",
+      "city": "barcelona",
+      "area": "El Born",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & plant-forward brunch · El Born",
+      "editorial": "A neighbourhood café on Carrer d’en Mònec for specialty coffee and plant-forward brunch. Ask the café about dog access before visiting.",
+      "address": "Carrer d'en Mònec 6, 08003 Barcelona",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-vera-cafe-20261202.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-vera-cafe-20261202.webp"
+      ],
+      "imageAlt": "Amber ceramic cups at Vera Café",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vera%20Caf%C3%A9%2C%20Carrer%20d%27en%20M%C3%B2nec%206%2C%2008003%20Barcelona",
+      "websiteUrl": "https://veraacafe.com/",
+      "instagramUrl": "https://www.instagram.com/veraacafe/",
+      "coordinates": {
+        "latitude": 41.38839639,
+        "longitude": 2.17792135
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "editorialSourceUrl": "https://veraacafe.com/",
+      "photoSourceUrls": [
+        "https://www.instagram.com/veraacafe/p/DfPke9njWWt/"
+      ],
+      "photoCredit": {
+        "subject": "Vera Café",
+        "artist": "@veraacafe",
+        "page": "https://www.instagram.com/veraacafe/p/DfPke9njWWt/"
+      },
+      "openingHours": "Mon–Sat 09:00–18:00 · Sun 09:00–17:00",
+      "openingHoursSourceUrl": "https://veraacafe.com/",
+      "openingHoursCheckedAt": "2026-12-02"
     },
     {
       "id": "berlin-soi-and-co",
