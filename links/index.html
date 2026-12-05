@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eadf">
+  <meta name="description" content="Download The Dog Friendly Guide for iPhone or explore our dog-friendly city guides on the web.">
+  <title>Links · The Dog Friendly Guide</title>
+  <link rel="canonical" href="https://thedogfriendlyguide.com/links/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Italiana&amp;display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f2eadf;
+      --paper: #faf7f1;
+      --ink: #26221d;
+      --muted: #685c51;
+      --rule: #d7cec2;
+      --rust: #923f28;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 400 1rem/1.5 "DM Sans", Arial, sans-serif;
+    }
+
+    main {
+      display: grid;
+      min-height: 100svh;
+      place-items: center;
+      padding: clamp(1rem, 5vw, 3rem);
+    }
+
+    .links-card {
+      width: min(100%, 30rem);
+      padding: clamp(1.25rem, 6vw, 2.75rem);
+      border: 1px solid var(--rule);
+      border-radius: 2rem;
+      background: var(--paper);
+      text-align: center;
+    }
+
+    .portrait {
+      display: block;
+      width: 7rem;
+      height: 7rem;
+      margin: 0 auto 1.15rem;
+      border: 4px solid var(--canvas);
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    h1 {
+      margin: 0;
+      font: 400 clamp(2.4rem, 9vw, 3.65rem)/.98 Italiana, Georgia, serif;
+      text-wrap: balance;
+    }
+
+    p {
+      margin: .85rem auto 1.6rem;
+      max-width: 24rem;
+      color: var(--muted);
+      text-wrap: balance;
+    }
+
+    .actions { display: grid; gap: .75rem; }
+
+    .action {
+      display: grid;
+      min-height: 3.5rem;
+      place-items: center;
+      padding: .8rem 1rem;
+      border: 1px solid var(--rule);
+      border-radius: .9rem;
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .action-primary {
+      border-color: var(--rust);
+      background: var(--rust);
+      color: #fffaf3;
+    }
+
+    .action:hover { text-decoration: underline; }
+
+    .action:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 340px) {
+      main { padding: .75rem; }
+      .links-card { border-radius: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="links-card" aria-labelledby="guide-title">
+      <img class="portrait" src="/assets/coco-was-there.jpg" width="112" height="112" alt="Coco, the guide’s red toy poodle">
+      <h1 id="guide-title">The Dog Friendly Guide</h1>
+      <p>Find cafés, hotels and places to go with your dog across Europe.</p>
+      <nav class="actions" aria-label="The Dog Friendly Guide links">
+        <a class="action action-primary" href="https://apps.apple.com/app/apple-store/id6826302224?pt=129669773&amp;ct=Instagram%20Bio&amp;mt=8">Download the app · iPhone</a>
+        <a class="action" href="/">Explore the guide</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
