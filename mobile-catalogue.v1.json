@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "barcelona-cafes-20261202",
+  "revision": "vienna-confirmed-20261206",
   "generatedAt": "2026-12-02T13:00:00Z",
   "cities": [
     {
@@ -42,6 +42,11 @@
       "id": "paris",
       "label": "Paris",
       "subtitle": "The Guide’s edit"
+    },
+    {
+      "id": "vienna",
+      "label": "Vienna",
+      "subtitle": "Bookshop pauses, brunch and a city stay"
     }
   ],
   "places": [
@@ -22137,6 +22142,305 @@
         "terrace": true,
         "water": false,
         "cocoWasThere": false
+      }
+    },
+    {
+      "id": "vienna-sil",
+      "name": "SiL",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Eat",
+      "address": "Babenbergerstraße 5, 1010 Wien",
+      "shortDescription": "All-day breakfast & specialty coffee · Innere Stadt",
+      "editorial": "An all-day breakfast and brunch address on Babenbergerstraße, with specialty coffee and a bright dining room under tall arched windows. Dogs are welcome indoors and on the terrace. The team offers fresh water, a dog menu with treats and a dog loyalty card. Mention your dog when reserving so the team can find a suitable table.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-sil.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-sil.webp"
+      ],
+      "imageAlt": "Tall arched windows and tables inside SiL in Vienna",
+      "websiteUrl": "https://www.sil.wien/home-en",
+      "instagramUrl": "https://www.instagram.com/sil_wien/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SiL%20Babenbergerstra%C3%9Fe%205%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2030162,
+        "longitude": 16.3626141
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors and on the terrace. Fresh water, dog menu and dog loyalty card available. Mention your dog when booking.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Tall arched windows and tables inside SiL in Vienna",
+        "artist": "SiL",
+        "page": "https://www.sil.wien/home-en",
+        "changes": "Resized and converted to WebP."
+      },
+      "openingHours": "Daily 09:00–18:00 · Kitchen until 17:30",
+      "openingHoursSourceUrl": "https://www.sil.wien/home-en",
+      "openingHoursCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "vienna-puro",
+      "name": "Puro",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Burggasse 47, 1070 Wien",
+      "shortDescription": "Asian café, brunch & patisserie · Neubau",
+      "editorial": "An Asian café and patisserie on Burggasse, bringing brunch, coffee, matcha and ube cakes to Neubau. Come for a coffee and a slice of cake, or settle in for an Asian-inspired brunch. The team has confirmed that dogs are welcome without restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-puro.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-puro.webp"
+      ],
+      "imageAlt": "PURO café storefront on Burggasse in Vienna",
+      "websiteUrl": "https://www.instagram.com/puro_vienna/",
+      "instagramUrl": "https://www.instagram.com/puro_vienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puro%20Burggasse%2047%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2043158,
+        "longitude": 16.3516477
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome. The team confirmed no restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "PURO café storefront on Burggasse in Vienna",
+        "artist": "Insiderei",
+        "page": "https://insiderei.com/restaurant-bar/oesterreich-wien-puro-asiatischer-brunch",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-hafi-books",
+      "name": "Hafi Books + Coffee",
+      "city": "vienna",
+      "area": "Margareten",
+      "category": "Shop",
+      "address": "Rechte Wienzeile 45/1, 1050 Wien",
+      "shortDescription": "Independent English bookshop & café · Margareten",
+      "editorial": "An independent English-language bookshop and café near Naschmarkt, with modern fiction, design books, photography and magazines. Browse the shelves, pick up a new read and pause for a coffee. Dogs are warmly welcomed inside, and the team can provide water and treats.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-hafi-books.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-hafi-books.webp"
+      ],
+      "imageAlt": "Hafi Books + Coffee team behind a display of books in their Vienna bookshop",
+      "websiteUrl": "https://www.hafibooks.com/",
+      "instagramUrl": "https://www.instagram.com/hafibooks/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hafi%20Books%20%2B%20Coffee%20Rechte%20Wienzeile%2045/1%2C%201050%20Wien",
+      "coordinates": {
+        "latitude": 48.1962571,
+        "longitude": 16.3582076
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors. Water and treats available.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Hafi Books + Coffee team behind a display of books in their Vienna bookshop",
+        "artist": "Hafi Books + Coffee",
+        "page": "https://wienerleben.wko.at/entdecken-und-erleben/68d393b2fc1204b2f9c58784/hafi-books-coffee",
+        "changes": "Resized and converted to WebP."
+      },
+      "openingHours": "Tue–Fri 11:30–19:00 · Sat 10:30–18:30",
+      "openingHoursSourceUrl": "https://www.hafibooks.com/",
+      "openingHoursCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "vienna-mis-booknook",
+      "name": "Mi’s Booknook",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Shop",
+      "address": "Lerchenfelder Straße 113, 1070 Wien",
+      "shortDescription": "Bookshop, coffee & tea · Neubau",
+      "editorial": "A small bookshop and reading café on Lerchenfelder Straße, with English and German books, tea, coffee and cosy window seats. Browse at your own pace and stay for a quiet reading break. Dogs are welcome as long as they feel comfortable around unfamiliar people and potentially other dogs.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-mis-booknook.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-mis-booknook.webp"
+      ],
+      "imageAlt": "Books and candles displayed inside Mi’s Booknook in Vienna",
+      "websiteUrl": "https://www.instagram.com/misbooknook/",
+      "instagramUrl": "https://www.instagram.com/misbooknook/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mi%E2%80%99s%20Booknook%20Lerchenfelder%20Stra%C3%9Fe%20113%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2077252,
+        "longitude": 16.3417631
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome if comfortable around strangers and potentially other dogs.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Books and candles displayed inside Mi’s Booknook in Vienna",
+        "artist": "Mi’s Booknook",
+        "page": "https://www.meinbezirk.at/neubau/c-freizeit/buchhandlung-mis-booknook-laedt-zum-gemuetlichen-schmoekern_a8536894",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-birbs-bagel",
+      "name": "Birbs Bagel & Matcha",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Eat",
+      "address": "Webgasse 43, 1060 Wien",
+      "shortDescription": "Sourdough bagels & matcha · Mariahilf",
+      "editorial": "A small Webgasse stop for freshly baked sourdough bagels and matcha, grown from a Naschmarkt pop-up into a permanent neighbourhood address. Pick up a bagel or take a short break with a drink. The team has confirmed a warm welcome for dogs; detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-birbs-bagel.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-birbs-bagel.webp"
+      ],
+      "imageAlt": "Freshly baked bagels on a tray at Birbs Bagel & Matcha",
+      "websiteUrl": "https://www.birbsbagel.com/",
+      "instagramUrl": "https://www.instagram.com/birbsbagel/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Birbs%20Bagel%20%26%20Matcha%20Webgasse%2043%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1961044,
+        "longitude": 16.3443488
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome; detailed restrictions not specified by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Freshly baked bagels on a tray at Birbs Bagel & Matcha",
+        "artist": "Martha Afukatudis / Gastro.News",
+        "page": "https://gastro.news/birbs-bagel-matcha-mariahilfs-neuer-bagel-spot/",
+        "changes": "Resized and converted to WebP."
+      },
+      "openingHours": "Daily 09:00–19:00",
+      "openingHoursSourceUrl": "https://www.birbsbagel.com/",
+      "openingHoursCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "vienna-cosmotheca",
+      "name": "Cosmotheca Vienna",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Shop",
+      "address": "Herrengasse 21, 1010 Wien",
+      "shortDescription": "Independent fragrance & beauty store · Innere Stadt",
+      "editorial": "A fragrance and beauty address on Herrengasse, with independent brands and the EveryHuman Algorithmic Perfumery experience for creating a personal scent. Browse something unexpected in the city centre, with your dog alongside you. The Vienna team has directly confirmed that dogs are welcome.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cosmotheca.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cosmotheca.webp"
+      ],
+      "imageAlt": "Fragrance shelves and counter inside Cosmotheca Vienna",
+      "websiteUrl": "https://www.everyhuman.com/ua/en/locations/cosmotheca-vienna",
+      "instagramUrl": "https://www.instagram.com/cosmotheca_vienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cosmotheca%20Vienna%20Herrengasse%2021%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2110816,
+        "longitude": 16.3639852
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the Vienna team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Fragrance shelves and counter inside Cosmotheca Vienna",
+        "artist": "Cosmotheca Vienna",
+        "page": "https://shoppingguideaustria.at/beauty/cosmotheca-vienna",
+        "changes": "Resized and converted to WebP."
+      },
+      "openingHours": "Mon–Fri 10:00–19:00 · Sat 10:00–18:00",
+      "openingHoursSourceUrl": "https://www.everyhuman.com/ua/en/locations/cosmotheca-vienna",
+      "openingHoursCheckedAt": "2026-12-06"
+    },
+    {
+      "id": "vienna-hotel-motto",
+      "name": "Hotel MOTTO",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Stay",
+      "address": "Mariahilfer Straße 71a, 1060 Wien",
+      "shortDescription": "Boutique hotel · Mariahilf",
+      "editorial": "A boutique hotel on Mariahilfer Straße, mixing Viennese character with Parisian influences and individually styled rooms. The hotel has confirmed that dogs are welcome. Contact the team before booking to arrange your stay and confirm the current pet fee and access rules for shared spaces.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-hotel-motto.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-hotel-motto.webp"
+      ],
+      "imageAlt": "Petite guest room with a large window and mirrors at Hotel MOTTO in Vienna",
+      "websiteUrl": "https://www.hotelmotto.at/en/",
+      "instagramUrl": "https://www.instagram.com/hotelmottovienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20MOTTO%20Mariahilfer%20Stra%C3%9Fe%2071a%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1983659,
+        "longitude": 16.3506546
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome at the hotel. Contact the hotel in advance to confirm arrangements, current pet fee and access to shared areas.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Petite guest room with a large window and mirrors at Hotel MOTTO in Vienna",
+        "artist": "Hotel MOTTO",
+        "page": "https://www.hotelmotto.at/en/",
+        "changes": "Resized and converted to WebP."
       }
     }
   ],

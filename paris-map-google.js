@@ -19,7 +19,7 @@
   const count = document.getElementById('visible-count');
   const status = document.getElementById('map-status');
   const setup = document.getElementById('google-map-setup');
-  const categoryNames = { cafe: 'Café', restaurant: 'Restaurant', shop: 'Dog shop', hotel: 'Hotel', walk: 'Park', grooming: 'Dog grooming' };
+  const categoryNames = { cafe: 'Café', restaurant: 'Restaurant', shop: cityId === 'vienna' ? 'Shop' : 'Dog shop', hotel: 'Hotel', walk: 'Park', grooming: 'Dog grooming' };
   const markerKind = place => window.TdfgMapMarkers.kind(place);
   const categoryIcons = {
     cafe: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h11v5.5A4.5 4.5 0 0 1 11.5 18h-2A4.5 4.5 0 0 1 5 13.5V8Zm11 2h1.5a2.5 2.5 0 0 1 0 5H16M7 5.5c0-1 1-1 1-2M11 5.5c0-1 1-1 1-2M4 20h14"/></svg>',

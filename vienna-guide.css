@@ -1,0 +1,11 @@
+.vienna-guide-page .place-thumb{position:relative;overflow:hidden;aspect-ratio:4/5;background-image:none!important}
+.vienna-guide-page .editorial-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vienna-view-switch{display:flex;justify-content:center;gap:8px;padding:16px;border-bottom:1px solid var(--rule)}
+.vienna-view-switch button{padding:12px 28px;border:1px solid var(--rule);background:transparent;color:var(--ink);font:500 11px var(--sans);cursor:pointer}
+.vienna-view-switch button.active{background:var(--ink);color:var(--paper)}
+.vienna-guide-page .guide-map-view iframe{width:100%;height:75vh;border:0}
+.vienna-guide-page.map-view-active .cg-main{display:none}
+.vienna-guide-page .company-identity{flex-basis:100%;font:400 12px/1.6 Arial,sans-serif;padding-top:16px}
+.vienna-guide-page .cg-footer{flex-wrap:wrap}
+.vienna-guide-page .guide-discovery{display:none!important}
+.vienna-guide-page .place-card .place-content .desc{display:block!important;overflow:visible!important;-webkit-line-clamp:unset;line-clamp:unset}

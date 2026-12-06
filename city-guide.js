@@ -243,7 +243,7 @@
   };
   const categoryLabels = [
     ['cafe', 'Cafés'], ['restaurant', 'Restaurants'], ['hotel', 'Hotels'],
-    ['grooming', 'Dog Grooming'], ['shop', 'Dog Shops'], ['walk', 'Parks & walks']
+    ['grooming', 'Dog Grooming'], ['shop', location.pathname.endsWith('vienna-guide.html') ? 'Shops & bookshops' : 'Dog Shops'], ['walk', 'Parks & walks']
   ];
 
   cards.forEach(card => {

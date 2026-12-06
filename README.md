@@ -105,3 +105,12 @@ Photo subjects, original source pages, credits and coordinate evidence are in
 `berlin-additions-2026-11-25.json`. The catalogue’s optional `imageAlt` provides
 descriptive alternative text in generated city cards. Specific dog amenities
 are marked only where confirmed; no visit by Coco is implied.
+
+
+## Vienna — 6 December 2026
+
+Vienna is published through the existing shared catalogue, with SiL, Puro, Hafi Books + Coffee, Mi’s Booknook, Birbs Bagel & Matcha, Cosmotheca Vienna and Hotel MOTTO. All seven venues confirmed dog access directly by Instagram DM. Detailed conditions remain in each entry; inclusion does not imply a Coco visit.
+
+The responsive guide, homepage chooser, all-city directory, sitemap and shared web/app map include Vienna. Venue addresses were checked against public business sources and OpenStreetMap address points. The municipal map boundary is OpenStreetMap relation 109166. Source pages and photo credits are recorded in `vienna-sources-20261206.json`.
+
+The installed app already refreshes `mobile-catalogue.v1.json` on launch and when returning to the foreground; this content publication does not require a new TestFlight binary. Its existing parser was checked against the new city and all seven entries. Native distance calculations retain their existing handling of new cities with unbundled coordinate rules.

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-06",
+  "selection": [
+    {
+      "id": "vienna-sil",
+      "name": "SiL",
+      "address": "Babenbergerstraße 5, 1010 Wien",
+      "sources": [
+        "https://www.sil.wien/home-en",
+        "https://www.sil.wien/"
+      ],
+      "photo": {
+        "subject": "Tall arched windows and tables inside SiL in Vienna",
+        "artist": "SiL",
+        "page": "https://www.sil.wien/home-en",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome indoors and on the terrace. Fresh water, dog menu and dog loyalty card available. Mention your dog when booking.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Babenbergerstra%C3%9Fe+5%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-puro",
+      "name": "Puro",
+      "address": "Burggasse 47, 1070 Wien",
+      "sources": [
+        "https://insiderei.com/restaurant-bar/oesterreich-wien-puro-asiatischer-brunch",
+        "https://www.instagram.com/puro_vienna/"
+      ],
+      "photo": {
+        "subject": "PURO café storefront on Burggasse in Vienna",
+        "artist": "Insiderei",
+        "page": "https://insiderei.com/restaurant-bar/oesterreich-wien-puro-asiatischer-brunch",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome. The team confirmed no restrictions.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Burggasse+47%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-hafi-books",
+      "name": "Hafi Books + Coffee",
+      "address": "Rechte Wienzeile 45/1, 1050 Wien",
+      "sources": [
+        "https://www.hafibooks.com/"
+      ],
+      "photo": {
+        "subject": "Hafi Books + Coffee team behind a display of books in their Vienna bookshop",
+        "artist": "Hafi Books + Coffee",
+        "page": "https://wienerleben.wko.at/entdecken-und-erleben/68d393b2fc1204b2f9c58784/hafi-books-coffee",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome indoors. Water and treats available.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Rechte+Wienzeile+45%2C+1050+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-mis-booknook",
+      "name": "Mi’s Booknook",
+      "address": "Lerchenfelder Straße 113, 1070 Wien",
+      "sources": [
+        "https://www.meinbezirk.at/neubau/c-freizeit/buchhandlung-mis-booknook-laedt-zum-gemuetlichen-schmoekern_a8536894",
+        "https://www.instagram.com/misbooknook/"
+      ],
+      "photo": {
+        "subject": "Books and candles displayed inside Mi’s Booknook in Vienna",
+        "artist": "Mi’s Booknook",
+        "page": "https://www.meinbezirk.at/neubau/c-freizeit/buchhandlung-mis-booknook-laedt-zum-gemuetlichen-schmoekern_a8536894",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome if comfortable around strangers and potentially other dogs.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Lerchenfelder+Stra%C3%9Fe+113%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-birbs-bagel",
+      "name": "Birbs Bagel & Matcha",
+      "address": "Webgasse 43, 1060 Wien",
+      "sources": [
+        "https://www.birbsbagel.com/"
+      ],
+      "photo": {
+        "subject": "Freshly baked bagels on a tray at Birbs Bagel & Matcha",
+        "artist": "Martha Afukatudis / Gastro.News",
+        "page": "https://gastro.news/birbs-bagel-matcha-mariahilfs-neuer-bagel-spot/",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome; detailed restrictions not specified by the team.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Webgasse+43%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cosmotheca",
+      "name": "Cosmotheca Vienna",
+      "address": "Herrengasse 21, 1010 Wien",
+      "sources": [
+        "https://www.everyhuman.com/ua/en/locations/cosmotheca-vienna",
+        "https://shoppingguideaustria.at/beauty/cosmotheca-vienna"
+      ],
+      "photo": {
+        "subject": "Fragrance shelves and counter inside Cosmotheca Vienna",
+        "artist": "Cosmotheca Vienna",
+        "page": "https://shoppingguideaustria.at/beauty/cosmotheca-vienna",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the Vienna team.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Herrengasse+21%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-hotel-motto",
+      "name": "Hotel MOTTO",
+      "address": "Mariahilfer Straße 71a, 1060 Wien",
+      "sources": [
+        "https://www.hotelmotto.at/en/",
+        "https://www.hotelmotto.at/en/faqs",
+        "https://www.hotelmotto.at/en/moments"
+      ],
+      "photo": {
+        "subject": "Petite guest room with a large window and mirrors at Hotel MOTTO in Vienna",
+        "artist": "Hotel MOTTO",
+        "page": "https://www.hotelmotto.at/en/",
+        "changes": "Resized and converted to WebP."
+      },
+      "dogPolicy": "Dogs welcome at the hotel. Contact the hotel in advance to confirm arrangements, current pet fee and access to shared areas.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+71a%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    }
+  ]
+}
