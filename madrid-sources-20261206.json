@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "selection": [
+    {
+      "id": "madrid-bo-coffee",
+      "name": "Bô Coffee",
+      "address": "Calle de Espronceda 16, 28003 Madrid",
+      "sources": [
+        "https://www.saborea-madrid.com/gastronomia/bo-specialty-coffee/"
+      ],
+      "photo": {
+        "subject": "Coffee counter and tables inside Bô Coffee in Madrid",
+        "artist": "Aslin Castañeda / The Infatuation",
+        "page": "https://www.theinfatuation.com/madrid/reviews/bo-coffee",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://res.cloudinary.com/the-infatuation/image/upload/c_scale,w_1200,q_auto,f_webp/images/BoCoffee_Interior_AslinCastaneda_Madrid-6_xkegjp"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+de+Espronceda+16%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Dogs welcome throughout the venue, confirmed by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/bocoffeemadrid/"
+    },
+    {
+      "id": "madrid-four",
+      "name": "FOUR",
+      "address": "Calle de Calderón de la Barca 8, 28013 Madrid",
+      "sources": [
+        "https://todoestaenmadrid.com/es/shops/four"
+      ],
+      "photo": {
+        "subject": "Smoked salmon toast served at FOUR in Madrid",
+        "artist": "FOUR",
+        "page": "https://www.instagram.com/four.madrid/p/DcS6KeDjR8N/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://www.instagram.com/four.madrid/p/DcS6KeDjR8N/"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+de+Calder%C3%B3n+de+la+Barca+8%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Dogs of all types welcome, confirmed by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/four.madrid/"
+    },
+    {
+      "id": "madrid-la-papa",
+      "name": "La Papa",
+      "address": "Calle del Barquillo 20, 28004 Madrid",
+      "sources": [
+        "https://lapapa.es/"
+      ],
+      "photo": {
+        "subject": "La Papa storefront and brown awning at Barquillo 20 in Madrid",
+        "artist": "La Papa",
+        "page": "https://lapapa.es/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://lapapa.es/cdn/shop/files/image00002.jpg?v=1788856434&width=2750"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+del+Barquillo+20%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Dogs welcome, confirmed for Madrid. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/lapapa______/"
+    },
+    {
+      "id": "madrid-le-tavernier",
+      "name": "Le Tavernier",
+      "address": "Calle de Mesonero Romanos 13, planta 8, 28004 Madrid",
+      "sources": [
+        "https://www.letavernier.es/en/"
+      ],
+      "photo": {
+        "subject": "Madrid rooftops and evening terrace views from Le Tavernier",
+        "artist": "Le Tavernier",
+        "page": "https://www.letavernier.es/en/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://www.letavernier.es/wp-content/uploads/sites/765/2023/03/espacio-1.jpg"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+de+Mesonero+Romanos+13%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Pets welcome with respect for the space and the experience of other guests.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/letaverniermadrid/"
+    },
+    {
+      "id": "madrid-makaa",
+      "name": "Makáá",
+      "address": "Plaza del Carmen 1, Hotel Thompson, planta 8, 28013 Madrid",
+      "sources": [
+        "https://www.lamuccacompany.com/makaa/"
+      ],
+      "photo": {
+        "subject": "Tables, planting and skyline views at Makáá rooftop in Madrid",
+        "artist": "Makáá / Lamucca",
+        "page": "https://www.lamuccacompany.com/makaa/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://www.lamuccacompany.com/_astro/ig-DdZgh4XirRT.CViyLjzC_Z135zn1.webp"
+      },
+      "coordinatesSource": "https://www.google.com/maps/place/Mak%C3%A1%C3%A1/@40.4187596,-3.7027875,17z/",
+      "dogPolicy": "Dogs welcome, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/makaarooftop/"
+    },
+    {
+      "id": "madrid-nofin",
+      "name": "NōFIN",
+      "address": "Puente de Segovia 3, 28011 Madrid",
+      "sources": [
+        "https://ansonybonet.com/en/project/nofin/"
+      ],
+      "photo": {
+        "subject": "NōFIN café window with a purple awning beside Madrid Río",
+        "artist": "Maru Serrano / BURR",
+        "page": "https://burr.studio/projects/nofin/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://burr.studio/wp-content/uploads/2026/02/BURR_Nofin_06-scaled.jpg"
+      },
+      "coordinatesSource": "https://www.google.com/maps/place/N%D0%9E%CC%84FIN+Madrid/@40.4145287,-3.7244618,1062m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd4229b67b17ec7b:0xa5063d2c7a463048!8m2!3d40.4145287!4d-3.7244618!16s%2Fg%2F11yd5p5g81",
+      "dogPolicy": "Dogs allowed only in the paved entrance area of the café. No dogs on the tatami.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "https://www.instagram.com/nofin_madrid/"
+    },
+    {
+      "id": "madrid-lizandro",
+      "name": "Lizandro",
+      "address": "Calle de Amaniel 23, 28015 Madrid",
+      "sources": [
+        "https://lizandro-restaurante.square.site/"
+      ],
+      "photo": {
+        "subject": "Brunch and sharing plates on an outdoor table at Lizandro in Madrid",
+        "artist": "Lizandro / CoverManager",
+        "page": "https://restaurante.covermanager.com/restaurante-lizandro-cafe-cantina/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://restaurante.covermanager.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-17-at-12.20.01.jpeg"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+de+Amaniel+23%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Pet friendly, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-05-19",
+      "dogPolicySource": "https://www.instagram.com/lizandromad/"
+    },
+    {
+      "id": "madrid-lolli-gelato",
+      "name": "Lolli Gelato",
+      "address": "Calle de Palafox 16, 28010 Madrid",
+      "sources": [
+        "https://www.lolligelato.com/"
+      ],
+      "photo": {
+        "subject": "A freshly scooped gelato at Lolli Gelato in Madrid",
+        "artist": "Lolli Gelato",
+        "page": "https://www.lolligelato.com/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://images.squarespace-cdn.com/content/v1/67d32b727f23a827c36aebd6/f7293d0b-9f24-4d77-99a9-d27e7c9bb266/DSCF2043.jpg"
+      },
+      "coordinatesSource": "https://www.google.com/maps/place/Lolli+Gelato/@40.4317844,-3.7013616,17z/",
+      "dogPolicy": "Pet friendly, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-04-24",
+      "dogPolicySource": "https://www.instagram.com/lolligelato/"
+    },
+    {
+      "id": "madrid-natif",
+      "name": "Natif",
+      "address": "Calle de Santa Teresa 2, 28004 Madrid",
+      "sources": [
+        "https://natif.es/",
+        "https://linktr.ee/natifcafe"
+      ],
+      "photo": {
+        "subject": "A selection of colourful brunch dishes at Natif Coffee & Kitchen in Madrid",
+        "artist": "Natif",
+        "page": "https://natif.es/",
+        "changes": "Resized and converted to WebP.",
+        "originalSource": "https://cdn.myportfolio.com/072ba54b-6c3a-492d-a59e-8e9bb98b9571/d7506ab1-7b1a-4eec-b21e-319bd1b70fce_rw_1920.jpg?h=3cf010b640301a299f30c8c8c227308d"
+      },
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Calle+de+Santa+Teresa+2%2C+Madrid&format=jsonv2&addressdetails=1&limit=1&countrycodes=es",
+      "dogPolicy": "Dog friendly, confirmed by the team. Detailed access conditions were not specified; this listing covers Coffee & Kitchen at Santa Teresa 2.",
+      "dogPolicyConfirmedAt": "2026-05-20",
+      "dogPolicySource": "https://www.instagram.com/natifcafe/"
+    }
+  ],
+  "excluded": [
+    "Rasputín",
+    "In-verso",
+    "Loca Obsesión",
+    "Postal y Tinta",
+    "Panem",
+    "Lentes y Lattes",
+    "Santo Bakehouse",
+    "Hola Coffee"
+  ]
+}

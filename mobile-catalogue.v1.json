@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "vienna-17-confirmed-20261206",
+  "revision": "madrid-confirmed-20261206",
   "generatedAt": "2026-12-02T13:00:00Z",
   "cities": [
     {
@@ -22852,6 +22852,375 @@
         "page": "https://kaffeealtwien.com/",
         "changes": "Resized and converted to WebP."
       }
+    },
+    {
+      "id": "madrid-bo-coffee",
+      "name": "Bô Coffee",
+      "city": "madrid",
+      "area": "Chamberi",
+      "category": "Drink",
+      "address": "Calle de Espronceda 16, 28003 Madrid",
+      "shortDescription": "Specialty coffee & brunch · Chamberí",
+      "editorial": "A neighbourhood specialty coffee and brunch stop at Espronceda 16, with toast, pancakes and a relaxed café setting. The team welcomes dogs throughout the space.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-bo-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-bo-coffee.webp"
+      ],
+      "imageAlt": "Coffee counter and tables inside Bô Coffee in Madrid",
+      "photoCredit": {
+        "subject": "Coffee counter and tables inside Bô Coffee in Madrid",
+        "artist": "Aslin Castañeda / The Infatuation",
+        "page": "https://www.theinfatuation.com/madrid/reviews/bo-coffee",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/bocoffeemadrid/",
+      "instagramUrl": "https://www.instagram.com/bocoffeemadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B4%20Coffee%20Calle%20de%20Espronceda%2016%2C%2028003%20Madrid",
+      "coordinates": {
+        "latitude": 40.4405158,
+        "longitude": -3.6978586
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome throughout the venue, confirmed by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-four",
+      "name": "FOUR",
+      "city": "madrid",
+      "area": "Los Austrias",
+      "category": "Drink",
+      "address": "Calle de Calderón de la Barca 8, 28013 Madrid",
+      "shortDescription": "Specialty coffee, brunch & natural wine · Los Austrias",
+      "editorial": "A café by Plaza del Biombo, serving specialty coffee, seasonal brunch plates and natural wine at Calderón de la Barca 8. The team has confirmed that dogs of all types are welcome.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-four.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-four.webp"
+      ],
+      "imageAlt": "Smoked salmon toast served at FOUR in Madrid",
+      "photoCredit": {
+        "subject": "Smoked salmon toast served at FOUR in Madrid",
+        "artist": "FOUR",
+        "page": "https://www.instagram.com/four.madrid/p/DcS6KeDjR8N/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/four.madrid/",
+      "instagramUrl": "https://www.instagram.com/four.madrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=FOUR%20Calle%20de%20Calder%C3%B3n%20de%20la%20Barca%208%2C%2028013%20Madrid",
+      "coordinates": {
+        "latitude": 40.4159959,
+        "longitude": -3.7110918
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs of all types welcome, confirmed by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-la-papa",
+      "name": "La Papa",
+      "city": "madrid",
+      "area": "Chueca",
+      "category": "Eat",
+      "address": "Calle del Barquillo 20, 28004 Madrid",
+      "shortDescription": "Daytime kitchen & specialty coffee · Chueca",
+      "editorial": "La Papa’s Barquillo 20 address brings daytime cooking and specialty coffee to Chueca, in a space shaped by warm, organic design. The team has confirmed that dogs are welcome; access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-la-papa.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-la-papa.webp"
+      ],
+      "imageAlt": "La Papa storefront and brown awning at Barquillo 20 in Madrid",
+      "photoCredit": {
+        "subject": "La Papa storefront and brown awning at Barquillo 20 in Madrid",
+        "artist": "La Papa",
+        "page": "https://lapapa.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/lapapa______/",
+      "instagramUrl": "https://www.instagram.com/lapapa______/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Papa%20Calle%20del%20Barquillo%2020%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.421766,
+        "longitude": -3.6955967
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed for Madrid. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-le-tavernier",
+      "name": "Le Tavernier",
+      "city": "madrid",
+      "area": "Gran Via",
+      "category": "Eat",
+      "address": "Calle de Mesonero Romanos 13, planta 8, 28004 Madrid",
+      "shortDescription": "Rooftop, cocktails & dining · Gran Vía",
+      "editorial": "A planted rooftop above Gran Vía for cocktails, sharing plates and city views. Enter through INNSiDE Madrid Gran Vía at Mesonero Romanos 13 and head to the eighth floor. Pets are welcome with consideration for the space and fellow guests.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-le-tavernier.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-le-tavernier.webp"
+      ],
+      "imageAlt": "Madrid rooftops and evening terrace views from Le Tavernier",
+      "photoCredit": {
+        "subject": "Madrid rooftops and evening terrace views from Le Tavernier",
+        "artist": "Le Tavernier",
+        "page": "https://www.letavernier.es/en/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.letavernier.es/en/",
+      "instagramUrl": "https://www.instagram.com/letaverniermadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Tavernier%20Calle%20de%20Mesonero%20Romanos%2013%2C%20planta%208%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.4205001,
+        "longitude": -3.7039558
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Pets welcome with respect for the space and the experience of other guests.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-makaa",
+      "name": "Makáá",
+      "city": "madrid",
+      "area": "Sol",
+      "category": "Eat",
+      "address": "Plaza del Carmen 1, Hotel Thompson, planta 8, 28013 Madrid",
+      "shortDescription": "Rooftop restaurant & cocktails · Sol",
+      "editorial": "On the eighth floor of Thompson Madrid at Plaza del Carmen, Makáá pairs cooking over fire with cocktails and skyline views. The team has confirmed that dogs are welcome; detailed access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-makaa.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-makaa.webp"
+      ],
+      "imageAlt": "Tables, planting and skyline views at Makáá rooftop in Madrid",
+      "photoCredit": {
+        "subject": "Tables, planting and skyline views at Makáá rooftop in Madrid",
+        "artist": "Makáá / Lamucca",
+        "page": "https://www.lamuccacompany.com/makaa/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.lamuccacompany.com/makaa/",
+      "instagramUrl": "https://www.instagram.com/makaarooftop/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mak%C3%A1%C3%A1%20Plaza%20del%20Carmen%201%2C%20Hotel%20Thompson%2C%20planta%208%2C%2028013%20Madrid",
+      "coordinates": {
+        "latitude": 40.4187596,
+        "longitude": -3.7027875
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-nofin",
+      "name": "NōFIN",
+      "city": "madrid",
+      "area": "Madrid Rio",
+      "category": "Drink",
+      "address": "Puente de Segovia 3, 28011 Madrid",
+      "shortDescription": "Cycling café & Japanese-inspired food · Madrid Río",
+      "editorial": "A cycling café and clothing space beside Madrid Río at Puente de Segovia 3, with specialty coffee and Japanese-inspired food. Dogs are welcome only in the paved entrance area of the café. Dogs are not allowed on the tatami.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-nofin.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-nofin.webp"
+      ],
+      "imageAlt": "NōFIN café window with a purple awning beside Madrid Río",
+      "photoCredit": {
+        "subject": "NōFIN café window with a purple awning beside Madrid Río",
+        "artist": "Maru Serrano / BURR",
+        "page": "https://burr.studio/projects/nofin/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/nofin_madrid/",
+      "instagramUrl": "https://www.instagram.com/nofin_madrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=N%C5%8DFIN%20Puente%20de%20Segovia%203%2C%2028011%20Madrid",
+      "coordinates": {
+        "latitude": 40.4145287,
+        "longitude": -3.7244618
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs allowed only in the paved entrance area of the café. No dogs on the tatami.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-lizandro",
+      "name": "Lizandro",
+      "city": "madrid",
+      "area": "Conde Duque",
+      "category": "Eat",
+      "address": "Calle de Amaniel 23, 28015 Madrid",
+      "shortDescription": "Café, brunch & contemporary cantina · Conde Duque",
+      "editorial": "Amaniel 23 is home to this café and contemporary cantina, with specialty coffee, brunch and plates for sharing. The team has confirmed that it is pet friendly; detailed access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-lizandro.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-lizandro.webp"
+      ],
+      "imageAlt": "Brunch and sharing plates on an outdoor table at Lizandro in Madrid",
+      "photoCredit": {
+        "subject": "Brunch and sharing plates on an outdoor table at Lizandro in Madrid",
+        "artist": "Lizandro / CoverManager",
+        "page": "https://restaurante.covermanager.com/restaurante-lizandro-cafe-cantina/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://lizandro-restaurante.square.site/",
+      "instagramUrl": "https://www.instagram.com/lizandromad/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lizandro%20Calle%20de%20Amaniel%2023%2C%2028015%20Madrid",
+      "coordinates": {
+        "latitude": 40.4271257,
+        "longitude": -3.7096043
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Pet friendly, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-05-19",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-lolli-gelato",
+      "name": "Lolli Gelato",
+      "city": "madrid",
+      "area": "Chamberi",
+      "category": "Eat",
+      "address": "Calle de Palafox 16, 28010 Madrid",
+      "shortDescription": "Artisan Italian gelato · Chamberí",
+      "editorial": "An artisan gelato stop at Palafox 16, combining Italian technique with seasonal ingredients and inventive flavours. The team has confirmed that it is pet friendly; detailed access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-lolli-gelato.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-lolli-gelato.webp"
+      ],
+      "imageAlt": "A freshly scooped gelato at Lolli Gelato in Madrid",
+      "photoCredit": {
+        "subject": "A freshly scooped gelato at Lolli Gelato in Madrid",
+        "artist": "Lolli Gelato",
+        "page": "https://www.lolligelato.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.lolligelato.com/",
+      "instagramUrl": "https://www.instagram.com/lolligelato/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lolli%20Gelato%20Calle%20de%20Palafox%2016%2C%2028010%20Madrid",
+      "coordinates": {
+        "latitude": 40.4317844,
+        "longitude": -3.7013616
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Pet friendly, confirmed by the team. Detailed access conditions were not specified.",
+      "dogPolicyConfirmedAt": "2026-04-24",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-natif",
+      "name": "Natif",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Drink",
+      "address": "Calle de Santa Teresa 2, 28004 Madrid",
+      "shortDescription": "Specialty coffee, brunch & pastry · Salesas",
+      "editorial": "Natif Coffee & Kitchen at Santa Teresa 2 brings together specialty coffee, pastry and cooking inspired by the founders’ travels. The team has confirmed that it is dog friendly; detailed access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-natif.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-natif.webp"
+      ],
+      "imageAlt": "A selection of colourful brunch dishes at Natif Coffee & Kitchen in Madrid",
+      "photoCredit": {
+        "subject": "A selection of colourful brunch dishes at Natif Coffee & Kitchen in Madrid",
+        "artist": "Natif",
+        "page": "https://natif.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://natif.es/",
+      "instagramUrl": "https://www.instagram.com/natifcafe/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Natif%20Calle%20de%20Santa%20Teresa%202%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.4261869,
+        "longitude": -3.6965169
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dog friendly, confirmed by the team. Detailed access conditions were not specified; this listing covers Coffee & Kitchen at Santa Teresa 2.",
+      "dogPolicyConfirmedAt": "2026-05-20",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
     }
   ],
   "paris": {
