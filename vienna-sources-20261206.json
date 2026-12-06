@@ -125,6 +125,191 @@
       "dogPolicy": "Dogs welcome at the hotel. Contact the hotel in advance to confirm arrangements, current pet fee and access to shared areas.",
       "confirmation": "Instagram DM, 2026-12-06",
       "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+71a%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-sophie7",
+      "name": "Sophie7",
+      "address": "Apollogasse 21, 1070 Wien · entrance Stollgasse 11",
+      "sources": [
+        "https://www.sophie7.at/",
+        "https://www.sophie7.at/kontakt/"
+      ],
+      "photo": {
+        "subject": "Long community table and red chairs by tall windows at Sophie7",
+        "artist": "Siegfried Stoebich / Sophie7",
+        "page": "https://www.sophie7.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.sophie7.at/wp-content/uploads/2026/10/sophie7-lemi-community-table-siegfried-stoebich.jpg",
+      "dogPolicy": "Dogs welcome throughout the venue, indoors and outdoors.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Apollogasse+21%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-hotel-zeitgeist",
+      "name": "Hotel Zeitgeist Vienna",
+      "address": "Sonnwendgasse 15, 1100 Wien",
+      "sources": [
+        "https://www.zeitgeist-vienna.com/kontakt/",
+        "https://www.zeitgeist-vienna.com/hotel/mit-hund/"
+      ],
+      "photo": {
+        "subject": "Hotel Zeitgeist Vienna exterior on Sonnwendgasse at dusk",
+        "artist": "Sandra Stojkov / Hotel Zeitgeist Vienna",
+        "page": "https://www.zeitgeist-vienna.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.zeitgeist-vienna.com/_astro/Zeitgeist_Aussenansicht_by-Sandra-Stojkov_2014_002_mLrRO.jpg",
+      "dogPolicy": "Register your dog when booking. Dogs welcome in rooms, restaurants, bar, breakfast area and courtyard. Nightly supplement and arrival deposit apply. Leash required; the hotel specifies muzzles in dining areas and excludes designated dangerous/listed breeds. Confirm eligibility and charges before booking.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Sonnwendgasse+15%2C+1100+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cucina-itameshi",
+      "name": "Cucina Itameshi",
+      "address": "Praterstraße 70, 1020 Wien",
+      "sources": [
+        "https://www.cucina-itameshi.at/",
+        "https://www.gaultmillau.at/restaurant/cucina-itameshi"
+      ],
+      "photo": {
+        "subject": "Open kitchen counter and dining tables at Cucina Itameshi",
+        "artist": "Photo supplied to Falstaff",
+        "page": "https://www.falstaff.com/at/news/bachls-restaurant-der-woche-cucina-itameshi",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://falstaff.b-cdn.net/storage/2024/04/Restaurant-der-Woche-Cucina-Itameshi-c-Foto-beigestellt.jpg?aspect_ratio=4%3A3&crop_gravity=middle&width=1200",
+      "dogPolicy": "Dogs welcome. Lively atmosphere and snug seating; notify the team in advance, especially with larger dogs.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Praterstra%C3%9Fe+70%2C+1020+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-maka-ramen",
+      "name": "Maka Ramen",
+      "address": "Wimbergergasse 41, 1070 Wien",
+      "sources": [
+        "https://www.maka-ramen.at/ramen-restaurant"
+      ],
+      "photo": {
+        "subject": "Colourful ceiling artwork and hanging glass lights at Maka Ramen",
+        "artist": "Maka Ramen",
+        "page": "https://www.maka-ramen.at/ramen-restaurant",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://edit.maka-ramen.at/wp-content/uploads/2023/06/2022_MAKAramen_restaurant_01_mobile.jpg",
+      "dogPolicy": "Dogs welcome, any size or shape. The team confirmed no restrictions.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Wimbergergasse+41%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-wildkaffee",
+      "name": "Wildkaffee Vienna",
+      "address": "Pilgramgasse 6, 1050 Wien",
+      "sources": [
+        "https://wild-kaffee.at/en/pages/cafe-vienna-wildkaffee",
+        "https://wild-kaffee.at/pages/standorte"
+      ],
+      "photo": {
+        "subject": "Filter coffee poured into a Wildkaffee cup at the Vienna café",
+        "artist": "Wildkaffee",
+        "page": "https://wild-kaffee.at/en/pages/cafe-vienna-wildkaffee",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://wild-kaffee.at/cdn/shop/files/wildkaffee-pilgramgasse-wien-specialty-coffee.jpg?v=1772549338&width=1600",
+      "dogPolicy": "Dogs welcome at the Vienna café. Water and treats available.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Pilgramgasse+6%2C+1050+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cafe-exchange",
+      "name": "Café Exchange",
+      "address": "Georg-Coch-Platz 2, 1010 Wien",
+      "sources": [
+        "https://www.cafe-exchange.at/"
+      ],
+      "photo": {
+        "subject": "Café Exchange counter inside the bright Postsparkasse banking hall",
+        "artist": "Café Exchange",
+        "page": "https://www.cafe-exchange.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.cafe-exchange.at/s/misc/logo.jpg?t=1790776280",
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Georg-Coch-Platz+2%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-kaffaetscherl",
+      "name": "Kaffätscherl",
+      "address": "Siebensterngasse 25, 1070 Wien",
+      "sources": [
+        "https://www.kaffaetscherl.at/"
+      ],
+      "photo": {
+        "subject": "Kaffätscherl team member holding a coffee at the café entrance",
+        "artist": "Elias Fuhrer / Kaffätscherl",
+        "page": "https://www.kaffaetscherl.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.kaffaetscherl.at/fileadmin/_processed_/e/7/csm_260716_kaffeetscherl_c_eliasfuhrer-1_6a895ae587.webp",
+      "dogPolicy": "All dogs welcome indoors and outdoors. The café has a resident dog, Lui.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Siebensterngasse+25%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-duft-kultur",
+      "name": "Duft & Kultur",
+      "address": "Tuchlauben 17, 1010 Wien",
+      "sources": [
+        "https://www.duftundkultur.at/pages/stores/1010-wien"
+      ],
+      "photo": {
+        "subject": "Duft und Kultur storefront and display window on Tuchlauben",
+        "artist": "HEROLD business listing",
+        "page": "https://www.herold.at/gelbe-seiten/wien/FRV21/duft-und-kultur-aschauer-gmbh-und-co-kg/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.herold.at/FS/picture/8/0/8/6525808.jpg",
+      "dogPolicy": "Dogs welcome in the store. Staff may offer cuddles with the owner’s permission.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Tuchlauben+17%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-ali-juus",
+      "name": "Ali Juus",
+      "address": "Zollergasse 9, 1070 Wien",
+      "sources": [
+        "https://www.alijuus.com/juus-bar/"
+      ],
+      "photo": {
+        "subject": "Window and seating inside the Ali Juus café on Zollergasse",
+        "artist": "Ali Juus",
+        "page": "https://www.alijuus.com/juus-bar/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.alijuus.com/wp-content/uploads/2026/02/IMG_20260221_141010-864x1152.jpg",
+      "dogPolicy": "Dogs welcome. Detailed restrictions not specified by the team.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Zollergasse+9%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-kaffee-alt-wien",
+      "name": "Kaffee Alt Wien",
+      "address": "Bäckerstraße 9, 1010 Wien",
+      "sources": [
+        "https://kaffeealtwien.com/",
+        "https://kaffeealtwien.com/impressum/"
+      ],
+      "photo": {
+        "subject": "Poster-covered walls, red seating and wooden tables inside Kaffee Alt Wien",
+        "artist": "Kaffee Alt Wien",
+        "page": "https://kaffeealtwien.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://kaffeealtwien.com/wp-content/uploads/2021/12/KaffeeAltWien-3-2-scaled.jpg",
+      "dogPolicy": "Dogs welcome inside. Dogs must stay off the sofas.",
+      "confirmation": "Instagram DM, 2026-12-06",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=B%C3%A4ckerstra%C3%9Fe+9%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
     }
   ]
 }

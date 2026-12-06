@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "vienna-confirmed-20261206",
+  "revision": "vienna-17-confirmed-20261206",
   "generatedAt": "2026-12-02T13:00:00Z",
   "cities": [
     {
@@ -46,7 +46,7 @@
     {
       "id": "vienna",
       "label": "Vienna",
-      "subtitle": "Bookshop pauses, brunch and a city stay"
+      "subtitle": "Coffeehouse rituals, lively tables and city stays"
     }
   ],
   "places": [
@@ -22440,6 +22440,416 @@
         "subject": "Petite guest room with a large window and mirrors at Hotel MOTTO in Vienna",
         "artist": "Hotel MOTTO",
         "page": "https://www.hotelmotto.at/en/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-sophie7",
+      "name": "Sophie7",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Eat",
+      "address": "Apollogasse 21, 1070 Wien · entrance Stollgasse 11",
+      "shortDescription": "Restaurant, café & bar · Neubau",
+      "editorial": "A restaurant, café and bar in the former Sophienspital, with seasonal cooking, house-made pastries and a terrace by Sophienpark. The entrance is on Stollgasse 11. The team has confirmed that dogs are welcome throughout the venue, including indoors and outdoors.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-sophie7.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-sophie7.webp"
+      ],
+      "imageAlt": "Long community table and red chairs by tall windows at Sophie7",
+      "websiteUrl": "https://www.sophie7.at/",
+      "instagramUrl": "https://www.instagram.com/sophie7_wien/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sophie7%20Apollogasse%2021%2C%201070%20Wien%20%C2%B7%20entrance%20Stollgasse%2011",
+      "coordinates": {
+        "latitude": 48.1981591,
+        "longitude": 16.3399678
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome throughout the venue, indoors and outdoors.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Long community table and red chairs by tall windows at Sophie7",
+        "artist": "Siegfried Stoebich / Sophie7",
+        "page": "https://www.sophie7.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-hotel-zeitgeist",
+      "name": "Hotel Zeitgeist Vienna",
+      "city": "vienna",
+      "area": "Favoriten",
+      "category": "Stay",
+      "address": "Sonnwendgasse 15, 1100 Wien",
+      "shortDescription": "City hotel near the Hauptbahnhof · Favoriten",
+      "editorial": "A contemporary hotel on Sonnwendgasse, a short walk from Vienna’s main railway station. Dogs are welcome in rooms, restaurant and bar areas, at breakfast and in the courtyard garden after advance registration. The dog package includes bowls, a mat and organic treats; a nightly supplement and arrival deposit apply. The hotel requires dogs to be leashed throughout the property and specifies muzzles in its dining areas. Its published policy excludes designated dangerous or listed breeds. Confirm your dog’s eligibility and the current charges before booking.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-hotel-zeitgeist.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-hotel-zeitgeist.webp"
+      ],
+      "imageAlt": "Hotel Zeitgeist Vienna exterior on Sonnwendgasse at dusk",
+      "websiteUrl": "https://www.zeitgeist-vienna.com/",
+      "instagramUrl": "https://www.instagram.com/hotelzeitgeistvienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Zeitgeist%20Vienna%20Sonnwendgasse%2015%2C%201100%20Wien",
+      "coordinates": {
+        "latitude": 48.182481,
+        "longitude": 16.3786117
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Register your dog when booking. Dogs welcome in rooms, restaurants, bar, breakfast area and courtyard. Nightly supplement and arrival deposit apply. Leash required; the hotel specifies muzzles in dining areas and excludes designated dangerous/listed breeds. Confirm eligibility and charges before booking.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed by the shared Sophie7 / Hotel Zeitgeist team via Instagram DM; detailed house rules checked on the hotel website",
+      "photoCredit": {
+        "subject": "Hotel Zeitgeist Vienna exterior on Sonnwendgasse at dusk",
+        "artist": "Sandra Stojkov / Hotel Zeitgeist Vienna",
+        "page": "https://www.zeitgeist-vienna.com/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-cucina-itameshi",
+      "name": "Cucina Itameshi",
+      "city": "vienna",
+      "area": "Leopoldstadt",
+      "category": "Eat",
+      "address": "Praterstraße 70, 1020 Wien",
+      "shortDescription": "Italian-Japanese kitchen · Leopoldstadt",
+      "editorial": "Italian and Japanese cooking meet in the historic Dogenhof on Praterstraße. Expect seasonal dishes in an ornate dining room with an open kitchen. Dogs are welcome, but the team notes that the restaurant is lively and seating can be snug. Let them know in advance that you are bringing a dog, especially a larger one, so they can plan a suitable table.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cucina-itameshi.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cucina-itameshi.webp"
+      ],
+      "imageAlt": "Open kitchen counter and dining tables at Cucina Itameshi",
+      "websiteUrl": "https://www.cucina-itameshi.at/",
+      "instagramUrl": "https://www.instagram.com/cucina_itameshi_vienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cucina%20Itameshi%20Praterstra%C3%9Fe%2070%2C%201020%20Wien",
+      "coordinates": {
+        "latitude": 48.2169843,
+        "longitude": 16.3893274
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome. Lively atmosphere and snug seating; notify the team in advance, especially with larger dogs.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Open kitchen counter and dining tables at Cucina Itameshi",
+        "artist": "Photo supplied to Falstaff",
+        "page": "https://www.falstaff.com/at/news/bachls-restaurant-der-woche-cucina-itameshi",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-maka-ramen",
+      "name": "Maka Ramen",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Eat",
+      "address": "Wimbergergasse 41, 1070 Wien",
+      "shortDescription": "Ramen & Japanese small plates · Neubau",
+      "editorial": "Ramen and Japanese small plates in a colourful Wimbergergasse dining room, with changing seasonal bowls and artwork overhead. The team has confirmed that dogs of every size and shape are welcome, with no restrictions specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-maka-ramen.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-maka-ramen.webp"
+      ],
+      "imageAlt": "Colourful ceiling artwork and hanging glass lights at Maka Ramen",
+      "websiteUrl": "https://www.maka-ramen.at/ramen-restaurant",
+      "instagramUrl": "https://www.instagram.com/maka.ramen/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maka%20Ramen%20Wimbergergasse%2041%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.206639,
+        "longitude": 16.3384073
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, any size or shape. The team confirmed no restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Colourful ceiling artwork and hanging glass lights at Maka Ramen",
+        "artist": "Maka Ramen",
+        "page": "https://www.maka-ramen.at/ramen-restaurant",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-wildkaffee",
+      "name": "Wildkaffee Vienna",
+      "city": "vienna",
+      "area": "Margareten",
+      "category": "Drink",
+      "address": "Pilgramgasse 6, 1050 Wien",
+      "shortDescription": "Specialty coffee café · Margareten",
+      "editorial": "Wildkaffee’s Vienna café on Pilgramgasse serves specialty espresso, filter coffee and cold brew from its own roastery. Pause over a carefully prepared cup in Margareten. The team has specifically confirmed that dogs are welcome at this Vienna café, with water and treats available.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-wildkaffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-wildkaffee.webp"
+      ],
+      "imageAlt": "Filter coffee poured into a Wildkaffee cup at the Vienna café",
+      "websiteUrl": "https://wild-kaffee.at/en/pages/cafe-vienna-wildkaffee",
+      "instagramUrl": "https://www.instagram.com/wildkaffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Wildkaffee%20Vienna%20Pilgramgasse%206%2C%201050%20Wien",
+      "coordinates": {
+        "latitude": 48.1919026,
+        "longitude": 16.3575373
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome at the Vienna café. Water and treats available.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Filter coffee poured into a Wildkaffee cup at the Vienna café",
+        "artist": "Wildkaffee",
+        "page": "https://wild-kaffee.at/en/pages/cafe-vienna-wildkaffee",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-cafe-exchange",
+      "name": "Café Exchange",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Georg-Coch-Platz 2, 1010 Wien",
+      "shortDescription": "Coffee & culture in the Postsparkasse · Innere Stadt",
+      "editorial": "A coffee and culture stop inside the former banking hall of Otto Wagner’s Postsparkasse. Specialty coffee, house-made cakes and vegetarian lunches share the space with a changing cultural programme. The café team has confirmed that dogs are welcome without restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cafe-exchange.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cafe-exchange.webp"
+      ],
+      "imageAlt": "Café Exchange counter inside the bright Postsparkasse banking hall",
+      "websiteUrl": "https://www.cafe-exchange.at/",
+      "instagramUrl": "https://www.instagram.com/cafe_exchange/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Exchange%20Georg-Coch-Platz%202%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2099779,
+        "longitude": 16.3806477
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Café Exchange counter inside the bright Postsparkasse banking hall",
+        "artist": "Café Exchange",
+        "page": "https://www.cafe-exchange.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-kaffaetscherl",
+      "name": "Kaffätscherl",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Siebensterngasse 25, 1070 Wien",
+      "shortDescription": "Neighbourhood coffee stop · Neubau",
+      "editorial": "A small, modern coffee stop on Siebensterngasse for a quick espresso or a slower neighbourhood pause. Drop in without a reservation. Dogs are welcome both indoors and outdoors, and the café has its own dog, Lui.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-kaffaetscherl.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-kaffaetscherl.webp"
+      ],
+      "imageAlt": "Kaffätscherl team member holding a coffee at the café entrance",
+      "websiteUrl": "https://www.kaffaetscherl.at/",
+      "instagramUrl": "https://www.instagram.com/kaffaetscherl/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaff%C3%A4tscherl%20Siebensterngasse%2025%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2021286,
+        "longitude": 16.3527253
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "All dogs welcome indoors and outdoors. The café has a resident dog, Lui.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Kaffätscherl team member holding a coffee at the café entrance",
+        "artist": "Elias Fuhrer / Kaffätscherl",
+        "page": "https://www.kaffaetscherl.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-duft-kultur",
+      "name": "Duft & Kultur",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Shop",
+      "address": "Tuchlauben 17, 1010 Wien",
+      "shortDescription": "Niche perfumery & concept store · Innere Stadt",
+      "editorial": "A niche perfumery and concept store on Tuchlauben, bringing together independent fragrances, scented candles, skincare and gifts. Take time to explore the shelves and ask for advice on something new. The team has confirmed a warm welcome for dogs, with a fondness for a cuddle when owners agree and time allows.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-duft-kultur.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-duft-kultur.webp"
+      ],
+      "imageAlt": "Duft und Kultur storefront and display window on Tuchlauben",
+      "websiteUrl": "https://www.duftundkultur.at/pages/stores/1010-wien",
+      "instagramUrl": "https://www.instagram.com/duftundkultur/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Duft%20%26%20Kultur%20Tuchlauben%2017%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2106921,
+        "longitude": 16.3710249
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome in the store. Staff may offer cuddles with the owner’s permission.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Duft und Kultur storefront and display window on Tuchlauben",
+        "artist": "HEROLD business listing",
+        "page": "https://www.herold.at/gelbe-seiten/wien/FRV21/duft-und-kultur-aschauer-gmbh-und-co-kg/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-ali-juus",
+      "name": "Ali Juus",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Zollergasse 9, 1070 Wien",
+      "shortDescription": "Juice bar, matcha & coffee · Neubau",
+      "editorial": "A juice bar and café on Zollergasse, serving fresh juices, smoothies, matcha, coffee and a selection of food. A place to pause between the shops of Neubau. The team has directly confirmed that dogs are welcome; detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-ali-juus.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-ali-juus.webp"
+      ],
+      "imageAlt": "Window and seating inside the Ali Juus café on Zollergasse",
+      "websiteUrl": "https://www.alijuus.com/juus-bar/",
+      "instagramUrl": "https://www.instagram.com/ali_juus/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ali%20Juus%20Zollergasse%209%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.1994039,
+        "longitude": 16.3507825
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome. Detailed restrictions not specified by the team.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Window and seating inside the Ali Juus café on Zollergasse",
+        "artist": "Ali Juus",
+        "page": "https://www.alijuus.com/juus-bar/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-kaffee-alt-wien",
+      "name": "Kaffee Alt Wien",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Bäckerstraße 9, 1010 Wien",
+      "shortDescription": "Traditional Viennese coffeehouse & kitchen · Innere Stadt",
+      "editorial": "A Viennese coffeehouse on Bäckerstraße with poster-covered walls, traditional cooking and a history stretching back to 1922. Stop for coffee or settle in for a meal in the old-city atmosphere. Dogs are welcome inside the café, but they must stay off the sofas. The team specifically asks that guests respect this rule.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-kaffee-alt-wien.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-kaffee-alt-wien.webp"
+      ],
+      "imageAlt": "Poster-covered walls, red seating and wooden tables inside Kaffee Alt Wien",
+      "websiteUrl": "https://kaffeealtwien.com/",
+      "instagramUrl": "https://www.instagram.com/kaffee.altwien/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaffee%20Alt%20Wien%20B%C3%A4ckerstra%C3%9Fe%209%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2091716,
+        "longitude": 16.3761236
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome inside. Dogs must stay off the sofas.",
+      "dogPolicyConfirmedAt": "2026-12-06",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "photoCredit": {
+        "subject": "Poster-covered walls, red seating and wooden tables inside Kaffee Alt Wien",
+        "artist": "Kaffee Alt Wien",
+        "page": "https://kaffeealtwien.com/",
         "changes": "Resized and converted to WebP."
       }
     }
