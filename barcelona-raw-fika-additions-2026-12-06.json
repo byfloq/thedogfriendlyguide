@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "places": [
+    {
+      "id": "barcelona-raw-studio",
+      "name": "Raw Studio",
+      "city": "barcelona",
+      "area": "Sant Gervasi",
+      "category": "Drink",
+      "shortDescription": "Coffee, breakfast & baking · Sant Gervasi",
+      "editorial": "A neighbourhood café on Carrer de l’Avenir for coffee, breakfast and baked treats, with a green-tiled counter and a calm, light-filled interior. Dogs are welcome.",
+      "address": "Carrer de l’Avenir 66, 08021 Barcelona",
+      "websiteUrl": "https://www.instagram.com/rawstudio.bcn/",
+      "instagramUrl": "https://www.instagram.com/rawstudio.bcn/",
+      "coordinates": {
+        "latitude": 41.3946915,
+        "longitude": 2.1446504
+      },
+      "editorialSourceUrl": "https://www.barcelonafoodexperience.com/blog/raw-studio",
+      "dogAccessSourceUrl": "https://www.instagram.com/rawstudio.bcn/",
+      "dogAccessVerification": "Dogs welcome, confirmed directly by the venue via Instagram on 6 December 2026. Indoor/terrace conditions not yet specified.",
+      "photoSourceUrls": [
+        "https://www.barcelonafoodexperience.com/blog/raw-studio"
+      ],
+      "photoCredit": {
+        "subject": "Raw Studio interior",
+        "artist": "Maria Astrand / Barcelona Food Experience",
+        "page": "https://www.barcelonafoodexperience.com/blog/raw-studio"
+      },
+      "imageAlt": "Light-filled Raw Studio café with a green-tiled counter, wooden tables and flowers",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-raw-studio-20261206.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-raw-studio-20261206.webp"
+      ],
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogAccessCheckedAt": "2026-12-06",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raw%20Studio%2C%20Carrer%20de%20l%E2%80%99Avenir%2066%2C%2008021%20Barcelona"
+    },
+    {
+      "id": "barcelona-fika-coffee",
+      "name": "Fika Coffee",
+      "city": "barcelona",
+      "area": "Sant Andreu",
+      "category": "Drink",
+      "shortDescription": "Specialty coffee & homemade cakes · Sant Andreu",
+      "editorial": "A neighbourhood coffee stop on Carrer de Rubén Darío, with homemade cakes and an emphasis on local producers. Settle in for a coffee and a sweet bite with your dog.",
+      "address": "Carrer de Rubén Darío 36, 08030 Barcelona",
+      "websiteUrl": "https://fikabcn.com/",
+      "instagramUrl": "https://www.instagram.com/fikacoffeebcn/",
+      "coordinates": {
+        "latitude": 41.4342546,
+        "longitude": 2.1879975
+      },
+      "editorialSourceUrl": "https://fikabcn.com/conocenos/",
+      "dogAccessSourceUrl": "https://fikabcn.com/conocenos/",
+      "dogAccessVerification": "Pet-friendly policy stated on the official website. Free guide inclusion accepted via Instagram on 6 December 2026. Indoor/terrace conditions not yet specified.",
+      "openingHours": "Mon–Fri 08:30–13:00 & 16:30–20:00; Sat 09:00–13:00",
+      "openingHoursSourceUrl": "https://fikabcn.com/",
+      "openingHoursCheckedAt": "2026-12-06",
+      "photoSourceUrls": [
+        "https://fikabcn.com/conocenos/"
+      ],
+      "photoCredit": {
+        "subject": "Fika Coffee barista",
+        "artist": "Fika Coffee · official website",
+        "page": "https://fikabcn.com/conocenos/"
+      },
+      "imageAlt": "Fika Coffee barista pouring milk into a coffee cup, with a croissant in the foreground",
+      "image": "https://thedogfriendlyguide.com/assets/places/barcelona-fika-coffee-20261206.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/barcelona-fika-coffee-20261206.webp"
+      ],
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogAccessCheckedAt": "2026-12-06",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fika%20Coffee%2C%20Carrer%20de%20Rub%C3%A9n%20Dar%C3%ADo%2036%2C%2008030%20Barcelona"
+    }
+  ],
+  "coordinatesSources": {
+    "barcelona-raw-studio": "https://www.openstreetmap.org/node/14444777023",
+    "barcelona-fika-coffee": "Official website Google Maps address link: 41.4342546, 2.1879975"
+  },
+  "scope": "Two new records only; existing selections preserved. Indoor/terrace attributes left unset (false) pending specific confirmation. No Coco visit or collaboration claimed."
+}
