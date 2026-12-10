@@ -1,0 +1,690 @@
+{
+  "checkedOn": "2026-12-10",
+  "scope": "38 additional Vienna addresses with dog policies confirmed directly by their teams. Schani confirmation covers all six hotels; Chasen Brew confirmation applies to the brand’s three Vienna cafés.",
+  "selection": [
+    {
+      "id": "vienna-suessmund",
+      "name": "Süssmund Coffee Shop",
+      "address": "Rauhensteingasse 12, 1010 Wien",
+      "sources": [
+        "https://suessmund-kaffee.com/en/pages/suessmund-kaffee-shop-in-wien",
+        "https://suessmund-kaffee.com/en/pages/suessmund-kaffee-shop-in-wien"
+      ],
+      "photo": {
+        "subject": "Pale pink coffee counter and curved lighting at Süssmund Coffee Shop",
+        "artist": "Süssmund Coffee Shop",
+        "page": "https://suessmund-kaffee.com/en/pages/suessmund-kaffee-shop-in-wien",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://suessmund-kaffee.com/cdn/shop/files/2025-07-24_suessmund_01_edit01_1440x1440_crop_center.jpg?v=1768923186",
+      "dogPolicy": "Dogs welcome indoors, with no specific restrictions. The shop does not provide dedicated dog amenities.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Rauhensteingasse+12%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-j-hornig",
+      "name": "J. Hornig Kaffeebar",
+      "address": "Siebensterngasse 29, 1070 Wien",
+      "sources": [
+        "https://www.jhornig.com/pages/die-j-hornig-kaffeebar",
+        "https://www.jhornig.com/pages/die-j-hornig-kaffeebar"
+      ],
+      "photo": {
+        "subject": "Long wooden table and café counter at J. Hornig Kaffeebar",
+        "artist": "J. Hornig",
+        "page": "https://www.jhornig.com/pages/die-j-hornig-kaffeebar",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.jhornig.com/cdn/shop/files/jhornig-kaffeebar-tisch-stuehle-interieur_710x419.jpg?v=1682327008",
+      "dogPolicy": "Dogs welcome indoors and outdoors, with no specific restrictions.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Siebensterngasse+29%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-the-companion",
+      "name": "The Companion Vienna",
+      "address": "Mariahilfer Straße 127a, 1150 Wien",
+      "sources": [
+        "https://www.companion-hotels.com/",
+        "https://www.companion-hotels.com/"
+      ],
+      "photo": {
+        "subject": "Vintage seating, patterned floor and tall windows in The Companion Vienna lounge",
+        "artist": "The Companion Vienna",
+        "page": "https://www.companion-hotels.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://framerusercontent.com/images/YCnql25OnmlCGhJqyj5uKGdeY.jpg?width=2953&height=2215",
+      "dogPolicy": "Dogs welcome in the hotel’s indoor spaces. Contact the hotel before booking to confirm room arrangements, pet fees and access rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+127a%2C+1150+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-babetown",
+      "name": "Babetown",
+      "address": "Piaristengasse 17, 1080 Wien",
+      "sources": [
+        "https://babetown.at/pages/coffee",
+        "https://babetown.at/pages/coffee"
+      ],
+      "photo": {
+        "subject": "Light café seating and lamps inside Babetown",
+        "artist": "Babetown",
+        "page": "https://babetown.at/pages/coffee",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://babetown.at/cdn/shop/files/Babetown-Store-Fotos-Divers-3.jpg?v=1740047329&width=2048",
+      "dogPolicy": "Dogs welcome. Detailed conditions have not been specified by the team.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Piaristengasse+17%2C+1080+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-monte-ofelio",
+      "name": "Monte Ofelio Bar — Schottenbastei",
+      "address": "Schottenbastei 2, 1010 Wien",
+      "sources": [
+        "https://www.instagram.com/monteofeliobar/",
+        "https://www.raisin.digital/en/explore/austria/region-of-vienna/venues/monte-ofelio-bar-1010-25697/"
+      ],
+      "photo": {
+        "subject": "Coffee counter and red-and-white floor at Monte Ofelio Bar on Schottenbastei",
+        "artist": "Monte Ofelio Bar / Raisin",
+        "page": "https://www.raisin.digital/en/explore/austria/region-of-vienna/venues/monte-ofelio-bar-1010-25697/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://assets.raisin.digital/cdn-cgi/image/fit%3Dcover%2Cwidth%3D960%2Cformat%3Dauto/media/places/bar-monte-ofelio-bar-1010-801959.jpg",
+      "dogPolicy": "Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Schottenbastei+2%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-crudo",
+      "name": "Crudo Vienna",
+      "address": "Gumpendorfer Straße 10–12, 1060 Wien",
+      "sources": [
+        "https://www.instagram.com/crudo.vienna/",
+        "https://www.diepresse.com/20299956/lokalkritik-die-monte-ofelio-brueder-lassens-wieder-krachen"
+      ],
+      "photo": {
+        "subject": "Long tables and red-lit ceiling inside Crudo Vienna",
+        "artist": "Photo published by Die Presse",
+        "page": "https://www.diepresse.com/20299956/lokalkritik-die-monte-ofelio-brueder-lassens-wieder-krachen",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://img.diepresse.com/public/incoming/7qxx6a-Restaurant-Crudo/alternates/ORIGINAL/Restaurant%20Crudo",
+      "dogPolicy": "Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Gumpendorfer+Stra%C3%9Fe+10%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-maison-naya",
+      "name": "Maison Naya",
+      "address": "Siebensterngasse 28, 1070 Wien",
+      "sources": [
+        "https://www.instagram.com/maisonnayavienna/",
+        "https://goodnight.at/locations/maison-naya"
+      ],
+      "photo": {
+        "subject": "Pastry display and coffee counter inside Maison Naya",
+        "artist": "Maison Naya",
+        "page": "https://goodnight.at/locations/maison-naya",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://files.fairu.app/a269b575-81bf-45be-a04b-17a5b374fdce/Maison.jpg?quality=90&focal=22-23-1&format=jpg",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Siebensterngasse+28%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-aufzug-cafe",
+      "name": "Aufzug Café",
+      "address": "Wiedner Gürtel 4/5, 1040 Wien",
+      "sources": [
+        "https://aufzug.cafe/",
+        "https://aufzug.cafe/"
+      ],
+      "photo": {
+        "subject": "Historic lift cabin and coffee tables at Aufzug Café",
+        "artist": "Aufzug Café",
+        "page": "https://aufzug.cafe/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://aufzug.cafe/wp-content/uploads/2023/11/DSC03246-2-768x518.jpg",
+      "dogPolicy": "Dogs welcome, with no formal restrictions. This is a very small, busy café: consider whether your dog feels comfortable in confined spaces with many people.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Wiedner+G%C3%BCrtel+4%2C+1040+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-disco-volante",
+      "name": "Disco Volante",
+      "address": "Gumpendorfer Straße 98, 1060 Wien",
+      "sources": [
+        "https://www.disco-volante.at/",
+        "https://www.disco-volante.at/"
+      ],
+      "photo": {
+        "subject": "Mirror-ball pizza oven and dining tables at Disco Volante",
+        "artist": "Lukas Schaller / Disco Volante",
+        "page": "https://www.disco-volante.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://static.wixstatic.com/media/406b0d_d5324947b1bb4651a6a96467b78974ce~mv2.jpg",
+      "dogPolicy": "Dogs welcome indoors. Dogs must remain on a leash and wear a muzzle at all times. Reserve in advance and tell the team your dog’s size so they can arrange a suitable table.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Gumpendorfer+Stra%C3%9Fe+98%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-the-new-green",
+      "name": "The New Green",
+      "address": "Neustiftgasse 20, 1070 Wien",
+      "sources": [
+        "https://thenewgreen.at/pages/matcha-bar",
+        "https://thenewgreen.at/pages/matcha-bar"
+      ],
+      "photo": {
+        "subject": "Minimalist seating and small tables at The New Green matcha bar",
+        "artist": "The New Green",
+        "page": "https://thenewgreen.at/pages/matcha-bar",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://thenewgreen.at/cdn/shop/files/tng-matcha-bar-tables.jpg?v=1787766158&width=1800",
+      "dogPolicy": "Dogs welcome, provided they are friendly and behave considerately towards everyone around them.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Neustiftgasse+20%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-catch-coffee",
+      "name": "Catch Coffee",
+      "address": "Währinger Straße 22, 1090 Wien",
+      "sources": [
+        "https://catchcoffeevienna.at/",
+        "https://www.immobilienscout24.at/expose/69fcc32dd7a62a7ae4c0d759"
+      ],
+      "photo": {
+        "subject": "Catch Coffee storefront on Währinger Straße",
+        "artist": "Property listing via ImmobilienScout24",
+        "page": "https://www.immobilienscout24.at/expose/69fcc32dd7a62a7ae4c0d759",
+        "changes": "Cropped to the café storefront, resized and converted to WebP."
+      },
+      "photoUrl": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?id=012.0015I00000OgQaI-1776078349-6efd091b09284949bf4f6bd9ea969ce1&q=70",
+      "dogPolicy": "Dogs welcome. Fresh water is available, and the team is happy to offer a little attention if your dog enjoys it.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=W%C3%A4hringer+Stra%C3%9Fe+22%2C+1090+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-paper-republic",
+      "name": "Paper Republic — La Maison",
+      "address": "Sonnenfelsgasse 3, 1010 Wien",
+      "sources": [
+        "https://www.paper-republic.com/blogs/paper-republic/la-maison-shop-opens-in-vienna",
+        "https://www.paper-republic.com/blogs/paper-republic/la-maison-shop-opens-in-vienna"
+      ],
+      "photo": {
+        "subject": "Arched interior and journal displays at Paper Republic La Maison",
+        "artist": "Paper Republic — La Maison",
+        "page": "https://www.paper-republic.com/blogs/paper-republic/la-maison-shop-opens-in-vienna",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.paper-republic.com/cdn/shop/articles/la_maison_-_Large_1c70f50f-46fe-44a9-9713-1c45cc158bb1.jpg?crop=center&height=1200&v=1761122778&width=1200",
+      "dogPolicy": "Dogs welcome inside the shop. No dedicated pet amenities are offered.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Sonnenfelsgasse+3%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-gerstner-palais-todesco",
+      "name": "Gerstner — Palais Todesco",
+      "address": "Kärntner Straße 51, 1010 Wien",
+      "sources": [
+        "https://www.gerstner.at/palaistodesco/cafe-bar-restaurant/",
+        "https://www.gerstner.at/palaistodesco/cafe-bar-restaurant/"
+      ],
+      "photo": {
+        "subject": "Decorated ceiling and café tables at Gerstner in Palais Todesco",
+        "artist": "Gerstner — Palais Todesco",
+        "page": "https://www.gerstner.at/palaistodesco/cafe-bar-restaurant/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.gerstner.at/wp-content/uploads/2025/07/TM_0800.jpg",
+      "dogPolicy": "Dogs welcome at Palais Todesco. This confirmation does not apply to the Gerstner restaurant at Schloss Schönbrunn, where dogs are not allowed.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=K%C3%A4rntner+Stra%C3%9Fe+51%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-rami-tea",
+      "name": "Rami Tea",
+      "address": "Lerchenfelder Straße 94–98/5, 1080 Wien",
+      "sources": [
+        "https://rami-tea.com/pages/contact",
+        "https://rami-tea.com/pages/about-rami-tea"
+      ],
+      "photo": {
+        "subject": "Rami Tea team gathered outside the teahouse",
+        "artist": "Vivi Dybowski / Rami Tea",
+        "page": "https://rami-tea.com/pages/about-rami-tea",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://rami-tea.com/cdn/shop/files/2026_06_24_rami_tea_team_c_Vivi_Dybowski-2.jpg?v=1782289946&width=1500",
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Lerchenfelder+Stra%C3%9Fe+94%2C+1080+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-celinas-matcha",
+      "name": "Celina’s Matcha & Coffee Club",
+      "address": "Kolingasse 3/1, 1090 Wien",
+      "sources": [
+        "https://celinas.at/",
+        "https://celinas.at/"
+      ],
+      "photo": {
+        "subject": "Pumpkin spice matcha latte in a Celina’s cup",
+        "artist": "Celina’s Matcha & Coffee Club",
+        "page": "https://celinas.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://celinas.at/assets/drinks/pumpkin-spice-matcha-latte.jpg",
+      "dogPolicy": "Dogs welcome indoors. A water bowl station and complimentary puppuccinos are available.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Kolingasse+3%2C+1090+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cafe-comet",
+      "name": "Café Comet",
+      "address": "Kirchengasse 44, 1070 Wien",
+      "sources": [
+        "https://www.instagram.com/cafe.comet/",
+        "https://www.mycoffeecup.at/3-fragen-an-helmut-haller-vom-cafe-comet/"
+      ],
+      "photo": {
+        "subject": "Coffee counter and handwritten menu inside Café Comet",
+        "artist": "Café Comet / myCoffeeCup",
+        "page": "https://www.mycoffeecup.at/3-fragen-an-helmut-haller-vom-cafe-comet/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.mycoffeecup.at/wp-content/uploads/2024/08/Cafe-Comet-Theke-me-scaled.jpg",
+      "dogPolicy": "Dogs welcome indoors and outdoors.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Kirchengasse+44%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cha-no-ma",
+      "name": "Cha No Ma",
+      "address": "Faulmanngasse 7, 1040 Wien",
+      "sources": [
+        "https://www.chanomavienna.at/",
+        "https://www.chanomavienna.at/"
+      ],
+      "photo": {
+        "subject": "Bowl of matcha at Cha No Ma",
+        "artist": "Cha No Ma",
+        "page": "https://www.chanomavienna.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://static.wixstatic.com/media/395dab_287163e1b32847358c411826a382150b~mv2.png",
+      "dogPolicy": "Dogs welcome, including indoors.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Faulmanngasse+7%2C+1040+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-the-miners-naschmarkt",
+      "name": "The Miners — Naschmarkt",
+      "address": "Getreidemarkt 1, 1060 Wien",
+      "sources": [
+        "https://www.theminers.eu/the-miners-naschmarkt/",
+        "https://goodnight.at/locations/the-miners"
+      ],
+      "photo": {
+        "subject": "Matcha, cake and water on a table at The Miners Naschmarkt",
+        "artist": "maglovesprettythings / Goodnight.at",
+        "page": "https://goodnight.at/locations/the-miners",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://files.fairu.app/9f1ee3e5-c22d-4971-9500-6da3d79bbccc/theMiners_c_maglovesprettythings.jpeg?quality=90&focal=37-24-1&format=jpg",
+      "dogPolicy": "Dogs welcome, confirmed by The Miners team for their cafés. Detailed restrictions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Getreidemarkt+1%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-gota-coffee",
+      "name": "Gota Coffee Experts",
+      "address": "Mariahilfer Straße 192, 1150 Wien",
+      "sources": [
+        "https://gota.coffee/",
+        "https://gota.coffee/"
+      ],
+      "photo": {
+        "subject": "Gota Coffee team with an award in the café",
+        "artist": "Gota Coffee Experts",
+        "page": "https://gota.coffee/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://gota.coffee/cdn/shop/files/gota-slider-auszeichnung.jpg?v=1796212390",
+      "dogPolicy": "Dogs welcome, confirmed directly by the Gota team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+192%2C+1150+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-chickz",
+      "name": "Chickz",
+      "address": "Gumpendorfer Straße 24, 1060 Wien",
+      "sources": [
+        "https://chickz.at/",
+        "https://chickz.at/"
+      ],
+      "photo": {
+        "subject": "Crispy fried chicken from Chickz",
+        "artist": "Chickz",
+        "page": "https://chickz.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://chickz.at/assets/hero-chickz.webp",
+      "dogPolicy": "Dogs welcome, including indoors.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Gumpendorfer+Stra%C3%9Fe+24%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-zum-schwarzen-kameel",
+      "name": "Zum Schwarzen Kameel",
+      "address": "Bognergasse 5, 1010 Wien",
+      "sources": [
+        "https://schwarzeskameel.at/",
+        "https://schwarzeskameel.at/"
+      ],
+      "photo": {
+        "subject": "Wooden bar and traditional interior at Zum Schwarzen Kameel",
+        "artist": "Zum Schwarzen Kameel",
+        "page": "https://schwarzeskameel.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://schwarzeskameel.at/wp-content/uploads/2025/10/Bildschirmfoto-2025-10-29-um-13.13.52-e1761740851872.png",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Bognergasse+5%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-adlerhof",
+      "name": "Adlerhof",
+      "address": "Burggasse 51, 1070 Wien",
+      "sources": [
+        "https://adlerhof.wien/",
+        "https://www.highlife.at/10-lustige-fakten-ueber-das-wiener-kaffeehaus"
+      ],
+      "photo": {
+        "subject": "Curved seating and decorated walls inside Adlerhof",
+        "artist": "Julius Hirtzberger / WienTourismus",
+        "page": "https://www.highlife.at/10-lustige-fakten-ueber-das-wiener-kaffeehaus",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.highlife.at/fileadmin/Bildergalerie_Destinationen/Wien/Bildergalerie/High_Life_Reisen_Wien_Kaffee_adlerhof_c_WienTourismus_Julius_Hirtzberger.jpg",
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Burggasse+51%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-cafe-glas",
+      "name": "Café Glas",
+      "address": "Mariahilfer Straße 45/7, 1060 Wien",
+      "sources": [
+        "https://www.instagram.com/cafe.glas/",
+        "https://goodnight.at/locations/cafe-glas"
+      ],
+      "photo": {
+        "subject": "Coffee counter beneath the glass roof at Café Glas in Raimundhof",
+        "artist": "Goodnight.at",
+        "page": "https://goodnight.at/locations/cafe-glas",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://files.fairu.app/a225e240-8f8e-49b2-8f4a-6c14ef8381e8/Café Glas (c) Goodnight.at.HEIC?quality=90&format=jpg",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+45%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-beef-glory",
+      "name": "Beef & Glory",
+      "address": "Florianigasse 35, 1080 Wien",
+      "sources": [
+        "https://www.beefandglory.at/en",
+        "https://www.falstaff.com/at/news/beef-glory-neues-steak-restaurant-in-der-josefstadt"
+      ],
+      "photo": {
+        "subject": "Dining tables and steak display inside Beef & Glory",
+        "artist": "Derenko / Falstaff",
+        "page": "https://www.falstaff.com/at/news/beef-glory-neues-steak-restaurant-in-der-josefstadt",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://falstaff.b-cdn.net/storage/2017/09/01-beef-and-glory-c-Derenko-2640.jpg?aspect_ratio=40%3A21&crop_gravity=north&width=1200",
+      "dogPolicy": "Smaller dogs are welcome if they fit comfortably beneath the table or bench. Mention your dog in the online reservation notes so the team can plan ahead.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Florianigasse+35%2C+1080+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-choi",
+      "name": "Choi Café",
+      "address": "Krugerstraße 9, 1010 Wien",
+      "sources": [
+        "https://www.choi-cafe.at/en",
+        "https://www.choi-cafe.at/en"
+      ],
+      "photo": {
+        "subject": "Eggdrop sandwiches from Choi Café",
+        "artist": "Choi Café",
+        "page": "https://www.choi-cafe.at/en",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://static.wixstatic.com/media/25db42_ec199536365e457ea660849b5da4d5e6~mv2.jpg",
+      "dogPolicy": "Dogs welcome indoors. This is a small café with only four indoor tables, so space is limited.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Krugerstra%C3%9Fe+9%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-alice",
+      "name": "Alice",
+      "address": "Krieglergasse 8, 1030 Wien",
+      "sources": [
+        "https://www.instagram.com/alice_wien/",
+        "https://www.wien.info/en/alice-998802"
+      ],
+      "photo": {
+        "subject": "Alice café storefront and outdoor tables in the Weißgerberviertel",
+        "artist": "Gregor Hofbauer / WienTourismus",
+        "page": "https://www.wien.info/en/alice-998802",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.wien.info/resource/image/1123544/19x10/1200/630/9901497edafb392c4ad89f2f25d9f913/D7AD3D7ABDC73DE5EFDC5CE868A1E409/pi-062026-52411-alice-weissgerberviertel.jpg",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Krieglergasse+8%2C+1030+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-das-drittl",
+      "name": "Das Drittl",
+      "address": "Florianigasse 45, 1080 Wien",
+      "sources": [
+        "https://dasdrittl.at/",
+        "https://dasdrittl.at/"
+      ],
+      "photo": {
+        "subject": "Seasonal dish served at Das Drittl",
+        "artist": "Das Drittl",
+        "page": "https://dasdrittl.at/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://dasdrittl.at/images/analog/photo-01.jpg",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Florianigasse+45%2C+1080+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-belle-george",
+      "name": "Belle & George",
+      "address": "Porzellangasse 9, 1090 Wien",
+      "sources": [
+        "https://bellegeorge.com/",
+        "https://bellegeorge.com/"
+      ],
+      "photo": {
+        "subject": "Illuminated Belle & George storefront on Porzellangasse",
+        "artist": "Belle & George",
+        "page": "https://bellegeorge.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://bellegeorge.com/wp-content/uploads/2026/07/store-front-42.webp",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Porzellangasse+9%2C+1090+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-ikigai",
+      "name": "Ikigai Café & Bakery",
+      "address": "Währinger Straße 12, 1090 Wien",
+      "sources": [
+        "https://www.instagram.com/ikigai.at/",
+        "https://wolt.com/en/aut/vienna/venue/ikigai-coffee-bakery"
+      ],
+      "photo": {
+        "subject": "Filled bagels from Ikigai Café & Bakery",
+        "artist": "Ikigai / Wolt",
+        "page": "https://wolt.com/en/aut/vienna/venue/ikigai-coffee-bakery",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://imageproxy.wolt.com/assets/6ae4a238cc148cc674c6d96b",
+      "dogPolicy": "Dogs welcome without restrictions. The team provides a treat and a bowl of water for every dog.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=W%C3%A4hringer+Stra%C3%9Fe+12%2C+1090+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-schani-wien-hauptbahnhof",
+      "name": "Hotel Schani Wien Hauptbahnhof",
+      "address": "Karl-Popper-Straße 22, 1100 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/hotel-schani-wien-hauptbahnhof",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Guest room at Hotel Schani Wien Hauptbahnhof",
+        "artist": "Hotel Schani Wien Hauptbahnhof",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-wien-smart-street-zimmer_670a0065244c28a63ac03f0.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Karl-Popper-Stra%C3%9Fe+22%2C+1100+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-schani-salon",
+      "name": "Hotel Schani Salon",
+      "address": "Mariahilfer Straße 58, 1070 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/hotel-schani-salon",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Bright guest room at Hotel Schani Salon",
+        "artist": "Hotel Schani Salon",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-salon-smart-street-zimmer-5_c509fc6ac44c28a63ad7fe6.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Mariahilfer+Stra%C3%9Fe+58%2C+1070+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-schani-wienblick",
+      "name": "Bio-Hotel Schani Wienblick",
+      "address": "Johann-Staud-Straße 32, 1160 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/bio-hotel-schani-wienblick",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Guest room at Bio-Hotel Schani Wienblick",
+        "artist": "Bio-Hotel Schani Wienblick",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-wienblick-smart-double-zimmer-6_bc09ff6a244c28a651571f4.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Johann-Staud-Stra%C3%9Fe+32%2C+1160+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-schani-uno-city",
+      "name": "Hotel Schani UNO City",
+      "address": "Wagramer Straße 16–18, 1220 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/hotel-schani-uno-city",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Plant-filled lounge at Hotel Schani UNO City",
+        "artist": "Hotel Schani UNO City",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-uno-city-lobby_c509fa6ab44c28a66213332.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Wagramer+Stra%C3%9Fe+16%2C+1220+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-schani-city",
+      "name": "Hotel Schani City",
+      "address": "Große Schiffgasse 10, 1020 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/hotel-schani-city",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Guest room at Hotel Schani City",
+        "artist": "Hotel Schani City",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-city-smart-street-bett-bad_aa09ff69044c28a69f1e403.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://www.schanihotels.com/hotels/hotel-schani-city/anfahrt-kontakt"
+    },
+    {
+      "id": "vienna-schani-naschmarkt",
+      "name": "Hotel Schani Naschmarkt",
+      "address": "Linke Wienzeile 130A, 1060 Wien",
+      "sources": [
+        "https://www.schanihotels.com/en/hotels/hotel-schani-naschmarkt",
+        "https://www.schanihotels.com/en/hotels"
+      ],
+      "photo": {
+        "subject": "Lounge with leather seating at Hotel Schani Naschmarkt",
+        "artist": "Hotel Schani Naschmarkt",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://www.schanihotels.com/assets/hotel-schani-naschmarkt-lounge-4_6f0a0065744c28a6adb474c.jpg",
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Linke+Wienzeile+130A%2C+1060+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-chasen-brew-rilkeplatz",
+      "name": "Chasen Brew — Rilkeplatz 2",
+      "address": "Rilkeplatz 2, 1040 Wien",
+      "sources": [
+        "https://chasenbrew.com/en/pages/cafes",
+        "https://chasenbrew.com/en/pages/cafes"
+      ],
+      "photo": {
+        "subject": "Chasen Brew storefront at Rilkeplatz",
+        "artist": "Chasen Brew — Rilkeplatz 2",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://cdn.shopify.com/s/files/1/0626/4048/8531/files/1040_WIEN.jpg?v=1755267907",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Rilkeplatz+2%2C+1040+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-chasen-brew-seilerstaette",
+      "name": "Chasen Brew — Seilerstätte 18–20",
+      "address": "Seilerstätte 18–20, 1010 Wien",
+      "sources": [
+        "https://chasenbrew.com/en/pages/cafes",
+        "https://chasenbrew.com/en/pages/cafes"
+      ],
+      "photo": {
+        "subject": "Green awning and storefront at Chasen Brew on Seilerstätte",
+        "artist": "Chasen Brew — Seilerstätte 18–20",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://cdn.shopify.com/s/files/1/0626/4048/8531/files/WhatsApp_Image_2026-09-09_at_04.17.45.jpg?v=1789142223",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Seilerst%C3%A4tte+18%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    },
+    {
+      "id": "vienna-chasen-brew-tegetthoffstrasse",
+      "name": "Chasen Brew — Tegetthoffstraße 7",
+      "address": "Tegetthoffstraße 7, 1010 Wien",
+      "sources": [
+        "https://chasenbrew.com/en/pages/cafes",
+        "https://chasenbrew.com/en/pages/cafes"
+      ],
+      "photo": {
+        "subject": "Coffee counter and seating at Chasen Brew on Tegetthoffstraße",
+        "artist": "Chasen Brew — Tegetthoffstraße 7",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      },
+      "photoUrl": "https://cdn.shopify.com/s/files/1/0626/4048/8531/files/chasenbrew_clean_2.png?v=1792831386",
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "coordinatesSource": "https://nominatim.openstreetmap.org/search?q=Tegetthoffstra%C3%9Fe+7%2C+1010+Wien%2C+Austria&format=jsonv2&limit=1&countrycodes=at&addressdetails=1"
+    }
+  ]
+}

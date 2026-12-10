@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "madrid-confirmed-20261210",
+  "revision": "vienna-55-confirmed-20261210",
   "generatedAt": "2026-12-10T21:51:24.700700+00:00",
   "cities": [
     {
@@ -24236,6 +24236,1564 @@
       "dogPolicyCheckedAt": "2026-12-10",
       "dogPolicySource": "Confirmed by the group’s team via @ficusmadrid Instagram DM",
       "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "vienna-suessmund",
+      "name": "Süssmund Coffee Shop",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Rauhensteingasse 12, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "A coffee roastery showroom on Rauhensteingasse, with beans, brewing advice and coffee to enjoy on the spot. Dogs welcome indoors, with no specific restrictions. The shop does not provide dedicated dog amenities.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-suessmund.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-suessmund.webp"
+      ],
+      "imageAlt": "Pale pink coffee counter and curved lighting at Süssmund Coffee Shop",
+      "websiteUrl": "https://suessmund-kaffee.com/en/pages/suessmund-kaffee-shop-in-wien",
+      "instagramUrl": "https://www.instagram.com/suessmund.kaffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=S%C3%BCssmund%20Coffee%20Shop%20Rauhensteingasse%2012%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2059474,
+        "longitude": 16.3722818
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors, with no specific restrictions. The shop does not provide dedicated dog amenities.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Pale pink coffee counter and curved lighting at Süssmund Coffee Shop",
+        "artist": "Süssmund Coffee Shop",
+        "page": "https://suessmund-kaffee.com/en/pages/suessmund-kaffee-shop-in-wien",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-j-hornig",
+      "name": "J. Hornig Kaffeebar",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Siebensterngasse 29, 1070 Wien",
+      "shortDescription": "Coffee & tea · Neubau",
+      "editorial": "A specialty coffee bar on Siebensterngasse, serving espresso, alternative brews and a pause in Neubau. Dogs welcome indoors and outdoors, with no specific restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-j-hornig.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-j-hornig.webp"
+      ],
+      "imageAlt": "Long wooden table and café counter at J. Hornig Kaffeebar",
+      "websiteUrl": "https://www.jhornig.com/pages/die-j-hornig-kaffeebar",
+      "instagramUrl": "https://www.instagram.com/jhornigcoffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=J.%20Hornig%20Kaffeebar%20Siebensterngasse%2029%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2020482,
+        "longitude": 16.3519629
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors and outdoors, with no specific restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Long wooden table and café counter at J. Hornig Kaffeebar",
+        "artist": "J. Hornig",
+        "page": "https://www.jhornig.com/pages/die-j-hornig-kaffeebar",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-the-companion",
+      "name": "The Companion Vienna",
+      "city": "vienna",
+      "area": "Rudolfsheim-Fünfhaus",
+      "category": "Stay",
+      "address": "Mariahilfer Straße 127a, 1150 Wien",
+      "shortDescription": "City stay · Rudolfsheim-Fünfhaus",
+      "editorial": "A contemporary hotel near Westbahnhof, with a lounge and a base between Neubau and Rudolfsheim. Dogs welcome in the hotel’s indoor spaces. Contact the hotel before booking to confirm room arrangements, pet fees and access rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-the-companion.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-the-companion.webp"
+      ],
+      "imageAlt": "Vintage seating, patterned floor and tall windows in The Companion Vienna lounge",
+      "websiteUrl": "https://www.companion-hotels.com/",
+      "instagramUrl": "https://www.instagram.com/companionhotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Companion%20Vienna%20Mariahilfer%20Stra%C3%9Fe%20127a%2C%201150%20Wien",
+      "coordinates": {
+        "latitude": 48.1954342,
+        "longitude": 16.3388475
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome in the hotel’s indoor spaces. Contact the hotel before booking to confirm room arrangements, pet fees and access rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Vintage seating, patterned floor and tall windows in The Companion Vienna lounge",
+        "artist": "The Companion Vienna",
+        "page": "https://www.companion-hotels.com/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-babetown",
+      "name": "Babetown",
+      "city": "vienna",
+      "area": "Josefstadt",
+      "category": "Drink",
+      "address": "Piaristengasse 17, 1080 Wien",
+      "shortDescription": "Coffee & tea · Josefstadt",
+      "editorial": "A neighbourhood café and bar on Piaristengasse in Josefstadt, for coffee and an unhurried break. Dogs welcome. Detailed conditions have not been specified by the team.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-babetown.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-babetown.webp"
+      ],
+      "imageAlt": "Light café seating and lamps inside Babetown",
+      "websiteUrl": "https://babetown.at/pages/coffee",
+      "instagramUrl": "https://www.instagram.com/babetown/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Babetown%20Piaristengasse%2017%2C%201080%20Wien",
+      "coordinates": {
+        "latitude": 48.2078199,
+        "longitude": 16.3508738
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome. Detailed conditions have not been specified by the team.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Light café seating and lamps inside Babetown",
+        "artist": "Babetown",
+        "page": "https://babetown.at/pages/coffee",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-monte-ofelio",
+      "name": "Monte Ofelio Bar — Schottenbastei",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Schottenbastei 2, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "An Italian coffee and aperitivo bar on Schottenbastei. This entry refers to the city-centre bar. Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-monte-ofelio.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-monte-ofelio.webp"
+      ],
+      "imageAlt": "Coffee counter and red-and-white floor at Monte Ofelio Bar on Schottenbastei",
+      "websiteUrl": "https://www.instagram.com/monteofeliobar/",
+      "instagramUrl": "https://www.instagram.com/monteofeliobar/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Monte%20Ofelio%20Bar%20%E2%80%94%20Schottenbastei%20Schottenbastei%202%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2133466,
+        "longitude": 16.3635547
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Coffee counter and red-and-white floor at Monte Ofelio Bar on Schottenbastei",
+        "artist": "Monte Ofelio Bar / Raisin",
+        "page": "https://www.raisin.digital/en/explore/austria/region-of-vienna/venues/monte-ofelio-bar-1010-25697/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-crudo",
+      "name": "Crudo Vienna",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Eat",
+      "address": "Gumpendorfer Straße 10–12, 1060 Wien",
+      "shortDescription": "Food & dining · Mariahilf",
+      "editorial": "An Italian neighbourhood restaurant and bar on Gumpendorfer Straße, from the Monte Ofelio team. Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-crudo.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-crudo.webp"
+      ],
+      "imageAlt": "Long tables and red-lit ceiling inside Crudo Vienna",
+      "websiteUrl": "https://www.instagram.com/crudo.vienna/",
+      "instagramUrl": "https://www.instagram.com/crudo.vienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Crudo%20Vienna%20Gumpendorfer%20Stra%C3%9Fe%2010%E2%80%9312%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.2004607,
+        "longitude": 16.3613404
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions, confirmed by the team for both Monte Ofelio Bar and Crudo Vienna. The team’s own dogs may also be present.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Long tables and red-lit ceiling inside Crudo Vienna",
+        "artist": "Photo published by Die Presse",
+        "page": "https://www.diepresse.com/20299956/lokalkritik-die-monte-ofelio-brueder-lassens-wieder-krachen",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-maison-naya",
+      "name": "Maison Naya",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Siebensterngasse 28, 1070 Wien",
+      "shortDescription": "Coffee & tea · Neubau",
+      "editorial": "A Neubau café bringing Thai influences to coffee, drinks and small plates on Siebensterngasse. Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-maison-naya.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-maison-naya.webp"
+      ],
+      "imageAlt": "Pastry display and coffee counter inside Maison Naya",
+      "websiteUrl": "https://www.instagram.com/maisonnayavienna/",
+      "instagramUrl": "https://www.instagram.com/maisonnayavienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Naya%20Siebensterngasse%2028%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2025661,
+        "longitude": 16.3531836
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Pastry display and coffee counter inside Maison Naya",
+        "artist": "Maison Naya",
+        "page": "https://goodnight.at/locations/maison-naya",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-aufzug-cafe",
+      "name": "Aufzug Café",
+      "city": "vienna",
+      "area": "Wieden",
+      "category": "Drink",
+      "address": "Wiedner Gürtel 4/5, 1040 Wien",
+      "shortDescription": "Coffee & tea · Wieden",
+      "editorial": "A tiny café near the main railway station, where historic lift cabins become intimate coffee seating. Dogs welcome, with no formal restrictions. This is a very small, busy café: consider whether your dog feels comfortable in confined spaces with many people.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-aufzug-cafe.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-aufzug-cafe.webp"
+      ],
+      "imageAlt": "Historic lift cabin and coffee tables at Aufzug Café",
+      "websiteUrl": "https://aufzug.cafe/",
+      "instagramUrl": "https://www.instagram.com/aufzug.cafe/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aufzug%20Caf%C3%A9%20Wiedner%20G%C3%BCrtel%204/5%2C%201040%20Wien",
+      "coordinates": {
+        "latitude": 48.1884446,
+        "longitude": 16.380293
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, with no formal restrictions. This is a very small, busy café: consider whether your dog feels comfortable in confined spaces with many people.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Historic lift cabin and coffee tables at Aufzug Café",
+        "artist": "Aufzug Café",
+        "page": "https://aufzug.cafe/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-disco-volante",
+      "name": "Disco Volante",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Eat",
+      "address": "Gumpendorfer Straße 98, 1060 Wien",
+      "shortDescription": "Food & dining · Mariahilf",
+      "editorial": "A pizzeria on Gumpendorfer Straße, with an eye-catching oven and an animated dining room. Dogs welcome indoors. Dogs must remain on a leash and wear a muzzle at all times. Reserve in advance and tell the team your dog’s size so they can arrange a suitable table.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-disco-volante.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-disco-volante.webp"
+      ],
+      "imageAlt": "Mirror-ball pizza oven and dining tables at Disco Volante",
+      "websiteUrl": "https://www.disco-volante.at/",
+      "instagramUrl": "https://www.instagram.com/pizzeria_disco_volante/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Disco%20Volante%20Gumpendorfer%20Stra%C3%9Fe%2098%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1914237,
+        "longitude": 16.3476433
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors. Dogs must remain on a leash and wear a muzzle at all times. Reserve in advance and tell the team your dog’s size so they can arrange a suitable table.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Mirror-ball pizza oven and dining tables at Disco Volante",
+        "artist": "Lukas Schaller / Disco Volante",
+        "page": "https://www.disco-volante.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-the-new-green",
+      "name": "The New Green",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Neustiftgasse 20, 1070 Wien",
+      "shortDescription": "Coffee & tea · Neubau",
+      "editorial": "A matcha bar on Neustiftgasse for matcha, hojicha and changing drinks from the Vienna tea brand. Dogs welcome, provided they are friendly and behave considerately towards everyone around them.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-the-new-green.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-the-new-green.webp"
+      ],
+      "imageAlt": "Minimalist seating and small tables at The New Green matcha bar",
+      "websiteUrl": "https://thenewgreen.at/pages/matcha-bar",
+      "instagramUrl": "https://www.instagram.com/thenewgreen.at/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20New%20Green%20Neustiftgasse%2020%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2056191,
+        "longitude": 16.3526615
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, provided they are friendly and behave considerately towards everyone around them.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Minimalist seating and small tables at The New Green matcha bar",
+        "artist": "The New Green",
+        "page": "https://thenewgreen.at/pages/matcha-bar",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-catch-coffee",
+      "name": "Catch Coffee",
+      "city": "vienna",
+      "area": "Alsergrund",
+      "category": "Drink",
+      "address": "Währinger Straße 22, 1090 Wien",
+      "shortDescription": "Coffee & tea · Alsergrund",
+      "editorial": "A neighbourhood coffee stop on Währinger Straße, near the university and Votivkirche. Dogs welcome. Fresh water is available, and the team is happy to offer a little attention if your dog enjoys it.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-catch-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-catch-coffee.webp"
+      ],
+      "imageAlt": "Catch Coffee storefront on Währinger Straße",
+      "websiteUrl": "https://catchcoffeevienna.at/",
+      "instagramUrl": "https://www.instagram.com/catchcoffeevienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Catch%20Coffee%20W%C3%A4hringer%20Stra%C3%9Fe%2022%2C%201090%20Wien",
+      "coordinates": {
+        "latitude": 48.2179495,
+        "longitude": 16.358718
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome. Fresh water is available, and the team is happy to offer a little attention if your dog enjoys it.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Catch Coffee storefront on Währinger Straße",
+        "artist": "Property listing via ImmobilienScout24",
+        "page": "https://www.immobilienscout24.at/expose/69fcc32dd7a62a7ae4c0d759",
+        "changes": "Cropped to the café storefront, resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-paper-republic",
+      "name": "Paper Republic — La Maison",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Shop",
+      "address": "Sonnenfelsgasse 3, 1010 Wien",
+      "shortDescription": "Shop & café · Innere Stadt",
+      "editorial": "Paper Republic’s shop and café on Sonnenfelsgasse, with leather journals, notebooks and a place to linger. Dogs welcome inside the shop. No dedicated pet amenities are offered.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-paper-republic.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-paper-republic.webp"
+      ],
+      "imageAlt": "Arched interior and journal displays at Paper Republic La Maison",
+      "websiteUrl": "https://www.paper-republic.com/blogs/paper-republic/la-maison-shop-opens-in-vienna",
+      "instagramUrl": "https://www.instagram.com/paper_republic/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paper%20Republic%20%E2%80%94%20La%20Maison%20Sonnenfelsgasse%203%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2098211,
+        "longitude": 16.3757309
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome inside the shop. No dedicated pet amenities are offered.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Arched interior and journal displays at Paper Republic La Maison",
+        "artist": "Paper Republic — La Maison",
+        "page": "https://www.paper-republic.com/blogs/paper-republic/la-maison-shop-opens-in-vienna",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-gerstner-palais-todesco",
+      "name": "Gerstner — Palais Todesco",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Kärntner Straße 51, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "A traditional café, bar and restaurant in Palais Todesco, opposite the Vienna State Opera. Dogs welcome at Palais Todesco. This confirmation does not apply to the Gerstner restaurant at Schloss Schönbrunn, where dogs are not allowed.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-gerstner-palais-todesco.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-gerstner-palais-todesco.webp"
+      ],
+      "imageAlt": "Decorated ceiling and café tables at Gerstner in Palais Todesco",
+      "websiteUrl": "https://www.gerstner.at/palaistodesco/cafe-bar-restaurant/",
+      "instagramUrl": "https://www.instagram.com/gerstner.culinary/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gerstner%20%E2%80%94%20Palais%20Todesco%20K%C3%A4rntner%20Stra%C3%9Fe%2051%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2031951,
+        "longitude": 16.3703148
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome at Palais Todesco. This confirmation does not apply to the Gerstner restaurant at Schloss Schönbrunn, where dogs are not allowed.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Decorated ceiling and café tables at Gerstner in Palais Todesco",
+        "artist": "Gerstner — Palais Todesco",
+        "page": "https://www.gerstner.at/palaistodesco/cafe-bar-restaurant/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-rami-tea",
+      "name": "Rami Tea",
+      "city": "vienna",
+      "area": "Josefstadt",
+      "category": "Drink",
+      "address": "Lerchenfelder Straße 94–98/5, 1080 Wien",
+      "shortDescription": "Coffee & tea · Josefstadt",
+      "editorial": "A Josefstadt teahouse and shop exploring loose-leaf tea, matcha and careful preparation. Dogs welcome without restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-rami-tea.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-rami-tea.webp"
+      ],
+      "imageAlt": "Rami Tea team gathered outside the teahouse",
+      "websiteUrl": "https://rami-tea.com/pages/contact",
+      "instagramUrl": "https://www.instagram.com/rami_tea_matcha/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rami%20Tea%20Lerchenfelder%20Stra%C3%9Fe%2094%E2%80%9398/5%2C%201080%20Wien",
+      "coordinates": {
+        "latitude": 48.2075586,
+        "longitude": 16.3444102
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Rami Tea team gathered outside the teahouse",
+        "artist": "Vivi Dybowski / Rami Tea",
+        "page": "https://rami-tea.com/pages/about-rami-tea",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-celinas-matcha",
+      "name": "Celina’s Matcha & Coffee Club",
+      "city": "vienna",
+      "area": "Alsergrund",
+      "category": "Drink",
+      "address": "Kolingasse 3/1, 1090 Wien",
+      "shortDescription": "Coffee & tea · Alsergrund",
+      "editorial": "A matcha and specialty coffee café on Kolingasse, with hand-whisked Japanese tea and seasonal drinks. Dogs welcome indoors. A water bowl station and complimentary puppuccinos are available.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-celinas-matcha.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-celinas-matcha.webp"
+      ],
+      "imageAlt": "Pumpkin spice matcha latte in a Celina’s cup",
+      "websiteUrl": "https://celinas.at/",
+      "instagramUrl": "https://www.instagram.com/celinas.matcha/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Celina%E2%80%99s%20Matcha%20%26%20Coffee%20Club%20Kolingasse%203/1%2C%201090%20Wien",
+      "coordinates": {
+        "latitude": 48.2156862,
+        "longitude": 16.3616912
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors. A water bowl station and complimentary puppuccinos are available.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Pumpkin spice matcha latte in a Celina’s cup",
+        "artist": "Celina’s Matcha & Coffee Club",
+        "page": "https://celinas.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-cafe-comet",
+      "name": "Café Comet",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Drink",
+      "address": "Kirchengasse 44, 1070 Wien",
+      "shortDescription": "Coffee & tea · Neubau",
+      "editorial": "A Neubau specialty coffee stop on Kirchengasse, with an eclectic café interior and beans from Fürth. Dogs welcome indoors and outdoors.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cafe-comet.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cafe-comet.webp"
+      ],
+      "imageAlt": "Coffee counter and handwritten menu inside Café Comet",
+      "websiteUrl": "https://www.instagram.com/cafe.comet/",
+      "instagramUrl": "https://www.instagram.com/cafe.comet/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Comet%20Kirchengasse%2044%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.204431,
+        "longitude": 16.3516219
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors and outdoors.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Coffee counter and handwritten menu inside Café Comet",
+        "artist": "Café Comet / myCoffeeCup",
+        "page": "https://www.mycoffeecup.at/3-fragen-an-helmut-haller-vom-cafe-comet/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-cha-no-ma",
+      "name": "Cha No Ma",
+      "city": "vienna",
+      "area": "Wieden",
+      "category": "Drink",
+      "address": "Faulmanngasse 7, 1040 Wien",
+      "shortDescription": "Coffee & tea · Wieden",
+      "editorial": "A Japanese tea room on Faulmanngasse for matcha, sencha, onigiri and sweet treats. Dogs welcome, including indoors.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cha-no-ma.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cha-no-ma.webp"
+      ],
+      "imageAlt": "Bowl of matcha at Cha No Ma",
+      "websiteUrl": "https://www.chanomavienna.at/",
+      "instagramUrl": "https://www.instagram.com/chanomavienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cha%20No%20Ma%20Faulmanngasse%207%2C%201040%20Wien",
+      "coordinates": {
+        "latitude": 48.1989481,
+        "longitude": 16.3650493
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, including indoors.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Bowl of matcha at Cha No Ma",
+        "artist": "Cha No Ma",
+        "page": "https://www.chanomavienna.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-the-miners-naschmarkt",
+      "name": "The Miners — Naschmarkt",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Drink",
+      "address": "Getreidemarkt 1, 1060 Wien",
+      "shortDescription": "Coffee & tea · Mariahilf",
+      "editorial": "The Miners’ Vienna café beside Naschmarkt, serving specialty coffee and pastries in a bright space. Dogs welcome, confirmed by The Miners team for their cafés. Detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-the-miners-naschmarkt.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-the-miners-naschmarkt.webp"
+      ],
+      "imageAlt": "Matcha, cake and water on a table at The Miners Naschmarkt",
+      "websiteUrl": "https://www.theminers.eu/the-miners-naschmarkt/",
+      "instagramUrl": "https://www.instagram.com/theminerscoffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Miners%20%E2%80%94%20Naschmarkt%20Getreidemarkt%201%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.2001686,
+        "longitude": 16.365224
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by The Miners team for their cafés. Detailed restrictions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Matcha, cake and water on a table at The Miners Naschmarkt",
+        "artist": "maglovesprettythings / Goodnight.at",
+        "page": "https://goodnight.at/locations/the-miners",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-gota-coffee",
+      "name": "Gota Coffee Experts",
+      "city": "vienna",
+      "area": "Rudolfsheim-Fünfhaus",
+      "category": "Drink",
+      "address": "Mariahilfer Straße 192, 1150 Wien",
+      "shortDescription": "Coffee & tea · Rudolfsheim-Fünfhaus",
+      "editorial": "A Vienna coffee roastery and café on Mariahilfer Straße, serving its own beans and guest roasters. Dogs welcome, confirmed directly by the Gota team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-gota-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-gota-coffee.webp"
+      ],
+      "imageAlt": "Gota Coffee team with an award in the café",
+      "websiteUrl": "https://gota.coffee/",
+      "instagramUrl": "https://www.instagram.com/gotacoffeevienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gota%20Coffee%20Experts%20Mariahilfer%20Stra%C3%9Fe%20192%2C%201150%20Wien",
+      "coordinates": {
+        "latitude": 48.1915776,
+        "longitude": 16.3267717
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the Gota team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Gota Coffee team with an award in the café",
+        "artist": "Gota Coffee Experts",
+        "page": "https://gota.coffee/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-chickz",
+      "name": "Chickz",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Eat",
+      "address": "Gumpendorfer Straße 24, 1060 Wien",
+      "shortDescription": "Food & dining · Mariahilf",
+      "editorial": "A casual fried-chicken stop on Gumpendorfer Straße, with dine-in, takeaway and freshly prepared food. Dogs welcome, including indoors.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-chickz.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-chickz.webp"
+      ],
+      "imageAlt": "Crispy fried chicken from Chickz",
+      "websiteUrl": "https://chickz.at/",
+      "instagramUrl": "https://www.instagram.com/chickz.at/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chickz%20Gumpendorfer%20Stra%C3%9Fe%2024%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1992977,
+        "longitude": 16.3591075
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, including indoors.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Crispy fried chicken from Chickz",
+        "artist": "Chickz",
+        "page": "https://chickz.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-zum-schwarzen-kameel",
+      "name": "Zum Schwarzen Kameel",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Eat",
+      "address": "Bognergasse 5, 1010 Wien",
+      "shortDescription": "Food & dining · Innere Stadt",
+      "editorial": "A Viennese food and drink institution on Bognergasse, with an atmospheric central-city setting. Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-zum-schwarzen-kameel.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-zum-schwarzen-kameel.webp"
+      ],
+      "imageAlt": "Wooden bar and traditional interior at Zum Schwarzen Kameel",
+      "websiteUrl": "https://schwarzeskameel.at/",
+      "instagramUrl": "https://www.instagram.com/zumschwarzenkameel/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zum%20Schwarzen%20Kameel%20Bognergasse%205%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2099948,
+        "longitude": 16.3683168
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Wooden bar and traditional interior at Zum Schwarzen Kameel",
+        "artist": "Zum Schwarzen Kameel",
+        "page": "https://schwarzeskameel.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-adlerhof",
+      "name": "Adlerhof",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Eat",
+      "address": "Burggasse 51, 1070 Wien",
+      "shortDescription": "Food & dining · Neubau",
+      "editorial": "A Burggasse café and restaurant with a plant-filled winter garden and Viennese coffeehouse character. Dogs welcome without restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-adlerhof.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-adlerhof.webp"
+      ],
+      "imageAlt": "Curved seating and decorated walls inside Adlerhof",
+      "websiteUrl": "https://adlerhof.wien/",
+      "instagramUrl": "https://www.instagram.com/adlerhof_wien/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Adlerhof%20Burggasse%2051%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.2040402,
+        "longitude": 16.3507696
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Curved seating and decorated walls inside Adlerhof",
+        "artist": "Julius Hirtzberger / WienTourismus",
+        "page": "https://www.highlife.at/10-lustige-fakten-ueber-das-wiener-kaffeehaus",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-cafe-glas",
+      "name": "Café Glas",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Drink",
+      "address": "Mariahilfer Straße 45/7, 1060 Wien",
+      "shortDescription": "Coffee & tea · Mariahilf",
+      "editorial": "A glass-fronted specialty coffee stop inside the Raimundhof passage, just off Mariahilfer Straße. Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-cafe-glas.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-cafe-glas.webp"
+      ],
+      "imageAlt": "Coffee counter beneath the glass roof at Café Glas in Raimundhof",
+      "websiteUrl": "https://www.instagram.com/cafe.glas/",
+      "instagramUrl": "https://www.instagram.com/cafe.glas/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Glas%20Mariahilfer%20Stra%C3%9Fe%2045/7%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1996797,
+        "longitude": 16.3557275
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Coffee counter beneath the glass roof at Café Glas in Raimundhof",
+        "artist": "Goodnight.at",
+        "page": "https://goodnight.at/locations/cafe-glas",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-beef-glory",
+      "name": "Beef & Glory",
+      "city": "vienna",
+      "area": "Josefstadt",
+      "category": "Eat",
+      "address": "Florianigasse 35, 1080 Wien",
+      "shortDescription": "Food & dining · Josefstadt",
+      "editorial": "A Josefstadt steak restaurant on Florianigasse, with a carefully considered dining room. Smaller dogs are welcome if they fit comfortably beneath the table or bench. Mention your dog in the online reservation notes so the team can plan ahead.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-beef-glory.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-beef-glory.webp"
+      ],
+      "imageAlt": "Dining tables and steak display inside Beef & Glory",
+      "websiteUrl": "https://www.beefandglory.at/en",
+      "instagramUrl": "https://www.instagram.com/beefandglory/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Beef%20%26%20Glory%20Florianigasse%2035%2C%201080%20Wien",
+      "coordinates": {
+        "latitude": 48.211811,
+        "longitude": 16.3488603
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Smaller dogs are welcome if they fit comfortably beneath the table or bench. Mention your dog in the online reservation notes so the team can plan ahead.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Dining tables and steak display inside Beef & Glory",
+        "artist": "Derenko / Falstaff",
+        "page": "https://www.falstaff.com/at/news/beef-glory-neues-steak-restaurant-in-der-josefstadt",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-choi",
+      "name": "Choi Café",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Krugerstraße 9, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "A compact Korean-inspired café on Krugerstraße for eggdrop sandwiches, matcha and hojicha. Dogs welcome indoors. This is a small café with only four indoor tables, so space is limited.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-choi.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-choi.webp"
+      ],
+      "imageAlt": "Eggdrop sandwiches from Choi Café",
+      "websiteUrl": "https://www.choi-cafe.at/en",
+      "instagramUrl": "https://www.instagram.com/choi__at/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Choi%20Caf%C3%A9%20Krugerstra%C3%9Fe%209%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2039451,
+        "longitude": 16.3716288
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome indoors. This is a small café with only four indoor tables, so space is limited.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Eggdrop sandwiches from Choi Café",
+        "artist": "Choi Café",
+        "page": "https://www.choi-cafe.at/en",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-alice",
+      "name": "Alice",
+      "city": "vienna",
+      "area": "Landstraße",
+      "category": "Drink",
+      "address": "Krieglergasse 8, 1030 Wien",
+      "shortDescription": "Coffee & tea · Landstraße",
+      "editorial": "A neighbourhood café and day bar in the Weißgerberviertel, moving from coffee into aperitivo. Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-alice.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-alice.webp"
+      ],
+      "imageAlt": "Alice café storefront and outdoor tables in the Weißgerberviertel",
+      "websiteUrl": "https://www.instagram.com/alice_wien/",
+      "instagramUrl": "https://www.instagram.com/alice_wien/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alice%20Krieglergasse%208%2C%201030%20Wien",
+      "coordinates": {
+        "latitude": 48.2101605,
+        "longitude": 16.3926496
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Alice café storefront and outdoor tables in the Weißgerberviertel",
+        "artist": "Gregor Hofbauer / WienTourismus",
+        "page": "https://www.wien.info/en/alice-998802",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-das-drittl",
+      "name": "Das Drittl",
+      "city": "vienna",
+      "area": "Josefstadt",
+      "category": "Eat",
+      "address": "Florianigasse 45, 1080 Wien",
+      "shortDescription": "Food & dining · Josefstadt",
+      "editorial": "A Josefstadt restaurant on Florianigasse for seasonal sharing plates, natural wine and aperitivo. Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-das-drittl.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-das-drittl.webp"
+      ],
+      "imageAlt": "Seasonal dish served at Das Drittl",
+      "websiteUrl": "https://dasdrittl.at/",
+      "instagramUrl": "https://www.instagram.com/dasdrittl/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Das%20Drittl%20Florianigasse%2045%2C%201080%20Wien",
+      "coordinates": {
+        "latitude": 48.2120889,
+        "longitude": 16.346702
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Seasonal dish served at Das Drittl",
+        "artist": "Das Drittl",
+        "page": "https://dasdrittl.at/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-belle-george",
+      "name": "Belle & George",
+      "city": "vienna",
+      "area": "Alsergrund",
+      "category": "Shop",
+      "address": "Porzellangasse 9, 1090 Wien",
+      "shortDescription": "Shop & café · Alsergrund",
+      "editorial": "A boutique, café and interior design studio on Porzellangasse, with design objects and pastries from Parémi. Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-belle-george.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-belle-george.webp"
+      ],
+      "imageAlt": "Illuminated Belle & George storefront on Porzellangasse",
+      "websiteUrl": "https://bellegeorge.com/",
+      "instagramUrl": "https://www.instagram.com/bellegeorge.vienna/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Belle%20%26%20George%20Porzellangasse%209%2C%201090%20Wien",
+      "coordinates": {
+        "latitude": 48.2193818,
+        "longitude": 16.3624093
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed conditions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Illuminated Belle & George storefront on Porzellangasse",
+        "artist": "Belle & George",
+        "page": "https://bellegeorge.com/",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-ikigai",
+      "name": "Ikigai Café & Bakery",
+      "city": "vienna",
+      "area": "Alsergrund",
+      "category": "Drink",
+      "address": "Währinger Straße 12, 1090 Wien",
+      "shortDescription": "Coffee & tea · Alsergrund",
+      "editorial": "A Japanese-inspired café and bakery on Währinger Straße, with bagels, matcha and coffee. Dogs welcome without restrictions. The team provides a treat and a bowl of water for every dog.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-ikigai.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-ikigai.webp"
+      ],
+      "imageAlt": "Filled bagels from Ikigai Café & Bakery",
+      "websiteUrl": "https://www.instagram.com/ikigai.at/",
+      "instagramUrl": "https://www.instagram.com/ikigai.at/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ikigai%20Caf%C3%A9%20%26%20Bakery%20W%C3%A4hringer%20Stra%C3%9Fe%2012%2C%201090%20Wien",
+      "coordinates": {
+        "latitude": 48.2167403,
+        "longitude": 16.3599457
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome without restrictions. The team provides a treat and a bowl of water for every dog.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Filled bagels from Ikigai Café & Bakery",
+        "artist": "Ikigai / Wolt",
+        "page": "https://wolt.com/en/aut/vienna/venue/ikigai-coffee-bakery",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-wien-hauptbahnhof",
+      "name": "Hotel Schani Wien Hauptbahnhof",
+      "city": "vienna",
+      "area": "Favoriten",
+      "category": "Stay",
+      "address": "Karl-Popper-Straße 22, 1100 Wien",
+      "shortDescription": "City stay · Favoriten",
+      "editorial": "A contemporary hotel beside Vienna’s main railway station. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-wien-hauptbahnhof.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-wien-hauptbahnhof.webp"
+      ],
+      "imageAlt": "Guest room at Hotel Schani Wien Hauptbahnhof",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/hotel-schani-wien-hauptbahnhof",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Schani%20Wien%20Hauptbahnhof%20Karl-Popper-Stra%C3%9Fe%2022%2C%201100%20Wien",
+      "coordinates": {
+        "latitude": 48.1823921,
+        "longitude": 16.3808167
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Guest room at Hotel Schani Wien Hauptbahnhof",
+        "artist": "Hotel Schani Wien Hauptbahnhof",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-salon",
+      "name": "Hotel Schani Salon",
+      "city": "vienna",
+      "area": "Neubau",
+      "category": "Stay",
+      "address": "Mariahilfer Straße 58, 1070 Wien",
+      "shortDescription": "City stay · Neubau",
+      "editorial": "A small hotel on Mariahilfer Straße with interiors inspired by Viennese modernism. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-salon.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-salon.webp"
+      ],
+      "imageAlt": "Bright guest room at Hotel Schani Salon",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/hotel-schani-salon",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Schani%20Salon%20Mariahilfer%20Stra%C3%9Fe%2058%2C%201070%20Wien",
+      "coordinates": {
+        "latitude": 48.1993579,
+        "longitude": 16.3515442
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Bright guest room at Hotel Schani Salon",
+        "artist": "Hotel Schani Salon",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-wienblick",
+      "name": "Bio-Hotel Schani Wienblick",
+      "city": "vienna",
+      "area": "Ottakring",
+      "category": "Stay",
+      "address": "Johann-Staud-Straße 32, 1160 Wien",
+      "shortDescription": "City stay · Ottakring",
+      "editorial": "An organic hotel on Vienna’s green western edge, above Ottakring. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-wienblick.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-wienblick.webp"
+      ],
+      "imageAlt": "Guest room at Bio-Hotel Schani Wienblick",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/bio-hotel-schani-wienblick",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bio-Hotel%20Schani%20Wienblick%20Johann-Staud-Stra%C3%9Fe%2032%2C%201160%20Wien",
+      "coordinates": {
+        "latitude": 48.2145212,
+        "longitude": 16.2845866
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Guest room at Bio-Hotel Schani Wienblick",
+        "artist": "Bio-Hotel Schani Wienblick",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-uno-city",
+      "name": "Hotel Schani UNO City",
+      "city": "vienna",
+      "area": "Donaustadt",
+      "category": "Stay",
+      "address": "Wagramer Straße 16–18, 1220 Wien",
+      "shortDescription": "City stay · Donaustadt",
+      "editorial": "A contemporary hotel near Vienna International Centre and the Danube. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-uno-city.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-uno-city.webp"
+      ],
+      "imageAlt": "Plant-filled lounge at Hotel Schani UNO City",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/hotel-schani-uno-city",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Schani%20UNO%20City%20Wagramer%20Stra%C3%9Fe%2016%E2%80%9318%2C%201220%20Wien",
+      "coordinates": {
+        "latitude": 48.2339868,
+        "longitude": 16.4209462
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Plant-filled lounge at Hotel Schani UNO City",
+        "artist": "Hotel Schani UNO City",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-city",
+      "name": "Hotel Schani City",
+      "city": "vienna",
+      "area": "Leopoldstadt",
+      "category": "Stay",
+      "address": "Große Schiffgasse 10, 1020 Wien",
+      "shortDescription": "City stay · Leopoldstadt",
+      "editorial": "A city hotel in Leopoldstadt, close to the Danube Canal and central Vienna. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-city.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-city.webp"
+      ],
+      "imageAlt": "Guest room at Hotel Schani City",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/hotel-schani-city",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Schani%20City%20Gro%C3%9Fe%20Schiffgasse%2010%2C%201020%20Wien",
+      "coordinates": {
+        "latitude": 48.216390862439,
+        "longitude": 16.375653147697
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Guest room at Hotel Schani City",
+        "artist": "Hotel Schani City",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-schani-naschmarkt",
+      "name": "Hotel Schani Naschmarkt",
+      "city": "vienna",
+      "area": "Mariahilf",
+      "category": "Stay",
+      "address": "Linke Wienzeile 130A, 1060 Wien",
+      "shortDescription": "City stay · Mariahilf",
+      "editorial": "A hotel by the Wien River with interiors drawing on Art Nouveau and Art Déco. Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-schani-naschmarkt.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-schani-naschmarkt.webp"
+      ],
+      "imageAlt": "Lounge with leather seating at Hotel Schani Naschmarkt",
+      "websiteUrl": "https://www.schanihotels.com/en/hotels/hotel-schani-naschmarkt",
+      "instagramUrl": "https://www.instagram.com/schanihotels/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20Schani%20Naschmarkt%20Linke%20Wienzeile%20130A%2C%201060%20Wien",
+      "coordinates": {
+        "latitude": 48.1907899,
+        "longitude": 16.352332
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed by the Schani team for all their hotels. Contact this hotel before booking to confirm current pet fees, room arrangements and any area-specific rules.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Lounge with leather seating at Hotel Schani Naschmarkt",
+        "artist": "Hotel Schani Naschmarkt",
+        "page": "https://www.schanihotels.com/en/hotels",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-chasen-brew-rilkeplatz",
+      "name": "Chasen Brew — Rilkeplatz 2",
+      "city": "vienna",
+      "area": "Wieden",
+      "category": "Drink",
+      "address": "Rilkeplatz 2, 1040 Wien",
+      "shortDescription": "Coffee & tea · Wieden",
+      "editorial": "A city café from Chasen Brew, serving hand-whisked matcha and specialty coffee. Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-rilkeplatz.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-rilkeplatz.webp"
+      ],
+      "imageAlt": "Chasen Brew storefront at Rilkeplatz",
+      "websiteUrl": "https://chasenbrew.com/en/pages/cafes",
+      "instagramUrl": "https://www.instagram.com/chasenbrew/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chasen%20Brew%20%E2%80%94%20Rilkeplatz%202%20Rilkeplatz%202%2C%201040%20Wien",
+      "coordinates": {
+        "latitude": 48.1978557,
+        "longitude": 16.3680666
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Chasen Brew storefront at Rilkeplatz",
+        "artist": "Chasen Brew — Rilkeplatz 2",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-chasen-brew-seilerstaette",
+      "name": "Chasen Brew — Seilerstätte 18–20",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Seilerstätte 18–20, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "A city café from Chasen Brew, serving hand-whisked matcha and specialty coffee. Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-seilerstaette.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-seilerstaette.webp"
+      ],
+      "imageAlt": "Green awning and storefront at Chasen Brew on Seilerstätte",
+      "websiteUrl": "https://chasenbrew.com/en/pages/cafes",
+      "instagramUrl": "https://www.instagram.com/chasenbrew/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chasen%20Brew%20%E2%80%94%20Seilerst%C3%A4tte%2018%E2%80%9320%20Seilerst%C3%A4tte%2018%E2%80%9320%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2050498,
+        "longitude": 16.3743303
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Green awning and storefront at Chasen Brew on Seilerstätte",
+        "artist": "Chasen Brew — Seilerstätte 18–20",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      }
+    },
+    {
+      "id": "vienna-chasen-brew-tegetthoffstrasse",
+      "name": "Chasen Brew — Tegetthoffstraße 7",
+      "city": "vienna",
+      "area": "Innere Stadt",
+      "category": "Drink",
+      "address": "Tegetthoffstraße 7, 1010 Wien",
+      "shortDescription": "Coffee & tea · Innere Stadt",
+      "editorial": "A city café from Chasen Brew, serving hand-whisked matcha and specialty coffee. Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-tegetthoffstrasse.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/vienna-chasen-brew-tegetthoffstrasse.webp"
+      ],
+      "imageAlt": "Coffee counter and seating at Chasen Brew on Tegetthoffstraße",
+      "websiteUrl": "https://chasenbrew.com/en/pages/cafes",
+      "instagramUrl": "https://www.instagram.com/chasenbrew/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chasen%20Brew%20%E2%80%94%20Tegetthoffstra%C3%9Fe%207%20Tegetthoffstra%C3%9Fe%207%2C%201010%20Wien",
+      "coordinates": {
+        "latitude": 48.2046533,
+        "longitude": 16.36939
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs welcome, confirmed directly by the team. Detailed restrictions have not been specified.",
+      "dogPolicyConfirmedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via Instagram DM; reviewed 10 December 2026",
+      "photoCredit": {
+        "subject": "Coffee counter and seating at Chasen Brew on Tegetthoffstraße",
+        "artist": "Chasen Brew — Tegetthoffstraße 7",
+        "page": "https://chasenbrew.com/en/pages/cafes",
+        "changes": "Resized and converted to WebP."
+      }
     }
   ],
   "paris": {
