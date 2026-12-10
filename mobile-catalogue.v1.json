@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": "madrid-confirmed-20261206",
-  "generatedAt": "2026-12-02T13:00:00Z",
+  "revision": "madrid-confirmed-20261210",
+  "generatedAt": "2026-12-10T21:51:24.700700+00:00",
   "cities": [
     {
       "id": "barcelona",
@@ -23312,6 +23312,930 @@
       },
       "dogAccessCheckedAt": "2026-12-06",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fika%20Coffee%2C%20Carrer%20de%20Rub%C3%A9n%20Dar%C3%ADo%2036%2C%2008030%20Barcelona"
+    },
+    {
+      "id": "madrid-akiro-hand-roll",
+      "name": "Akiro Hand Roll",
+      "city": "madrid",
+      "area": "Salamanca",
+      "category": "Eat",
+      "address": "Calle de Hermosilla 40, 28001 Madrid",
+      "shortDescription": "Nikkei hand rolls · Salamanca",
+      "editorial": "A counter-led stop for Nikkei hand rolls at Hermosilla 40. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-akiro-hand-roll.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-akiro-hand-roll.webp"
+      ],
+      "imageAlt": "The Hermosilla street entrance of Akiro Hand Roll in Madrid",
+      "photoCredit": {
+        "subject": "The Hermosilla street entrance of Akiro Hand Roll in Madrid",
+        "artist": "Akiro Hand Roll / www.akironikkei.com",
+        "page": "https://www.akironikkei.com/locations/madrid",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.akironikkei.com/locations/madrid",
+      "instagramUrl": "https://www.instagram.com/akiro.es/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Akiro%20Hand%20Roll%20Calle%20de%20Hermosilla%2040%2C%2028001%20Madrid",
+      "coordinates": {
+        "latitude": 40.42618899626,
+        "longitude": -3.682903146224
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A counter-led stop for Nikkei hand rolls at Hermosilla 40. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-amazonia-acai",
+      "name": "Amazonia Açaí",
+      "city": "madrid",
+      "area": "Conde Duque",
+      "category": "Eat",
+      "address": "Calle de Amaniel 20, 28015 Madrid",
+      "shortDescription": "Açaí bowls · Conde Duque",
+      "editorial": "The Malasaña branch at Amaniel 20 serves açaí bowls for a bright break in Conde Duque. Dogs are welcome indoors without additional conditions, as confirmed by the team.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-amazonia-acai.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-amazonia-acai.webp"
+      ],
+      "imageAlt": "The bright Amazonia Açaí Malasaña counter, with wicker lamps and plants",
+      "photoCredit": {
+        "subject": "The bright Amazonia Açaí Malasaña counter, with wicker lamps and plants",
+        "artist": "Amazonia Açaí / amazoniacai.com",
+        "page": "https://amazoniacai.com/donde-estamos/local/amazonia-acai-malasana/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://amazoniacai.com/donde-estamos/local/amazonia-acai-malasana/",
+      "instagramUrl": "https://www.instagram.com/amazoniacaies/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amazonia%20A%C3%A7a%C3%AD%20Calle%20de%20Amaniel%2020%2C%2028015%20Madrid",
+      "coordinates": {
+        "latitude": 40.426425240201,
+        "longitude": -3.709293819829
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome indoors without additional conditions, as confirmed by the team.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-09"
+    },
+    {
+      "id": "madrid-beik-beik",
+      "name": "BEIK BEIK",
+      "city": "madrid",
+      "area": "Chamberi",
+      "category": "Drink",
+      "address": "Calle de Ponce de León 6, 28010 Madrid",
+      "shortDescription": "Coffee & brunch · Chamberi",
+      "editorial": "Coffee and brunch at Ponce de León 6. Dogs are welcome indoors; there is no terrace. The team asks owners to maintain a calm atmosphere and manage barking that could disturb other customers.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-beik-beik.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-beik-beik.webp"
+      ],
+      "imageAlt": "Brunch dishes, coffee and orange juice on a table at BEIK BEIK",
+      "photoCredit": {
+        "subject": "Brunch dishes, coffee and orange juice on a table at BEIK BEIK",
+        "artist": "BEIK BEIK / beikbeik.es",
+        "page": "https://beikbeik.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://beikbeik.es/",
+      "instagramUrl": "https://www.instagram.com/beikbeik.mad/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BEIK%20BEIK%20Calle%20de%20Ponce%20de%20Le%C3%B3n%206%2C%2028010%20Madrid",
+      "coordinates": {
+        "latitude": 40.4360681588,
+        "longitude": -3.69849172593
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome indoors; there is no terrace. The team asks owners to maintain a calm atmosphere and manage barking that could disturb other customers.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM"
+    },
+    {
+      "id": "madrid-cofi",
+      "name": "COFI",
+      "city": "madrid",
+      "area": "Conde Duque",
+      "category": "Drink",
+      "address": "Calle del Acuerdo 36, 28015 Madrid",
+      "shortDescription": "Specialty coffee · Conde Duque",
+      "editorial": "A specialty-coffee stop at Acuerdo 36 in Conde Duque. The team welcomes dogs both indoors and on the terrace, with no additional restrictions.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-cofi.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-cofi.webp"
+      ],
+      "imageAlt": "A barista preparing a portafilter with freshly ground coffee at COFI",
+      "photoCredit": {
+        "subject": "A barista preparing a portafilter with freshly ground coffee at COFI",
+        "artist": "COFI / cofiweb.es",
+        "page": "https://cofiweb.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://cofiweb.es/",
+      "instagramUrl": "https://www.instagram.com/cofi.mad/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=COFI%20Calle%20del%20Acuerdo%2036%2C%2028015%20Madrid",
+      "coordinates": {
+        "latitude": 40.429306770875,
+        "longitude": -3.707704527167
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A specialty-coffee stop at Acuerdo 36 in Conde Duque. The team welcomes dogs both indoors and on the terrace, with no additional restrictions.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-el-gordito-cantina",
+      "name": "El Gordito Cantina",
+      "city": "madrid",
+      "area": "Malasaña",
+      "category": "Eat",
+      "address": "Calle de la Palma 41, 28004 Madrid",
+      "shortDescription": "All-day cantina · Malasaña",
+      "editorial": "An all-day cantina at La Palma 41, with coffee, food and natural wine. Dogs are welcome, as confirmed by the team; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-el-gordito-cantina.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-el-gordito-cantina.webp"
+      ],
+      "imageAlt": "Window-side tables and a bench inside El Gordito Cantina",
+      "photoCredit": {
+        "subject": "Window-side tables and a bench inside El Gordito Cantina",
+        "artist": "El Gordito Cantina / www.neo2.com",
+        "page": "https://www.neo2.com/el-gordito-malasana/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/elgorditocantina/",
+      "instagramUrl": "https://www.instagram.com/elgorditocantina/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=El%20Gordito%20Cantina%20Calle%20de%20la%20Palma%2041%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.426406171371,
+        "longitude": -3.705033968997
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome, as confirmed by the team; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-ficus",
+      "name": "Ficus",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Eat",
+      "address": "Calle de Santo Tomé 8, 28004 Madrid",
+      "shortDescription": "Cocktails & conversation · Salesas",
+      "editorial": "A cocktail-bar stop at Santo Tomé 8 in Salesas. The Ficus team has confirmed that the venue is dog friendly; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-ficus.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-ficus.webp"
+      ],
+      "imageAlt": "A dark green-bun burger served on a leaf at Ficus",
+      "photoCredit": {
+        "subject": "A dark green-bun burger served on a leaf at Ficus",
+        "artist": "Ficus / www.ficusbar.com",
+        "page": "https://www.ficusbar.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.ficusbar.com/",
+      "instagramUrl": "https://www.instagram.com/ficusmadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ficus%20Calle%20de%20Santo%20Tom%C3%A9%208%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.42369324268,
+        "longitude": -3.694984570004
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A cocktail-bar stop at Santo Tomé 8 in Salesas. The Ficus team has confirmed that the venue is dog friendly; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-gaston-wine-bar",
+      "name": "Gastón Wine Bar",
+      "city": "madrid",
+      "area": "Salamanca",
+      "category": "Eat",
+      "address": "Calle de Lagasca 11, 28001 Madrid",
+      "shortDescription": "Wine bar · Salamanca",
+      "editorial": "A wine-bar address at Lagasca 11 in Salamanca. The team says that all pets are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-gaston-wine-bar.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-gaston-wine-bar.webp"
+      ],
+      "imageAlt": "A DJ at the intimate Gastón Wine Bar counter",
+      "photoCredit": {
+        "subject": "A DJ at the intimate Gastón Wine Bar counter",
+        "artist": "Gastón Wine Bar / city-confidential.com",
+        "page": "https://city-confidential.com/preview/mejores-bares-de-vino-de-madrid",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/gastonwinebarmadrid/",
+      "instagramUrl": "https://www.instagram.com/gastonwinebarmadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gast%C3%B3n%20Wine%20Bar%20Calle%20de%20Lagasca%2011%2C%2028001%20Madrid",
+      "coordinates": {
+        "latitude": 40.422064261708,
+        "longitude": -3.685819294157
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A wine-bar address at Lagasca 11 in Salamanca. The team says that all pets are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-la-oficial-ceramica",
+      "name": "La Oficial Cerámica",
+      "city": "madrid",
+      "area": "Chueca",
+      "category": "Shop",
+      "address": "Calle de Pelayo 43, 28004 Madrid",
+      "shortDescription": "Ceramics & tableware · Chueca",
+      "editorial": "A colourful ceramics and tableware shop at Pelayo 43. The team welcomes dogs of every type and size, making this a stop to browse together.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-la-oficial-ceramica.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-la-oficial-ceramica.webp"
+      ],
+      "imageAlt": "The Pelayo shop counter at La Oficial Cerámica, beneath a wall of ceramic plates",
+      "photoCredit": {
+        "subject": "The Pelayo shop counter at La Oficial Cerámica, beneath a wall of ceramic plates",
+        "artist": "La Oficial Cerámica / laoficialceramica.com",
+        "page": "https://laoficialceramica.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://laoficialceramica.com/",
+      "instagramUrl": "https://www.instagram.com/laoficialceramica/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Oficial%20Cer%C3%A1mica%20Calle%20de%20Pelayo%2043%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.424183835473,
+        "longitude": -3.697541301929
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A colourful ceramics and tableware shop at Pelayo 43. The team welcomes dogs of every type and size, making this a stop to browse together.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-le-clan",
+      "name": "Le Clan",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Eat",
+      "address": "Calle de Orellana 19, 28004 Madrid",
+      "shortDescription": "All-day bistro · Salesas",
+      "editorial": "An all-day bistro and cocktail address at Orellana 19. The team has confirmed that Le Clan is pet friendly; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-le-clan.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-le-clan.webp"
+      ],
+      "imageAlt": "Breakfast plates, pastries, juice and coffee on a table at Le Clan",
+      "photoCredit": {
+        "subject": "Breakfast plates, pastries, juice and coffee on a table at Le Clan",
+        "artist": "Silvia de la Rosa / Vogue",
+        "page": "https://www.vogue.es/articulos/le-clan-restaurante-madrid-cocteles",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.leclanmadrid.com/",
+      "instagramUrl": "https://www.instagram.com/leclanmadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Clan%20Calle%20de%20Orellana%2019%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.426045246621,
+        "longitude": -3.693918559558
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "An all-day bistro and cocktail address at Orellana 19. The team has confirmed that Le Clan is pet friendly; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-09"
+    },
+    {
+      "id": "madrid-le-ruelle",
+      "name": "Le Ruelle",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Shop",
+      "address": "Calle de Piamonte 15, 28004 Madrid",
+      "shortDescription": "Interiors & decoration · Salesas",
+      "editorial": "An interiors and decoration shop at Piamonte 15, in the heart of Salesas. Dogs are welcome, as confirmed by the team; additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-le-ruelle.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-le-ruelle.webp"
+      ],
+      "imageAlt": "Decorative tableware displayed among shelves and chandeliers at Le Ruelle",
+      "photoCredit": {
+        "subject": "Decorative tableware displayed among shelves and chandeliers at Le Ruelle",
+        "artist": "Le Ruelle / www.yosilose.com",
+        "page": "https://www.yosilose.com/recomendaciones/q/le-ruelle/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/leruellemadrid/",
+      "instagramUrl": "https://www.instagram.com/leruellemadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Ruelle%20Calle%20de%20Piamonte%2015%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.4231097784,
+        "longitude": -3.695097893334
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome, as confirmed by the team; additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-literal-coffee",
+      "name": "Literal Coffee",
+      "city": "madrid",
+      "area": "Barrio de las Letras",
+      "category": "Drink",
+      "address": "Calle de las Huertas 69, 28014 Madrid",
+      "shortDescription": "Specialty coffee · Barrio de las Letras",
+      "editorial": "A coffee pause at Huertas 69. Dogs are welcome indoors and on the small terrace with two benches, with no additional rules specified by the team.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-literal-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-literal-coffee.webp"
+      ],
+      "imageAlt": "Cups of coffee on a narrow wooden ledge at Literal Coffee",
+      "photoCredit": {
+        "subject": "Cups of coffee on a narrow wooden ledge at Literal Coffee",
+        "artist": "Literal Coffee / www.srperro.com",
+        "page": "https://www.srperro.com/literal-coffee/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/literal.coffee/",
+      "instagramUrl": "https://www.instagram.com/literal.coffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Literal%20Coffee%20Calle%20de%20las%20Huertas%2069%2C%2028014%20Madrid",
+      "coordinates": {
+        "latitude": 40.413081585622,
+        "longitude": -3.69574925103
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome indoors and on the small terrace with two benches, with no additional rules specified by the team.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-mama-pottery-cafe",
+      "name": "Mama Pottery Café",
+      "city": "madrid",
+      "area": "La Latina",
+      "category": "Drink",
+      "address": "Calle de la Concepción Jerónima 11, 28012 Madrid",
+      "shortDescription": "Coffee & ceramic painting · La Latina",
+      "editorial": "Coffee and ceramic painting at Concepción Jerónima 11. Dogs are welcome indoors without additional conditions, and water bowls are available. There is no terrace.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-mama-pottery-cafe.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-mama-pottery-cafe.webp"
+      ],
+      "imageAlt": "Painting a ceramic tile alongside two coffees at Mama Pottery Café",
+      "photoCredit": {
+        "subject": "Painting a ceramic tile alongside two coffees at Mama Pottery Café",
+        "artist": "Mama Pottery Café / mamapotterycafe.com",
+        "page": "https://mamapotterycafe.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://mamapotterycafe.com/",
+      "instagramUrl": "https://www.instagram.com/mamapotterycafe/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mama%20Pottery%20Caf%C3%A9%20Calle%20de%20la%20Concepci%C3%B3n%20Jer%C3%B3nima%2011%2C%2028012%20Madrid",
+      "coordinates": {
+        "latitude": 40.413896055154,
+        "longitude": -3.705079650369
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": true,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome indoors without additional conditions, and water bowls are available. There is no terrace.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-09",
+      "editorialSourceUrl": "https://mamapotterycafe.com/contacto-1"
+    },
+    {
+      "id": "madrid-masamune-coffee",
+      "name": "Masamune Coffee",
+      "city": "madrid",
+      "area": "Malasaña",
+      "category": "Drink",
+      "address": "Calle de la Palma 2, 28004 Madrid",
+      "shortDescription": "Specialty coffee · Malasaña",
+      "editorial": "A specialty-coffee stop at La Palma 2. Dogs are welcome indoors, as confirmed by the team. The café has no terrace.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-masamune-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-masamune-coffee.webp"
+      ],
+      "imageAlt": "Coffee equipment, ground coffee and beans at Masamune Coffee",
+      "photoCredit": {
+        "subject": "Coffee equipment, ground coffee and beans at Masamune Coffee",
+        "artist": "Masamune Coffee / www.saborea-madrid.com",
+        "page": "https://www.saborea-madrid.com/gastronomia/masamune-coffee/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://masamune.coffee/",
+      "instagramUrl": "https://www.instagram.com/masamune.coffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masamune%20Coffee%20Calle%20de%20la%20Palma%202%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.426140967955,
+        "longitude": -3.701444670419
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome indoors, as confirmed by the team. The café has no terrace.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-nudes",
+      "name": "NUDES",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Drink",
+      "address": "Calle de San Mateo 30, 28004 Madrid",
+      "shortDescription": "Smoothies & bowls to go · Salesas",
+      "editorial": "Smoothies and bowls at San Mateo 30. Dogs may enter, but this is primarily a takeaway stop with no table seating, as the team has confirmed.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-nudes.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-nudes.webp"
+      ],
+      "imageAlt": "The minimalist NUDES Madrid interior and illuminated service counter",
+      "photoCredit": {
+        "subject": "The minimalist NUDES Madrid interior and illuminated service counter",
+        "artist": "NUDES / www.eatnudes.com",
+        "page": "https://www.eatnudes.com/info.html",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.eatnudes.com/info.html",
+      "instagramUrl": "https://www.instagram.com/eat.nudes/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NUDES%20Calle%20de%20San%20Mateo%2030%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.426133382333,
+        "longitude": -3.697941034892
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs may enter, but this is primarily a takeaway stop with no table seating, as the team has confirmed.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-olavide-bar-de-libros",
+      "name": "Olavide Bar de Libros",
+      "city": "madrid",
+      "area": "Chamberi",
+      "category": "Shop",
+      "address": "Calle de Olid 14, 28010 Madrid",
+      "shortDescription": "Books & coffee · Chamberi",
+      "editorial": "Books and coffee at Olid 14, just off Plaza de Olavide. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-olavide-bar-de-libros.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-olavide-bar-de-libros.webp"
+      ],
+      "imageAlt": "The burgundy Olavide Bar de Libros façade on Calle de Olid",
+      "photoCredit": {
+        "subject": "The burgundy Olavide Bar de Libros façade on Calle de Olid",
+        "artist": "Pancho Gallardo / more&co",
+        "page": "https://www.more-co.com/portfolio/olavide-bar-de-libros/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.olavidelibros.com/",
+      "instagramUrl": "https://www.instagram.com/olavidebardelibros/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Olavide%20Bar%20de%20Libros%20Calle%20de%20Olid%2014%2C%2028010%20Madrid",
+      "coordinates": {
+        "latitude": 40.431962115891,
+        "longitude": -3.70171037675
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Books and coffee at Olid 14, just off Plaza de Olavide. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-pastora",
+      "name": "Pastora",
+      "city": "madrid",
+      "area": "La Latina",
+      "category": "Drink",
+      "address": "Carrera de San Francisco 12, 28005 Madrid",
+      "shortDescription": "Coffee & bottles · La Latina",
+      "editorial": "A coffee and bottle-shop stop at Carrera de San Francisco 12 in La Latina. Dogs are welcome both indoors and on the terrace, as confirmed by the team.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-pastora.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-pastora.webp"
+      ],
+      "imageAlt": "The street entrance of Pastora in La Latina",
+      "photoCredit": {
+        "subject": "The street entrance of Pastora in La Latina",
+        "artist": "Pastora / masqueunlocal.org",
+        "page": "https://masqueunlocal.org/madrid/la-latina/pastora/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/hola.pastora/",
+      "instagramUrl": "https://www.instagram.com/hola.pastora/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pastora%20Carrera%20de%20San%20Francisco%2012%2C%2028005%20Madrid",
+      "coordinates": {
+        "latitude": 40.410972447326,
+        "longitude": -3.713088726491
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": true,
+        "dogsOutside": true,
+        "terrace": true,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Dogs are welcome both indoors and on the terrace, as confirmed by the team.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-re",
+      "name": "RE",
+      "city": "madrid",
+      "area": "Barrio de las Letras",
+      "category": "Drink",
+      "address": "Calle de Santa María 25, 28014 Madrid",
+      "shortDescription": "Plant-based café · Barrio de las Letras",
+      "editorial": "A plant-based café and bakery at Santa María 25 in Barrio de las Letras. The team welcomes pets and regularly receives visitors with dogs; detailed access conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-re.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-re.webp"
+      ],
+      "imageAlt": "A pink latte and cakes at the plant-based RE café",
+      "photoCredit": {
+        "subject": "A pink latte and cakes at the plant-based RE café",
+        "artist": "RE / www.rutasveganas.es",
+        "page": "https://www.rutasveganas.es/directorio/re-cafe/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/somosre____/",
+      "instagramUrl": "https://www.instagram.com/somosre____/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RE%20Calle%20de%20Santa%20Mar%C3%ADa%2025%2C%2028014%20Madrid",
+      "coordinates": {
+        "latitude": 40.412869146286,
+        "longitude": -3.696875694998
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A plant-based café and bakery at Santa María 25 in Barrio de las Letras. The team welcomes pets and regularly receives visitors with dogs; detailed access conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-sambus-coffee",
+      "name": "Sambu’s Coffee",
+      "city": "madrid",
+      "area": "Conde Duque",
+      "category": "Drink",
+      "address": "Travesía del Conde Duque 5, 28015 Madrid",
+      "shortDescription": "Coffee & bakery · Conde Duque",
+      "editorial": "A coffee and bakery stop at Travesía del Conde Duque 5, named after the founders’ dog Sambu. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-sambus-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-sambus-coffee.webp"
+      ],
+      "imageAlt": "The pale green counter and small tables inside Sambu’s Coffee",
+      "photoCredit": {
+        "subject": "The pale green counter and small tables inside Sambu’s Coffee",
+        "artist": "Julen Martín (@jul_mv) / Saborea Madrid",
+        "page": "https://www.saborea-madrid.com/gastronomia/sambus-coffee/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/sambuscoffee/",
+      "instagramUrl": "https://www.instagram.com/sambuscoffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sambu%E2%80%99s%20Coffee%20Traves%C3%ADa%20del%20Conde%20Duque%205%2C%2028015%20Madrid",
+      "coordinates": {
+        "latitude": 40.425835866679,
+        "longitude": -3.709981135889
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A coffee and bakery stop at Travesía del Conde Duque 5, named after the founders’ dog Sambu. The team has confirmed that dogs are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed directly by the venue via Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-06"
+    },
+    {
+      "id": "madrid-masaru",
+      "name": "Masaru",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Eat",
+      "address": "Calle de Santo Tomé 7, 28004 Madrid",
+      "shortDescription": "Japanese-inspired cocktail bar · Salesas",
+      "editorial": "A Japanese-inspired cocktail address at Santo Tomé 7 in Salesas. The group’s team confirmed via Ficus that Masaru welcomes dogs; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-masaru.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-masaru.webp"
+      ],
+      "imageAlt": "Drinks and woven chairs at Masaru’s wooden cocktail counter",
+      "photoCredit": {
+        "subject": "Drinks and woven chairs at Masaru’s wooden cocktail counter",
+        "artist": "Masaru / www.saborea-madrid.com",
+        "page": "https://www.saborea-madrid.com/gastronomia/masaru/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.instagram.com/masarumadrid/",
+      "instagramUrl": "https://www.instagram.com/masarumadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Masaru%20Calle%20de%20Santo%20Tom%C3%A9%207%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.42384646387,
+        "longitude": -3.695064617179
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A Japanese-inspired cocktail address at Santo Tomé 7 in Salesas. The group’s team confirmed via Ficus that Masaru welcomes dogs; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via @ficusmadrid Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-jacks-library",
+      "name": "Jack’s Library",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Eat",
+      "address": "Calle de Santo Tomé 6, 28004 Madrid",
+      "shortDescription": "Speakeasy cocktail bar · Salesas",
+      "editorial": "A library-inspired cocktail bar at Santo Tomé 6, behind the florist. The group’s team confirmed via Ficus that dogs are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-jacks-library.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-jacks-library.webp"
+      ],
+      "imageAlt": "Bookshelves and intimate seating inside Jack’s Library",
+      "photoCredit": {
+        "subject": "Bookshelves and intimate seating inside Jack’s Library",
+        "artist": "Jack’s Library / www.jackslibrary.com",
+        "page": "https://www.jackslibrary.com/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.jackslibrary.com/",
+      "instagramUrl": "https://www.instagram.com/jacks_library/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jack%E2%80%99s%20Library%20Calle%20de%20Santo%20Tom%C3%A9%206%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.423561395343,
+        "longitude": -3.69503159248
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A library-inspired cocktail bar at Santo Tomé 6, behind the florist. The group’s team confirmed via Ficus that dogs are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via @ficusmadrid Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-james-tweed-coffee",
+      "name": "James Tweed Coffee",
+      "city": "madrid",
+      "area": "Salesas",
+      "category": "Drink",
+      "address": "Calle de Piamonte 10, 28004 Madrid",
+      "shortDescription": "Coffee & decorative finds · Salesas",
+      "editorial": "Coffee among decorative finds and antiques at Piamonte 10. The group’s team confirmed via Ficus that dogs are welcome; access areas and additional conditions were not specified.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-james-tweed-coffee.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-james-tweed-coffee.webp"
+      ],
+      "imageAlt": "A chandelier and decorative objects in the James Tweed store",
+      "photoCredit": {
+        "subject": "A chandelier and decorative objects in the James Tweed store",
+        "artist": "James Tweed Coffee / jamestweed.es",
+        "page": "https://jamestweed.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://jamestweed.es/",
+      "instagramUrl": "https://www.instagram.com/jamestweedcoffee/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=James%20Tweed%20Coffee%20Calle%20de%20Piamonte%2010%2C%2028004%20Madrid",
+      "coordinates": {
+        "latitude": 40.423056888591,
+        "longitude": -3.695285145051
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "Coffee among decorative finds and antiques at Piamonte 10. The group’s team confirmed via Ficus that dogs are welcome; access areas and additional conditions were not specified.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via @ficusmadrid Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
+    },
+    {
+      "id": "madrid-jacks-club",
+      "name": "Jack’s Club",
+      "city": "madrid",
+      "area": "Sol",
+      "category": "Eat",
+      "address": "Plaza del Carmen 1, 28013 Madrid",
+      "shortDescription": "Cocktails & live music · Sol",
+      "editorial": "A cocktail and live-music address inside Thompson Madrid, Plaza del Carmen 1. The group’s team mentioned small dogs in its confirmation via Ficus. Contact the venue before visiting with a larger dog; access for other sizes has not been confirmed.",
+      "image": "https://thedogfriendlyguide.com/assets/places/madrid-jacks-club.webp",
+      "images": [
+        "https://thedogfriendlyguide.com/assets/places/madrid-jacks-club.webp"
+      ],
+      "imageAlt": "Low-lit leather seating and framed art inside Jack’s Club",
+      "photoCredit": {
+        "subject": "Low-lit leather seating and framed art inside Jack’s Club",
+        "artist": "Jack’s Club / www.jacksclub.es",
+        "page": "https://www.jacksclub.es/",
+        "changes": "Resized and converted to WebP."
+      },
+      "websiteUrl": "https://www.jacksclub.es/",
+      "instagramUrl": "https://www.instagram.com/jacksclubmadrid/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jack%E2%80%99s%20Club%20Plaza%20del%20Carmen%201%2C%2028013%20Madrid",
+      "coordinates": {
+        "latitude": 40.418412140765,
+        "longitude": -3.703309643875
+      },
+      "coordinatesVerified": true,
+      "distanceKm": 0,
+      "source": "website",
+      "attributes": {
+        "dogsInside": false,
+        "dogsOutside": false,
+        "terrace": false,
+        "water": false,
+        "cocoWasThere": false
+      },
+      "dogPolicy": "A cocktail and live-music address inside Thompson Madrid, Plaza del Carmen 1. The group’s team mentioned small dogs in its confirmation via Ficus. Contact the venue before visiting with a larger dog; access for other sizes has not been confirmed.",
+      "dogPolicyCheckedAt": "2026-12-10",
+      "dogPolicySource": "Confirmed by the group’s team via @ficusmadrid Instagram DM",
+      "dogPolicyConfirmedAt": "2026-12-07"
     }
   ],
   "paris": {

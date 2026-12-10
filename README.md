@@ -1,5 +1,7 @@
 # The Dog Friendly Guide
 
+Madrid expanded to 39 places on 10 December 2026 with 18 direct Instagram confirmations and four venues confirmed by the Ficus group team. The eight previously excluded venues remain excluded, and Coco Social House remains pending confirmation. One address is listed per named venue or brand. BEIK BEIK’s calm-behaviour request, NUDES’ takeaway-only format, Mama Pottery Café’s indoor access and water bowls, and Jack’s Club’s small-dog confirmation are stated in the visible descriptions. The existing 17 Madrid entries and every other city remain unchanged. `madrid-additions-2026-12-10.json` records DM provenance, address and coordinate evidence, and real photograph sources. All 22 images were reviewed in the shared 4:5 card frame.
+
 Static multi-page GitHub Pages website. Upload the contents of this folder to the root of the existing repository.
 
 ## Included

@@ -1,0 +1,878 @@
+{
+  "checkedAt": "2026-12-10",
+  "directConfirmations": 18,
+  "groupConfirmations": 4,
+  "excludedByUser": [
+    "rasputinmadrid",
+    "inversolibros",
+    "locaobsesion_brunch",
+    "postalytinta",
+    "panem_madrid",
+    "lentesylattes_",
+    "santobakehouse",
+    "holacoffee"
+  ],
+  "pendingUnconfirmed": [
+    "cocosocialhouse"
+  ],
+  "places": [
+    {
+      "id": "madrid-akiro-hand-roll",
+      "name": "Akiro Hand Roll",
+      "address": "Calle de Hermosilla 40, 28001 Madrid",
+      "addressSourceUrl": "https://www.akironikkei.com/locations/madrid",
+      "photoSourceUrl": "https://www.akironikkei.com/assets/img/madrid-final-1536.webp",
+      "photoSourcePage": "https://www.akironikkei.com/locations/madrid",
+      "coordinates": {
+        "latitude": 40.42618899626,
+        "longitude": -3.682903146224
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Hermosilla+40%2C+28001+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle de Hermosilla 40, 28001, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.682903146224,
+          "y": 40.42618899626
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle de Hermosilla 40, 28001, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "40",
+          "StAddr": "Calle de Hermosilla 40",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.683903146224,
+          "ymin": 40.42518899626,
+          "xmax": -3.681903146224,
+          "ymax": 40.42718899626
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17850317264675066/",
+      "confirmationAccount": "akiro.es",
+      "confirmationDetail": "Admiten perros; sin detallar zonas ni condiciones.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-amazonia-acai",
+      "name": "Amazonia Açaí",
+      "address": "Calle de Amaniel 20, 28015 Madrid",
+      "addressSourceUrl": "https://amazoniacai.com/donde-estamos/local/amazonia-acai-malasana/",
+      "photoSourceUrl": "https://amazoniacai.com/wp-content/uploads/2024/11/6X0A7617.jpg",
+      "photoSourcePage": "https://amazoniacai.com/donde-estamos/local/amazonia-acai-malasana/",
+      "coordinates": {
+        "latitude": 40.426425240201,
+        "longitude": -3.709293819829
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Amaniel+20%2C+28015+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Amaniel 20, 28015, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.709293819829,
+          "y": 40.426425240201
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Amaniel 20, 28015, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "20",
+          "StAddr": "Calle Amaniel 20",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.710293819829,
+          "ymin": 40.425425240201,
+          "xmax": -3.708293819829,
+          "ymax": 40.427425240201
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/115136739879624/",
+      "confirmationAccount": "amazoniacaies",
+      "confirmationDetail": "Interior, sin condiciones.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-beik-beik",
+      "name": "BEIK BEIK",
+      "address": "Calle de Ponce de León 6, 28010 Madrid",
+      "addressSourceUrl": "https://beikbeik.es/",
+      "photoSourceUrl": "https://beikbeik.es/fotos/hero.jpg",
+      "photoSourcePage": "https://beikbeik.es/",
+      "coordinates": {
+        "latitude": 40.4360681588,
+        "longitude": -3.69849172593
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Ponce+de+Le%C3%B3n+6%2C+28010+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Ponce de Leon 6, 28010, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.69849172593,
+          "y": 40.4360681588
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Ponce de Leon 6, 28010, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "6",
+          "StAddr": "Calle Ponce de Leon 6",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.69949172593,
+          "ymin": 40.4350681588,
+          "xmax": -3.69749172593,
+          "ymax": 40.4370681588
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17843028257530125/",
+      "confirmationAccount": "beikbeik.mad",
+      "confirmationDetail": "Interior; no tienen terraza. Piden convivencia y controlar ladridos que molesten a otros clientes. Quieren formar parte de la guía.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-cofi",
+      "name": "COFI",
+      "address": "Calle del Acuerdo 36, 28015 Madrid",
+      "addressSourceUrl": "https://cofiweb.es/",
+      "photoSourceUrl": "https://cofiweb.es/wp-content/uploads/2021/12/WhatsApp-Image-2021-12-24-at-1.16.39-AM.jpeg",
+      "photoSourcePage": "https://cofiweb.es/",
+      "coordinates": {
+        "latitude": 40.429306770875,
+        "longitude": -3.707704527167
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+del+Acuerdo+36%2C+28015+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Acuerdo 36, 28015, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.707704527167,
+          "y": 40.429306770875
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Acuerdo 36, 28015, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "36",
+          "StAddr": "Calle Acuerdo 36",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.708704527167,
+          "ymin": 40.428306770875,
+          "xmax": -3.706704527167,
+          "ymax": 40.430306770875
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17849307146617070/",
+      "confirmationAccount": "cofi.mad",
+      "confirmationDetail": "Interior y terraza, sin restricciones. Quieren formar parte de la guía.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-el-gordito-cantina",
+      "name": "El Gordito Cantina",
+      "address": "Calle de la Palma 41, 28004 Madrid",
+      "addressSourceUrl": "https://www.neo2.com/el-gordito-malasana/",
+      "photoSourceUrl": "https://www.neo2.com/wp-content/uploads/2024/06/el-gordito-malasana-7.jpg",
+      "photoSourcePage": "https://www.neo2.com/el-gordito-malasana/",
+      "coordinates": {
+        "latitude": 40.426406171371,
+        "longitude": -3.705033968997
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+la+Palma+41%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Palma 41, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.705033968997,
+          "y": 40.426406171371
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Palma 41, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "41",
+          "StAddr": "Calle Palma 41",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.706033968997,
+          "ymin": 40.425406171371,
+          "xmax": -3.704033968997,
+          "ymax": 40.427406171371
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17844231951116677/",
+      "confirmationAccount": "elgorditocantina",
+      "confirmationDetail": "Aceptan perros; sin detallar zonas ni condiciones.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-ficus",
+      "name": "Ficus",
+      "address": "Calle de Santo Tomé 8, 28004 Madrid",
+      "addressSourceUrl": "https://www.ficusbar.com/",
+      "photoSourceUrl": "https://static.wixstatic.com/media/504b29_a6d8218a47f24daf90cbff3ade57bb1b~mv2.jpg",
+      "photoSourcePage": "https://www.ficusbar.com/",
+      "coordinates": {
+        "latitude": 40.42369324268,
+        "longitude": -3.694984570004
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Santo+Tom%C3%A9+8%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Santo Tome 8, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.694984570004,
+          "y": 40.42369324268
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Santo Tome 8, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "8",
+          "StAddr": "Calle Santo Tome 8",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.695984570004,
+          "ymin": 40.42269324268,
+          "xmax": -3.693984570004,
+          "ymax": 40.42469324268
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/116427073086003/",
+      "confirmationAccount": "ficusmadrid",
+      "confirmationDetail": "Confirman que sus locales son dog friendly. Mencionan Masaru, Jacks Library, James Tweed Coffee y Jacks Club Madrid; junto al último añaden una referencia a perros pequeños, cuyo alcance conviene aclarar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-gaston-wine-bar",
+      "name": "Gastón Wine Bar",
+      "address": "Calle de Lagasca 11, 28001 Madrid",
+      "addressSourceUrl": "https://city-confidential.com/preview/mejores-bares-de-vino-de-madrid",
+      "photoSourceUrl": "https://city-confidential.com/img/item_routes/gaston-wine-bar-madrid.jpeg",
+      "photoSourcePage": "https://city-confidential.com/preview/mejores-bares-de-vino-de-madrid",
+      "coordinates": {
+        "latitude": 40.422064261708,
+        "longitude": -3.685819294157
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Lagasca+11%2C+28001+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Lagasca 11, 28001, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.685819294157,
+          "y": 40.422064261708
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Lagasca 11, 28001, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "11",
+          "StAddr": "Calle Lagasca 11",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.686819294157,
+          "ymin": 40.421064261708,
+          "xmax": -3.684819294157,
+          "ymax": 40.423064261708
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17846328627129825/",
+      "confirmationAccount": "gastonwinebarmadrid",
+      "confirmationDetail": "Todas las mascotas son bienvenidas; sin detallar zonas.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-la-oficial-ceramica",
+      "name": "La Oficial Cerámica",
+      "address": "Calle de Pelayo 43, 28004 Madrid",
+      "addressSourceUrl": "https://laoficialceramica.com/",
+      "photoSourceUrl": "https://laoficialceramica.com/cdn/shop/files/La_oficial_calle_pelayo_1512x_2x_dbbd66db-959c-450b-b9de-7584597dde0d.jpg?v=1731112553&width=1500",
+      "photoSourcePage": "https://laoficialceramica.com/",
+      "coordinates": {
+        "latitude": 40.424183835473,
+        "longitude": -3.697541301929
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Pelayo+43%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Pelayo 43, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.697541301929,
+          "y": 40.424183835473
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Pelayo 43, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "43",
+          "StAddr": "Calle Pelayo 43",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.698541301929,
+          "ymin": 40.423183835473,
+          "xmax": -3.696541301929,
+          "ymax": 40.425183835473
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/106234184110113/",
+      "confirmationAccount": "laoficialceramica",
+      "confirmationDetail": "Aceptan perros de todo tipo y tamaño y quieren participar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-le-clan",
+      "name": "Le Clan",
+      "address": "Calle de Orellana 19, 28004 Madrid",
+      "addressSourceUrl": "https://www.leclanmadrid.com/",
+      "photoSourceUrl": "https://media.vogue.es/photos/69c3c4089319bf9af3d88f2e/master/w_1600%2Cc_limit/vogue_living_leclan16445_baja_silviadelarosa%2520(1).jpg",
+      "photoSourcePage": "https://www.vogue.es/articulos/le-clan-restaurante-madrid-cocteles",
+      "coordinates": {
+        "latitude": 40.426045246621,
+        "longitude": -3.693918559558
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Orellana+19%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle de Orellana 19, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.693918559558,
+          "y": 40.426045246621
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle de Orellana 19, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "19",
+          "StAddr": "Calle de Orellana 19",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.694918559558,
+          "ymin": 40.425045246621,
+          "xmax": -3.692918559558,
+          "ymax": 40.427045246621
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17842099067556796/",
+      "confirmationAccount": "leclanmadrid",
+      "confirmationDetail": "Confirman que son pet friendly. Preguntan cómo funciona la guía.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-le-ruelle",
+      "name": "Le Ruelle",
+      "address": "Calle de Piamonte 15, 28004 Madrid",
+      "addressSourceUrl": "https://www.yosilose.com/recomendaciones/q/le-ruelle/",
+      "photoSourceUrl": "https://www.yosilose.com/wp-content/uploads/2025/09/leruelle1.jpg",
+      "photoSourcePage": "https://www.yosilose.com/recomendaciones/q/le-ruelle/",
+      "coordinates": {
+        "latitude": 40.4231097784,
+        "longitude": -3.695097893334
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Piamonte+15%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Piamonte 15, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.695097893334,
+          "y": 40.4231097784
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Piamonte 15, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "15",
+          "StAddr": "Calle Piamonte 15",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.696097893334,
+          "ymin": 40.4221097784,
+          "xmax": -3.694097893334,
+          "ymax": 40.4241097784
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17849246457076278/",
+      "confirmationAccount": "leruellemadrid",
+      "confirmationDetail": "Confirman que admiten perros; sin detallar condiciones.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-literal-coffee",
+      "name": "Literal Coffee",
+      "address": "Calle de las Huertas 69, 28014 Madrid",
+      "addressSourceUrl": "https://www.srperro.com/literal-coffee/",
+      "photoSourceUrl": "https://www.srperro.com/media/negocio/51fb9674-c7b3-4c28-99bd-c908d430f50a.original.jpeg",
+      "photoSourcePage": "https://www.srperro.com/literal-coffee/",
+      "coordinates": {
+        "latitude": 40.413081585622,
+        "longitude": -3.69574925103
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+las+Huertas+69%2C+28014+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Huertas 69, 28014, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.69574925103,
+          "y": 40.413081585622
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Huertas 69, 28014, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "69",
+          "StAddr": "Calle Huertas 69",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.69674925103,
+          "ymin": 40.412081585622,
+          "xmax": -3.69474925103,
+          "ymax": 40.414081585622
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17845427856551018/",
+      "confirmationAccount": "literal.coffee",
+      "confirmationDetail": "Interior y pequeña terraza de dos bancos, sin reglas adicionales. Quieren participar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-mama-pottery-cafe",
+      "name": "Mama Pottery Café",
+      "address": "Calle de la Concepción Jerónima 11, 28012 Madrid",
+      "addressSourceUrl": "https://mamapotterycafe.com/",
+      "photoSourceUrl": "https://img1.wsimg.com/isteam/ip/72b51713-b4bc-44a0-8943-970a5494ed43/IMG_8993-160b410.JPG",
+      "photoSourcePage": "https://mamapotterycafe.com/",
+      "coordinates": {
+        "latitude": 40.413896055154,
+        "longitude": -3.705079650369
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+la+Concepci%C3%B3n+Jer%C3%B3nima+11%2C+28012+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Concepcion Jeronima 11, 28012, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.705079650369,
+          "y": 40.413896055154
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Concepcion Jeronima 11, 28012, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "11",
+          "StAddr": "Calle Concepcion Jeronima 11",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.706079650369,
+          "ymin": 40.412896055154,
+          "xmax": -3.704079650369,
+          "ymax": 40.414896055154
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17849460650939102/",
+      "confirmationAccount": "mamapotterycafe",
+      "confirmationDetail": "Interior, sin condiciones; no tienen terraza. Disponen de cuencos de agua.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-masamune-coffee",
+      "name": "Masamune Coffee",
+      "address": "Calle de la Palma 2, 28004 Madrid",
+      "addressSourceUrl": "https://masamune.coffee/",
+      "photoSourceUrl": "https://www.saborea-madrid.com/wp-content/uploads/2024/09/IMG_6510.jpeg",
+      "photoSourcePage": "https://www.saborea-madrid.com/gastronomia/masamune-coffee/",
+      "coordinates": {
+        "latitude": 40.426140967955,
+        "longitude": -3.701444670419
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+la+Palma+2%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle de la Palma 2, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.701444670419,
+          "y": 40.426140967955
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle de la Palma 2, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "2",
+          "StAddr": "Calle de la Palma 2",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.702444670419,
+          "ymin": 40.425140967955,
+          "xmax": -3.700444670419,
+          "ymax": 40.427140967955
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17843131349917047/",
+      "confirmationAccount": "masamune.coffee",
+      "confirmationDetail": "Admiten perros en el interior; no tienen terraza.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-nudes",
+      "name": "NUDES",
+      "address": "Calle de San Mateo 30, 28004 Madrid",
+      "addressSourceUrl": "https://www.eatnudes.com/info.html",
+      "photoSourceUrl": "https://www.eatnudes.com/assets/stores/MADRID.jpg",
+      "photoSourcePage": "https://www.eatnudes.com/info.html",
+      "coordinates": {
+        "latitude": 40.426133382333,
+        "longitude": -3.697941034892
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+San+Mateo+30%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle San Mateo 30, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.697941034892,
+          "y": 40.426133382333
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle San Mateo 30, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "30",
+          "StAddr": "Calle San Mateo 30",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.698941034892,
+          "ymin": 40.425133382333,
+          "xmax": -3.696941034892,
+          "ymax": 40.427133382333
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17847351119485761/",
+      "confirmationAccount": "eat.nudes",
+      "confirmationDetail": "Interior permitido. Espacio principalmente para llevar, sin zona de mesas. Quieren formar parte de la guía.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-olavide-bar-de-libros",
+      "name": "Olavide Bar de Libros",
+      "address": "Calle de Olid 14, 28010 Madrid",
+      "addressSourceUrl": "https://www.olavidelibros.com/",
+      "photoSourceUrl": "https://www.more-co.com/wp-content/uploads/2022/10/olavide-bar-de-libros-paula-rosales-more-co.jpg",
+      "photoSourcePage": "https://www.more-co.com/portfolio/olavide-bar-de-libros/",
+      "coordinates": {
+        "latitude": 40.431962115891,
+        "longitude": -3.70171037675
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Olid+14%2C+28010+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Olid 14, 28010, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.70171037675,
+          "y": 40.431962115891
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Olid 14, 28010, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "14",
+          "StAddr": "Calle Olid 14",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.70271037675,
+          "ymin": 40.430962115891,
+          "xmax": -3.70071037675,
+          "ymax": 40.432962115891
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17845617785780892/",
+      "confirmationAccount": "olavidebardelibros",
+      "confirmationDetail": "Aceptan perros; sin detallar zonas ni condiciones.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-pastora",
+      "name": "Pastora",
+      "address": "Carrera de San Francisco 12, 28005 Madrid",
+      "addressSourceUrl": "https://masqueunlocal.org/madrid/la-latina/pastora/",
+      "photoSourceUrl": "https://masqueunlocal.org/img/locales/Captura de pantalla 2021-08-06 a las 12.11.11-54.jpg",
+      "photoSourcePage": "https://masqueunlocal.org/madrid/la-latina/pastora/",
+      "coordinates": {
+        "latitude": 40.410972447326,
+        "longitude": -3.713088726491
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Carrera+de+San+Francisco+12%2C+28005+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Carrera de San Francisco 12, 28005, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.713088726491,
+          "y": 40.410972447326
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Carrera de San Francisco 12, 28005, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "12",
+          "StAddr": "Carrera de San Francisco 12",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.714088726491,
+          "ymin": 40.409972447326,
+          "xmax": -3.712088726491,
+          "ymax": 40.411972447326
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17842435445242118/",
+      "confirmationAccount": "hola.pastora",
+      "confirmationDetail": "Interior y terraza.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-re",
+      "name": "RE",
+      "address": "Calle de Santa María 25, 28014 Madrid",
+      "addressSourceUrl": "https://www.rutasveganas.es/directorio/re-cafe/",
+      "photoSourceUrl": "https://www.rutasveganas.es/wp-content/uploads/2026/10/Cafeteria-vegana-Re-Cafe.png",
+      "photoSourcePage": "https://www.rutasveganas.es/directorio/re-cafe/",
+      "coordinates": {
+        "latitude": 40.412869146286,
+        "longitude": -3.696875694998
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Santa+Mar%C3%ADa+25%2C+28014+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Santa Maria 25, 28014, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.696875694998,
+          "y": 40.412869146286
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Santa Maria 25, 28014, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "25",
+          "StAddr": "Calle Santa Maria 25",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.697875694998,
+          "ymin": 40.411869146286,
+          "xmax": -3.695875694998,
+          "ymax": 40.413869146286
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17842765242400027/",
+      "confirmationAccount": "somosre____",
+      "confirmationDetail": "Son pet friendly y reciben habitualmente clientes con perros. Respuesta positiva a la propuesta.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-sambus-coffee",
+      "name": "Sambu’s Coffee",
+      "address": "Travesía del Conde Duque 5, 28015 Madrid",
+      "addressSourceUrl": "https://www.saborea-madrid.com/gastronomia/sambus-coffee/",
+      "photoSourceUrl": "https://www.saborea-madrid.com/wp-content/uploads/2024/09/Julen-Marti¦ün-@jul_mv-®-Sambus-Coffee-14-scaled.jpg",
+      "photoSourcePage": "https://www.saborea-madrid.com/gastronomia/sambus-coffee/",
+      "coordinates": {
+        "latitude": 40.425835866679,
+        "longitude": -3.709981135889
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Traves%C3%ADa+del+Conde+Duque+5%2C+28015+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Travesia Conde Duque 5, 28015, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.709981135889,
+          "y": 40.425835866679
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Travesia Conde Duque 5, 28015, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "5",
+          "StAddr": "Travesia Conde Duque 5",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.710981135889,
+          "ymin": 40.424835866679,
+          "xmax": -3.708981135889,
+          "ymax": 40.426835866679
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/17846844162023654/",
+      "confirmationAccount": "sambuscoffee",
+      "confirmationDetail": "Confirman que son dog friendly. La cafetería lleva el nombre de su perra Sambu; sin detallar zonas.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-masaru",
+      "name": "Masaru",
+      "address": "Calle de Santo Tomé 7, 28004 Madrid",
+      "addressSourceUrl": "https://www.saborea-madrid.com/gastronomia/masaru/",
+      "photoSourceUrl": "https://www.saborea-madrid.com/wp-content/uploads/2025/12/4Y7A0501.jpg",
+      "photoSourcePage": "https://www.saborea-madrid.com/gastronomia/masaru/",
+      "coordinates": {
+        "latitude": 40.42384646387,
+        "longitude": -3.695064617179
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Santo+Tom%C3%A9+7%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle de Santo Tomé 7, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.695064617179,
+          "y": 40.42384646387
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle de Santo Tomé 7, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "7",
+          "StAddr": "Calle de Santo Tomé 7",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.696064617179,
+          "ymin": 40.42284646387,
+          "xmax": -3.694064617179,
+          "ymax": 40.42484646387
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/116427073086003/",
+      "confirmationAccount": "ficusmadrid",
+      "confirmationDetail": "Confirman que sus locales son dog friendly. Mencionan Masaru, Jacks Library, James Tweed Coffee y Jacks Club Madrid; junto al último añaden una referencia a perros pequeños, cuyo alcance conviene aclarar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-jacks-library",
+      "name": "Jack’s Library",
+      "address": "Calle de Santo Tomé 6, 28004 Madrid",
+      "addressSourceUrl": "https://www.jackslibrary.com/",
+      "photoSourceUrl": "https://static.wixstatic.com/media/504b29_96bb3efb63184408a24b281de2004691~mv2.jpg",
+      "photoSourcePage": "https://www.jackslibrary.com/",
+      "coordinates": {
+        "latitude": 40.423561395343,
+        "longitude": -3.69503159248
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Santo+Tom%C3%A9+6%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Santo Tome 6, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.69503159248,
+          "y": 40.423561395343
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Santo Tome 6, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "6",
+          "StAddr": "Calle Santo Tome 6",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.69603159248,
+          "ymin": 40.422561395343,
+          "xmax": -3.69403159248,
+          "ymax": 40.424561395343
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/116427073086003/",
+      "confirmationAccount": "ficusmadrid",
+      "confirmationDetail": "Confirman que sus locales son dog friendly. Mencionan Masaru, Jacks Library, James Tweed Coffee y Jacks Club Madrid; junto al último añaden una referencia a perros pequeños, cuyo alcance conviene aclarar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-james-tweed-coffee",
+      "name": "James Tweed Coffee",
+      "address": "Calle de Piamonte 10, 28004 Madrid",
+      "addressSourceUrl": "https://jamestweed.es/",
+      "photoSourceUrl": "https://jamestweed.es/assets/hero-chandelier-DgGmtjTQ.jpg",
+      "photoSourcePage": "https://jamestweed.es/",
+      "coordinates": {
+        "latitude": 40.423056888591,
+        "longitude": -3.695285145051
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Calle+de+Piamonte+10%2C+28004+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Calle Piamonte 10, 28004, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.695285145051,
+          "y": 40.423056888591
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Calle Piamonte 10, 28004, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "10",
+          "StAddr": "Calle Piamonte 10",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.696285145051,
+          "ymin": 40.422056888591,
+          "xmax": -3.694285145051,
+          "ymax": 40.424056888591
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/116427073086003/",
+      "confirmationAccount": "ficusmadrid",
+      "confirmationDetail": "Confirman que sus locales son dog friendly. Mencionan Masaru, Jacks Library, James Tweed Coffee y Jacks Club Madrid; junto al último añaden una referencia a perros pequeños, cuyo alcance conviene aclarar.",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "madrid-jacks-club",
+      "name": "Jack’s Club",
+      "address": "Plaza del Carmen 1, 28013 Madrid",
+      "addressSourceUrl": "https://www.jacksclub.es/",
+      "photoSourceUrl": "https://static.wixstatic.com/media/504b29_6ec271489d464ff4be92e9873b5d6c73~mv2.jpg",
+      "photoSourcePage": "https://www.jacksclub.es/",
+      "coordinates": {
+        "latitude": 40.418412140765,
+        "longitude": -3.703309643875
+      },
+      "coordinateSourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=Plaza+del+Carmen+1%2C+28013+Madrid%2C+Spain&f=json&outFields=Match_addr%2CAddr_type%2CCity%2CAddNum%2CStAddr%2CScore&maxLocations=3&sourceCountry=ESP",
+      "coordinateMatch": {
+        "address": "Plaza del Carmen 1, 28013, Madrid, Comunidad de Madrid",
+        "location": {
+          "x": -3.703309643875,
+          "y": 40.418412140765
+        },
+        "score": 100,
+        "attributes": {
+          "Score": 100,
+          "Match_addr": "Plaza del Carmen 1, 28013, Madrid, Comunidad de Madrid",
+          "Addr_type": "PointAddress",
+          "AddNum": "1",
+          "StAddr": "Plaza del Carmen 1",
+          "City": "Madrid"
+        },
+        "extent": {
+          "xmin": -3.704309643875,
+          "ymin": 40.417412140765,
+          "xmax": -3.702309643875,
+          "ymax": 40.419412140765
+        }
+      },
+      "instagramThread": "https://www.instagram.com/direct/t/116427073086003/",
+      "confirmationAccount": "ficusmadrid",
+      "confirmationDetail": "Confirman que sus locales son dog friendly. Mencionan Masaru, Jacks Library, James Tweed Coffee y Jacks Club Madrid; junto al último añaden una referencia a perros pequeños, cuyo alcance conviene aclarar.",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}
